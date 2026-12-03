@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-03",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7221529040",
+        "doi": "10.1016/j.autcon.2026.107396",
+        "title": "Probabilistic framework for infrastructure deformation anomaly warning using InSAR observations",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107396",
+        "authors": [
+          "Hao Kuai",
+          "Na Hao",
+          "Pantelis Karamitopoulos",
+          "Alice Cicirello",
+          "Giorgia Giardina"
+        ],
+        "institutions": [
+          "Delft University of Technology",
+          "University of Cambridge"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Interferometric Synthetic Aperture Radar (InSAR) offers a low-cost, wide-area solution for near continuous infrastructure monitoring. However, translating InSAR observations into automated anomaly warnings remains challenging because displacements are relative, affected by uncertainty, and acquired along line of sight (LOS). This paper introduces a probabilistic warning framework that accounts for these factors. LOS displacements are modelled through a Gaussian distribution. A limit state function is defined to describe the displacement exceedance, and the time-dependent probability of exceedance is evaluated. Instead of a fixed threshold, warnings are identified through abrupt increases in exceedance probability. The framework is tested using three case studies of quay walls in Amsterdam, The Netherlands, providing timely anomaly warnings and issued no warnings for the non-collapse case. Results demonstrate the potential of a probabilistic interpretation of InSAR time series for deformation anomaly warning.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7241946853",
+        "doi": "10.1016/j.autcon.2026.107404",
+        "title": "Transferable civil infrastructure defect segmentation with source-aware benchmarking and routed SAM adaptation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107404",
+        "authors": [
+          "Baoxian Li",
+          "Yuyang Bao",
+          "Si Chen",
+          "Mingwei Fang",
+          "Longsheng Bao",
+          "Jiakang Zhao",
+          "Ling Yu"
+        ],
+        "institutions": [
+          "Shenyang Jianzhu University",
+          "Inner Mongolia University of Science and Technology"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7241976041",
+        "doi": "10.1016/j.autcon.2026.107400",
+        "title": "Automating multi-modal 3D building layout generation via text and graph conditioning",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107400",
+        "authors": [
+          "Xinhui Xu",
+          "Xingtong Liu",
+          "S. Li",
+          "Wenjing Li",
+          "Zhengcheng He",
+          "Jie Li",
+          "Philip F. Yuan"
+        ],
+        "institutions": [
+          "Tongji University",
+          "National University of Singapore",
+          "ETH Zurich",
+          "Singapore-ETH Centre",
+          "Shanghai Institute of Technology"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242022951",
+        "doi": "10.1016/j.autcon.2026.107383",
+        "title": "Direct shell mesh generation from 3D point clouds using constrained-plane projection and layered node extraction",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107383",
+        "authors": [
+          "He Zhang",
+          "Mindong Wu",
+          "Wang Yon",
+          "Zhen Zhang",
+          "Jiangpeng Shu"
+        ],
+        "institutions": [
+          "Zhejiang University",
+          "Ningbo University",
+          "Sanming University"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7155354974",
+        "doi": "10.1016/j.ymssp.2026.115299",
+        "title": "Integrating physical mechanism graph and semantic-energy dual-driven for few-shot weak fault diagnosis in gearboxes",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115299",
+        "authors": [
+          "Hongchao Wang",
+          "Bowen liu",
+          "Shuangwang Wang",
+          "Jianwen Jiang",
+          "Wenliao Du",
+          "Yu Li",
+          "Simin Li",
+          "ZhiQiang Guo"
+        ],
+        "institutions": [
+          "Zhengzhou University of Light Industry"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7196939876",
+        "doi": "10.1016/j.ymssp.2026.115312",
+        "title": "A ray-based sensitivity model for 2D ultrasonic array simulation",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115312",
+        "authors": [
+          "Yanghao Wu",
+          "Paul David Wilcox",
+          "Anthony J. Croxford"
+        ],
+        "institutions": [
+          "University of Bristol"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Two-dimensional (2D) ultrasonic arrays enable true volumetric imaging from a single probe position, but their large apertures and three-dimensional (3D) beamforming also collect reflections from non-target structural features, producing coherent noise that often governs defect detectability. This is particularly acute for fatigue cracks growing from fastener holes, which are predominantly vertical and surrounded by strong geometric reflectors, so that detectability depends strongly on both the inspection configuration and the array layout. Exploring that parameter space experimentally is prohibitively expensive, while full-wave 3D finite element simulation of the required domain is computationally impractical. Existing analytical array models are formulated without reference to the imaging view, and consequently either predict the acoustic field alone without an associated signal-to-noise ratio (SNR), or require element signals to be measured experimentally beforehand; neither is readily applied to 3D geometries bounded by multiple reflecting features. This paper develops a ray-based analytical modeling workflow for rapid simulation of full matrix capture (FMC) data for such inspections. The distinguishing feature of the proposed model is that physical ray paths are selected according to the temporal overlap between their delays and the delay law of the target total focusing method (TFM) imaging view, so that a single simulation and reconstruction predict both the defect imaging sensitivity and the geometry-induced coherent noise that limits SNR. The workflow is validated experimentally using both a 5 MHz 64-element linear array and a 3 MHz 128-element 2D sparse array on aluminum specimens. The results show that the model successfully predicts the trends in image intensity and SNR across a range of array and inspection configurations. Two case studies follow: optimization of the fastener hole inspection configuration, which yields a measured SNR improvement of approximately 5 dB, and a simulation-driven workflow for designing and comparing candidate 2D array layouts, from which a sparse ring-shaped layout is identified as favorable. Each 3D FMC simulation requires approximately 20 s. The framework extends readily to other inspection scenarios and imaging modalities, including laser-induced phased-array inspection.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7203555784",
+        "doi": "10.1016/j.ymssp.2026.115306",
+        "title": "Prediction and mitigation of the growth of wheel polygonisation",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115306",
+        "authors": [
+          "Paul Meehan"
+        ],
+        "institutions": [
+          "The University of Queensland"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Wheel polygonisation is a significant railway degradation phenomenon that can increase wheel–rail forces, vibration, noise and maintenance costs. Although extensive numerical, field and experimental studies have investigated its formation, direct analytical prediction of polygon growth remains limited. This paper formulates wheel polygonisation as a regenerative wear instability and derives closed-form expressions for the growth rate, dominant order and amplitude evolution of circumferential wheel-profile harmonics. A modal representation of the coupled wheel–rail system is combined with rolling-contact, wear and regenerative time-delay mechanics. In this formulation, an initial wheel-profile perturbation excites dynamic contact forces, which produce a non-uniform wear response that can reinforce the perturbation over successive wheel revolutions. The model is verified using four published laboratory, roller-rig and field cases covering a wide range of speeds, polygon order and metro to high-speed operating conditions, showing close agreement with measured polygonisation growth and successfully predicting the effects of speed-control conditions without case-specific recalibration. The results support the interpretation of polygonisation as an exponential surface-evolution instability, with growth governed by wheel–rail modal dynamics, wear sensitivity, operating speed and the regenerative time-delay mechanics. The model predicts instability onset, dominant polygon orders and measured growth trends across the investigated operating conditions and also reveals and quantifies the mechanisms of suppressing polygon growth such as via speed control. For instance, for a high-speed train case, the model reproduces the suppression of detectable polygon growth following a speed reduction from 250 to 200 km/h, corresponding to a predicted 64% reduction in exponential growth rate. Sensitivity analysis identifies wear reduction, modification of the relevant modal response, and control of mean speed or speed variation as the most effective mitigation routes. The verified model provides a highly computationally efficient tool for predicting, understanding and mitigating wheel polygonisation while offering new physical insight into the exponential growth mechanisms responsible for this important surface-evolution instability including for potentially analogous phenomena such as fifth octave rolling mill chatter, milling chatter and rail corrugations.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7239380183",
+        "doi": "10.1016/j.ymssp.2026.115320",
+        "title": "Bayesian sequential decision-making for adaptive early warning of bridge failure risk",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115320",
+        "authors": [
+          "Teng Li",
+          "James L. Beck",
+          "Yong Huang",
+          "Hui Li",
+          "Hongju Han"
+        ],
+        "institutions": [
+          "Harbin Institute of Technology",
+          "Ministry of Industry and Information Technology",
+          "California Institute of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242076455",
+        "doi": "10.1016/j.ymssp.2026.115322",
+        "title": "Vibration characteristics of NW planetary gear trains under early-stage tooth root crack propagation",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115322",
+        "authors": [
+          "Wanheng He",
+          "Yanfang Liu",
+          "Shumiao Zuo",
+          "Qihong Chu",
+          "Xiangyang Xu",
+          "Shuhan Wang",
+          "Peng Dong",
+          "Shuaiqun Yang",
+          "Jiayu Mo"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242077837",
+        "doi": "10.1016/j.ymssp.2026.115327",
+        "title": "Nonlinear bifurcation behavior of a micro-resonator for a high-performance wide band-pass filter",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115327",
+        "authors": [
+          "Mohammed Al Hadi",
+          "Mohamed Hemid",
+          "Hamid Nawaz",
+          "Mehdi Ghommem",
+          "Nouha Alcheikh"
+        ],
+        "institutions": [
+          "Khalifa University of Science and Technology",
+          "American University of Sharjah"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "The fast growth of wireless communication, acoustic sensing, and speech-processing technologies has increased the demand for compact, tunable bandpass filters that can provide broad passbands, steep roll-off characteristics, and energy-efficient performance. In this work, we present a MEMS-based bandpass filter that leverages nonlinear bifurcation dynamics to enable dynamic and controllable bandwidth and center frequency. The device, consisting of a suspended microplate attached to symmetric cantilever microbeams, is electrostatically actuated and characterized through optical and electrical measurements. The experimental results reveal cyclic-fold bifurcations and tapping-mode responses, which are exploited to realize wideband filtering with tunable passband characteristics. By varying the actuation voltage and operating pressure, the device demonstrates significant bandwidth reconfigurability (up to 36.89 % Fractional Bandwidth (FBW)) and center frequency (33.91 - 40.46 kHz) adjustment while maintaining sharp frequency selectivity. Numerical simulations performed using finite element analysis corroborate the experimental observations and highlight the sensitivity of the pull-in voltage to geometric variations and fabrication imperfections. Compared with reported MEMS and CMOS filters, the proposed device operates in the low-frequency (kHz) regime and demonstrates broader fractional bandwidth tunability within that regime. These findings establish a straightforward approach for developing high-performance MEMS filters, offering adaptability and robustness for low frequency acoustic, vibration, and ultrasonic signal processing and sensing platforms.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7242292191",
+        "doi": "10.1016/j.ymssp.2026.115324",
+        "title": "Accurate displacement-signal recovery for non-contact rotating-shaft vibration measurement using lightweight super-resolution and subpixel edge tracking",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115324",
+        "authors": [
+          "Jinlong Gao",
+          "Dongwoo Hong",
+          "Byeongil Kim"
+        ],
+        "institutions": [
+          "Yeungnam University",
+          "Daegu Health College",
+          "Daegu Gyeongbuk Institute of Science and Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7168024140",
+        "doi": "10.1016/j.ymssp.2026.115328",
+        "title": "A frequency-domain physics-informed Fourier neural operator for guided wave modeling in multi-plate welded structures",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115328",
+        "authors": [
+          "Yan Dong",
+          "Xu Zhang",
+          "Gang Liu",
+          "Lei Chen"
+        ],
+        "institutions": [
+          "China University of Petroleum, East China"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7202242254",
+        "doi": "10.1016/j.ymssp.2026.115276",
+        "title": "Multi-resonator Miura-Ori metamaterial for broadband wave propagation control",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115276",
+        "authors": [
+          "Enrico Corradini",
+          "Walter Lacarbonara"
+        ],
+        "institutions": [
+          "Sapienza University of Rome"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "A Miura-Ori-inspired mechanical metamaterial incorporating multiple local resonators within each unit cell is investigated. The arrangement and dynamic properties of the resonators are explored to tailor wave dispersion and bandgap formation beyond conventional single-resonator configurations. The unfolded origami lattice is reduced to an equivalent orthotropic Kirchhoff–Love plate through energy-based homogenization, while the resonators are modeled as reduced-order spring–mass systems. The coupled system is analyzed by extending the Plane Wave Expansion method to a multi-resonator configuration, while a single-harmonic approximation provides an interpretation of bandgap formation in terms of effective dynamic inertia. The analytical framework reveals that, with identical resonators, the bandgap width is primarily governed by their total inertia rather than the number of resonators. Resonators with closely spaced natural frequencies exhibit interacting bandgaps and hybrid acoustic–optical modes, whereas sufficiently separated resonances remain weakly coupled within the investigated frequency range. The influence of intra-cellular resonator positioning on bandgap widths is also investigated, revealing its dependence on both geometric and dynamic parameters. The analytical model is experimentally assessed using 3D laser scanning vibrometry on 3D-printed samples. A comparison between the experimentally resolved bandgap boundaries and model predictions yields a mean relative error of approximately 2.9%. These findings provide a framework for tailoring locally resonant bandgaps and their interactions through the internal resonator architecture, with potential implications for compact frequency-selective wave-control devices.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7242026473",
+        "doi": "10.1016/j.ymssp.2026.115315",
+        "title": "Multi-Order Evidence-Constrained tacholess instantaneous rotational frequency estimation for variable speed rotating Machinery",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115315",
+        "authors": [
+          "Junxiang Wang",
+          "Yuhang Zhang",
+          "Hongkun Li",
+          "Chen Yang"
+        ],
+        "institutions": [
+          "Dalian University of Technology",
+          "Anhui University of Science and Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7241964858",
+        "doi": "10.1016/j.measurement.2026.124131",
+        "title": "A fully textile stretchable antenna sensor for human strain sensing: characterization and performance evaluation",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124131",
+        "authors": [
+          "Yun Xu",
+          "Yue Dong",
+          "Gang Ren",
+          "Hao Wu",
+          "Zhi Song",
+          "Yanbing Xue"
+        ],
+        "institutions": [
+          "Dalian Jiaotong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242154149",
+        "doi": "10.1016/j.measurement.2026.124142",
+        "title": "A sensitivity and stability enhanced SO2 photoacoustic sensor based on differential T-type conical resonator",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124142",
+        "authors": [
+          "Wei He",
+          "Han Ze",
+          "Diansheng Cao",
+          "Querui Ouyang",
+          "Yiyuan Song",
+          "Zhonghao Mao",
+          "Chenmeng Sun",
+          "Manjie Lv",
+          "Fupeng Wang"
+        ],
+        "institutions": [
+          "Ocean University of China"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242195258",
+        "doi": "10.1016/j.measurement.2026.124147",
+        "title": "Switchable ratiometric fluorescent nanoprobe based on a co-intercalation strategy for the detection of anthrax spore biomarker and copper ions",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124147",
+        "authors": [
+          "Zijun Ding",
+          "Qingyang Gu",
+          "Xinyu Er",
+          "Jingyun Tao",
+          "Haibo Jin"
+        ],
+        "institutions": [],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7118987501",
+        "doi": "10.1016/j.measurement.2026.124062",
+        "title": "PiDR: Physics-informed inertial dead reckoning for autonomous platforms",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124062",
+        "authors": [
+          "Arup Kumar Sahoo",
+          "Itzik Klein"
+        ],
+        "institutions": [
+          "University of Haifa"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 6,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7125451812",
+        "doi": "10.1016/j.measurement.2026.124076",
+        "title": "Uncertainty evaluation framework for PEMS based on real road dual system experiment",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124076",
+        "authors": [
+          "Yang Ge",
+          "Pan Hou",
+          "Sheng Su",
+          "Yitu Lai",
+          "Jiaqi Chen",
+          "郑祖伟",
+          "Ruijie Chen"
+        ],
+        "institutions": [
+          "Tianjin University of Technology and Education"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7165163154",
+        "doi": "10.1016/j.measurement.2026.124061",
+        "title": "TPMS-based additively manufactured gradient-index microwave Luneburg lens: Theory, design, fabrication, and measurement",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124061",
+        "authors": [
+          "Maxon Okramcha",
+          "Zuobin Wang",
+          "Ravi K. Arya",
+          "Sumin Li",
+          "Junwei Dong"
+        ],
+        "institutions": [
+          "Changchun University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7202212919",
+        "doi": "10.1016/j.measurement.2026.124097",
+        "title": "A new inverse method for the azimuthal mode decomposition of fan broadband noise with equally or non-equally spaced array",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124097",
+        "authors": [
+          "Jianxin Lian",
+          "Hongmei Wang",
+          "Liangji Zhang",
+          "Weiyang Qiao"
+        ],
+        "institutions": [
+          "Northwestern Polytechnical University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7213277014",
+        "doi": "10.1016/j.measurement.2026.124096",
+        "title": "Physics-guided adaptive fusion network for underwater target localisation from pressure-array signals under complex disturbances",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124096",
+        "authors": [
+          "Qian Yang",
+          "Jiongxu Chen",
+          "Qianhao Yang",
+          "Fayang Wang"
+        ],
+        "institutions": [
+          "Chongqing University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7213775727",
+        "doi": "10.1016/j.measurement.2026.124074",
+        "title": "A denoising framework for bridge acceleration data using modal superposition-based synthetic signals",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124074",
+        "authors": [
+          "Xinyuan Shi",
+          "Chenyang Wang",
+          "Yongbao Wang",
+          "Feiyu Wang",
+          "Futao Ni"
+        ],
+        "institutions": [
+          "Taiyuan University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7241946245",
+        "doi": "10.1016/j.measurement.2026.124086",
+        "title": "Intelligent spatial state prediction of an underwater spherical target using an artificial lateral line system: Experimental validation in a towing tank",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124086",
+        "authors": [
+          "Hongzhuang Wei",
+          "Chao Wang",
+          "Jie Wang",
+          "Zhongliang Xie",
+          "Haibao Hu",
+          "Peng Du"
+        ],
+        "institutions": [
+          "Northwestern Polytechnical University",
+          "Marine Design & Research Institute of China"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7242209188",
+        "doi": "10.1016/j.engstruct.2026.124236",
+        "title": "Axial compressive behavior of existing H-shaped steel short columns strengthened with outer circular steel tube-sandwiched concrete jackets under secondary loading",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124236",
+        "authors": [
+          "Xiaojun Wang",
+          "Yuhong Yan",
+          "Zongming Song",
+          "卢亦焱"
+        ],
+        "institutions": [
+          "Wuhan University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242260317",
+        "doi": "10.1016/j.engstruct.2026.124244",
+        "title": "Dynamic response reconstruction of railway bridges using a vehicle–bridge response coordination network enhanced by channel-aware self-attention",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124244",
+        "authors": [
+          "Aoyu Sun",
+          "Hongmei Shi",
+          "Jiaqi Shi",
+          "Jianbo Li",
+          "Wenlin Yang"
+        ],
+        "institutions": [
+          "Beijing Jiaotong University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7241988564",
+        "doi": "10.1016/j.engstruct.2026.124213",
+        "title": "Free and forced vibration characteristics of composite multilayer TPMS beam with internal defects",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124213",
+        "authors": [
+          "Piotr Jankowski",
+          "Yuewu Wang"
+        ],
+        "institutions": [
+          "Bialystok University of Technology",
+          "Beijing University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "High-performance industrial applications demand advanced composite structures capable of satisfying increasingly demanding engineering requirements. In response, the current investigation introduces the dynamic model of lightweight multilayer beam-like composed of triply periodic minimal surface core and nanocomposite outer layers. The study investigates whether, and to what extent, factors like TPMS architectures, manufacturing- or damage-induced defects, core density gradation, volume fraction and type of nano-reinforcement in the coatings influence free and forced vibration responses of the structure. The proposed hybrid beam model is formulated using Reddy’s third-order shear deformation theory, TPMS homogenization technique as well as Halpin-Tsai scheme, and Mori-Tanaka technique together with Hill’s elastic modulus for GPLs- and CNTs-reinforced layers, respectively. Additionally, the effect of core elliptical crack is taken into account. Free vibration characteristics under various boundary conditions are determined using a numerical meshless Chebyshev-Ritz technique. The formulated initial-boundary value problem is solved using system matrices obtained from the numerical procedure together with Cholesky decomposition, modal vectors and expansion theorem. The convergence study is conducted to demonstrate high efficiency of the proposed technique. The effect of material and geometrical properties of the core and outer layers on shift of beam’s fundamental frequency and forced vibration characteristics are comprehensively demonstrated and discussed. Moreover, the Fast Fourier Transformation spectra and 2D and 3D phase portraits are determined to evaluate the sensitivity of the response to selected structure properties. The obtained results and developed model may provide insights for active vibration control and structural health monitoring system of advanced TPMS-based multilayer composite structures.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7242226748",
+        "doi": "10.1016/j.ultras.2026.108402",
+        "title": "Impact localization and energy identification in CFRP-stiffened curved panels using dual physics-guided multitask graph learning",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108402",
+        "authors": [
+          "Hao Wang",
+          "Xuezhu Lin",
+          "郭丽丽",
+          "Yuan Chen",
+          "Jing Sun",
+          "Lijuan Li"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242305687",
+        "doi": "10.1016/j.ultras.2026.108404",
+        "title": "Piezoelectric atomization of high-viscosity liquids up to 800 cP: The self-heating characteristic on the flow tube internal cavitation atomizer (FTICA)",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108404",
+        "authors": [
+          "Fan Zhang",
+          "Yinhe Wang",
+          "Kaifeng Lu",
+          "Jiana Shen",
+          "Ryan Zhao",
+          "Jianhui Zhang",
+          "Zhenzhen Gui"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7242123298",
+        "doi": "10.1016/j.tust.2026.108341",
+        "title": "A cloud model-based probabilistic resilience framework for underground infrastructure subjected to adjacent construction disturbance",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.tust.2026.108341",
+        "authors": [
+          "Wei Zhang",
+          "Dongmei Zhang",
+          "Zhongkai Huang"
+        ],
+        "institutions": [
+          "Tongji University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242143717",
+        "doi": "10.1016/j.tust.2026.108353",
+        "title": "Spatial differentiation of terminal material loss and eccentric wear in TBM disc cutters: insights from three-dimensional point-cloud analysis",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.tust.2026.108353",
+        "authors": [
+          "张红敏",
+          "Yingjie Wei",
+          "Tong Qiu",
+          "CHEN Jianfu",
+          "Peng Chen",
+          "Nikolai Bobylev"
+        ],
+        "institutions": [],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7241994504",
+        "doi": "10.1016/j.tust.2026.108355",
+        "title": "Deformation characteristics and micro deformation control measures for existing shield tunnel induced by under-crossing of ultra-large-diameter double line shield tunnels: A case study",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.tust.2026.108355",
+        "authors": [
+          "Dongming Cai",
+          "Yu Zhang",
+          "Lianjin Tao",
+          "Minggao Liu",
+          "Qiang Zhang",
+          "Xu Zhao"
+        ],
+        "institutions": [
+          "Beijing University of Technology",
+          "Beijing University of Civil Engineering and Architecture",
+          "Beijing Municipal Engineering Design and Research Institute (China)"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7241997944",
+        "doi": "10.1016/j.tust.2026.108352",
+        "title": "Damage and deformation characteristics of shallow-buried straight-wall arched tunnels under different internal blast scenarios",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.tust.2026.108352",
+        "authors": [
+          "Jiaqi Li",
+          "Mengtao Xia",
+          "Bowen Du",
+          "Minghong Li",
+          "Zhenjian Chen",
+          "Zhouhong Zong"
+        ],
+        "institutions": [
+          "Southeast University",
+          "China Academy of Safety Sciences and Technology",
+          "Fuzhou University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242013898",
+        "doi": "10.1016/j.tust.2026.108350",
+        "title": "An analytical model for the calculation of seepage in deep-buried tunnels under the water-blocking and limited-drainage system",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.tust.2026.108350",
+        "authors": [
+          "Pei Wang",
+          "Qiangyong Zhang",
+          "Kang Duan",
+          "Ruixin Zhang"
+        ],
+        "institutions": [
+          "Shandong University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7242015609",
+        "doi": "10.1016/j.tust.2026.108314",
+        "title": "High-expansion rapid-setting waterborne polyurethane/superabsorbent polymer composite grouting material: A study on SAP modification for sealing large-flow dynamic water inrush in karst conduits",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.tust.2026.108314",
+        "authors": [
+          "Chenyang Ma",
+          "Haotian Tang",
+          "Qingsong Zhang",
+          "Bo Wang",
+          "Rentai Liu",
+          "Zhipeng Zhang",
+          "Junyi Li",
+          "Zhijing Zhu"
+        ],
+        "institutions": [
+          "Shandong University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": [
+      {
+        "id": "https://openalex.org/W7241960045",
+        "doi": "10.1007/s00603-026-06073-y",
+        "title": "Experimental and Entropy-Based Modeling Study on the Thermo-mechanical Behavior and Damage Evolution of Jointed Granite Rock After High Temperature: Implications for High-Temperature Rock Engineering",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1007/s00603-026-06073-y",
+        "authors": [
+          "Shihao Yuan",
+          "Qiang Sun",
+          "Dawei Hu",
+          "Xiting Long",
+          "Jishi Geng",
+          "Weiqiang Zhang",
+          "Siqi Wang",
+          "Jianjun Hu"
+        ],
+        "institutions": [
+          "Xi'an University of Science and Technology",
+          "Chinese Academy of Sciences",
+          "Institute of Rock and Soil Mechanics",
+          "University of Chinese Academy of Sciences",
+          "State Key Laboratory of Geomechanics and Geotechnical Engineering",
+          "Shenzhen University",
+          "China University of Mining and Technology",
+          "Chinese Academy of Geological Sciences"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ]
+  }
+}
