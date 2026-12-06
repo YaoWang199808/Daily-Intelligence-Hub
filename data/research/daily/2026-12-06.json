@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-06",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7242839711",
+        "doi": "10.1016/j.autcon.2026.107413",
+        "title": "Automated rebar spacing measurement using RebarSAM and monocular depth estimation with mixed-reality deployment",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107413",
+        "authors": [
+          "Ziheng Zhang",
+          "Xiaofei Yang",
+          "Yuguang Fu",
+          "Tarutal Ghosh Mondal"
+        ],
+        "institutions": [
+          "Nanyang Technological University",
+          "New York University Abu Dhabi",
+          "Indian Institute of Technology Bhubaneswar"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7244184154",
+        "doi": "10.1016/j.autcon.2026.107405",
+        "title": "Scan-to-simulation pipeline for automated generation of reinforcement-aware member-scale concrete mesostructures",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107405",
+        "authors": [
+          "Xi Huang",
+          "Mao Kurumatani",
+          "Kazuyuki NAKAHATA"
+        ],
+        "institutions": [
+          "National Institute of Technology, Kisarazu College",
+          "Ibaraki University",
+          "Ehime University"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7242818755",
+        "doi": "10.1016/j.ymssp.2026.115344",
+        "title": "Generative Domain Verification For Fault Diagnosis of Reflector Antenna Drive Reducer Under Imbalanced Single-Source Time-Varying Conditions",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115344",
+        "authors": [
+          "Yulin Ma",
+          "Xing Yu Guo",
+          "Jia Wang"
+        ],
+        "institutions": [
+          "Hebei University of Technology",
+          "Beihang University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7242868915",
+        "doi": "10.1016/j.ymssp.2026.115343",
+        "title": "Phase-sensitive topology optimization of Coriolis-coupled harmonic response in vibratory gyroscopes with a port-based connectivity constraint",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115343",
+        "authors": [
+          "Yifan Guo",
+          "Mitsuaki Oshima",
+          "Takayuki Yamada"
+        ],
+        "institutions": [
+          "The University of Tokyo",
+          "Panasonic Holdings Corporation (Japan)"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "This paper proposes a phase-sensitive topology optimization framework for Coriolis vibratory gyroscopes. A prescribed detection phase is directly incorporated into the complex differential sensing response, and the objective promotes response amplification along the prescribed phase axis while suppressing orthogonal and common-mode components. Modal-frequency constraints regulate the drive and sense frequencies. To ensure functional connectivity, a port-based virtual-temperature method (P-VTM) based on an auxiliary reaction–diffusion field is introduced to suppress isolated material regions and preserve mechanical paths among functional ports without requiring a globally prescribed sink boundary. Adjoint sensitivities are derived for the harmonic-response and reaction–diffusion problems. Two- and three-dimensional numerical examples demonstrate connected designs with differential responses aligned with the prescribed phase axes while satisfying modal-frequency and volume constraints.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7243059323",
+        "doi": "10.1016/j.ymssp.2026.115323",
+        "title": "Graph-informed Gaussian processes for transient-based leak detection in water distribution networks",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115323",
+        "authors": [
+          "Qusai Khaled",
+          "Mohamed H. E. Ben Arab",
+          "Moez Louati",
+          "David Ferràs",
+          "Laura Genga",
+          "Uzay Kaymak"
+        ],
+        "institutions": [
+          "Eindhoven University of Technology",
+          "Hong Kong University of Science and Technology",
+          "IHE Delft Institute for Water Education",
+          "Universidad Politécnica de Cartagena"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Data-driven transient-based leak detection in water distribution networks is fundamentally constrained by data scarcity: experimental campaigns yield too few labeled scenarios for robust learning, driving reliance on numerical simulations that fail to generalize to real-world measurements. We propose a graph-informed Gaussian Process Regression (GPR) framework that reconstructs full spatio-temporal pressure fields directly from sparse sensor measurements. Graph Laplacian kernels encode hydraulic network connectivity while composite temporal kernels capture wave propagation, periodicity, and amplitude decay. The framework systematically generates three complementary representations from a single experimental campaign: a high-resolution GPR-reconstructed pressure grid with associated predictive uncertainty, a compact set of kernel hyperparameters with interpretable components, and a Method of Characteristics simulation, all benchmarked against direct experimental training using a convolutional autoencoder with dual regression and classification heads, evaluated under leave-one-out cross-validation on the Beacon Hill field-scale dataset (17 active-leak scenarios, 2 non-leak controls, and 8 pressure sensors). MOC-trained models degrade sharply on experimental data (51.06 m localization error, 17.06% pipe classification) despite strong simulated performance (11.24 m, 89.50%), confirming the simulation-to-reality gap. Models trained on GPR hyperparameters achieve the best localization overall (14.49 m mean absolute error), outperforming all representations. The proposed framework offers an explainable, data-efficient solution for leak localization under sparse monitoring conditions.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7243540731",
+        "doi": "10.1016/j.ymssp.2026.115310",
+        "title": "CAST: Calibrated Aligned Selective Training for high-speed train bearing remaining useful life prediction",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115310",
+        "authors": [
+          "Tongyang Pan",
+          "Qing Zhou",
+          "Yuntian Ta",
+          "Jingsong Xie",
+          "Tiantian Wang"
+        ],
+        "institutions": [
+          "Central South University",
+          "Hunan University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7244105346",
+        "doi": "10.1016/j.ymssp.2026.115291",
+        "title": "A layered multi-domain analytical modeling method for stepped-rib cylindrical shells with non-uniform wall thickness",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115291",
+        "authors": [
+          "Ziyu Shen",
+          "Liang Wang",
+          "Jun Wang",
+          "Haoren Feng",
+          "Sai Li",
+          "Boyu Shi"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7244226578",
+        "doi": "10.1016/j.ymssp.2026.115330",
+        "title": "Latent-space multi-source heterogeneous conditional diffusion modeling for missing bridge displacement reconstruction in SHM",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115330",
+        "authors": [
+          "Yong Liu",
+          "Shengkui Di",
+          "Qiyang Liu",
+          "Jingwei Zhang"
+        ],
+        "institutions": [
+          "Lanzhou Jiaotong University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7197033112",
+        "doi": "10.1016/j.measurement.2026.124107",
+        "title": "Multipath ghosts recognition based on Geometrically Constrained Point Attention Network for millimeter wave radar",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124107",
+        "authors": [
+          "Weiyi Li",
+          "Shisheng Guo",
+          "Yulin Wu",
+          "Luyue Huang",
+          "Chuyi Zhou",
+          "Yuxuan Ma",
+          "Guolong Cui"
+        ],
+        "institutions": [
+          "University of Electronic Science and Technology of China"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242378318",
+        "doi": "10.1016/j.measurement.2026.124106",
+        "title": "Shaft voltage harmonic patterns as diagnostic indicators of shaft earthing system performance in turbo-generators",
+        "published": "2026-12-03",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124106",
+        "authors": [
+          "Katudi Oupa Mailula",
+          "Akshay Kumar Saha"
+        ],
+        "institutions": [
+          "University of KwaZulu-Natal"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242463197",
+        "doi": "10.1016/j.measurement.2026.124072",
+        "title": "Edge-oriented breath measurement using surface acoustic wave humidity sensing and spiking neural networks for closed-set subject classification",
+        "published": "2026-12-03",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124072",
+        "authors": [
+          "Chengzhi Zhang",
+          "Huimin Liu",
+          "Mingji Li"
+        ],
+        "institutions": [
+          "Tianjin University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7242468116",
+        "doi": "10.1016/j.measurement.2026.123984",
+        "title": "A dual-wavelength optical COD sensor with turbidity compensation and embedded implementation: laboratory evaluation and preliminary seawater validation",
+        "published": "2026-12-03",
+        "url": "https://doi.org/10.1016/j.measurement.2026.123984",
+        "authors": [
+          "Yanshan Han",
+          "Weihe Feng",
+          "Yunhui Zhang",
+          "Zongqi Cai",
+          "冯巍巍"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Yantai Institute of Coastal Zone Research",
+          "Shandong University of Science and Technology",
+          "University of Chinese Academy of Sciences"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242494232",
+        "doi": "10.1016/j.measurement.2026.123970",
+        "title": "Cluster-guided weak-label learning for interpretable operational-state monitoring in wastewater treatment",
+        "published": "2026-12-03",
+        "url": "https://doi.org/10.1016/j.measurement.2026.123970",
+        "authors": [
+          "Chi Kim Thi Duong",
+          "An The Huynh",
+          "Thanh Q. Nguyen"
+        ],
+        "institutions": [
+          "Thu Dau Mot University",
+          "Trường ĐH Nguyễn Tất Thành"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242522121",
+        "doi": "10.1016/j.measurement.2026.124079",
+        "title": "A digital twin-based trust distortion measurement approach for social network group decision-making",
+        "published": "2026-12-03",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124079",
+        "authors": [
+          "Yibin Xiao",
+          "Bingzhen Sun",
+          "Xiaoli Chu"
+        ],
+        "institutions": [
+          "Xidian University",
+          "Guangzhou University of Chinese Medicine",
+          "Guangdong Provincial Hospital of Chinese Medicine"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242300452",
+        "doi": "10.1016/j.measurement.2026.124087",
+        "title": "Multimodal multi-task learning for intelligent measurement and analysis of oil and gas lifting systems",
+        "published": "2026-12-02",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124087",
+        "authors": [
+          "Xin-Yan Wang",
+          "Liming Zhang",
+          "Kai Zhang",
+          "Piyang Liu"
+        ],
+        "institutions": [
+          "China University of Petroleum, East China",
+          "Qingdao University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242233600",
+        "doi": "10.1016/j.measurement.2026.124132",
+        "title": "High-precision detection of characteristic component CO in SF6 and SF6/N2 mixture for gas-insulated equipment monitoring",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124132",
+        "authors": [
+          "Boya Chen",
+          "安昊 蒋",
+          "Chunlin Li",
+          "Deng Jin",
+          "Enze Zhang",
+          "Zhang Chaohai"
+        ],
+        "institutions": [
+          "Nanjing University of Aeronautics and Astronautics"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242253670",
+        "doi": "10.1016/j.measurement.2026.124090",
+        "title": "Conditional residual-domain enhancement for distributed acoustic sensing under weak-signal leakage",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124090",
+        "authors": [
+          "Yuxing Duan",
+          "Shangming Du",
+          "Tianwei Chen",
+          "Can Guo",
+          "Song Wu",
+          "Lei Liang"
+        ],
+        "institutions": [
+          "Wuhan University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242376217",
+        "doi": "10.1016/j.measurement.2026.124170",
+        "title": "MSDB-DCN: A multi-scale dual-branch dynamic convolutional network for fault diagnosis of wind turbine gearbox",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124170",
+        "authors": [
+          "Zixuan Wang",
+          "Lin Zeng",
+          "Pengwei Jia",
+          "Jili He",
+          "Keyun Zhuang",
+          "Donglin Yan"
+        ],
+        "institutions": [
+          "Ningxia Normal University",
+          "Wuhan Donghu University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7242953430",
+        "doi": "10.1016/j.engstruct.2026.124322",
+        "title": "Experimental study on punching of reinforced concrete slab bridges",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124322",
+        "authors": [
+          "Juuso Auvinen",
+          "Anssi Laaksonen"
+        ],
+        "institutions": [
+          "Tampere University of Applied Sciences",
+          "Tampere University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "The thickness and load-bearing capacity of reinforced concrete slab bridges are often governed by the punching phenomenon. Although punching models have developed considerably in recent decades, questions remain regarding their application to slab bridges. In punching design and research, slab-column connections are typically classified into three groups: internal, edge and corner columns. Edge columns in slab bridges are usually located far from the slab edge and do not fall into any of these groups. Thus, there is a need for reasonable ways to assess the punching strength of the edge columns in slab bridges. Additionally, slab bridges often have variable slab thickness between the edge column and the slab edge, which may affect the punching behaviour of the bridge. This paper presents an experimental program of five reinforced concrete slabs and analyses the results. The experimental program consists of four slabs on two columns and one reference slab on one column. The slabs represented the intermediate support area of a slab bridge with two columns at each support. The distance between the column and the slab edge varied, and one slab had a variable slab thickness between the column and the slab edge. Based on the test results, the location of the edge column and the variable slab thickness both affect the failure type and load – relative punching capacity decreased 7% compared to the reference specimen and failure mode changed from internal punching to edge punching failure when column was located closer to the edge of the slab or variable thickness was introduced. The results were analysed using Critical Shear Crack Theory and EC2:2023. These models performed well, when used with proposals presented in this paper considering the punching of the edge column of a slab bridge.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7243147513",
+        "doi": "10.1016/j.engstruct.2026.124220",
+        "title": "Mechanics and ultimate behavior of grouted sleeve connections in precast RC column–foundation systems: An integrated experimental–numerical study",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124220",
+        "authors": [
+          "Tran-Hung Cuong",
+          "Myounggyu Shin",
+          "Do Hak Kim",
+          "Tran-Van Han",
+          "Kihak Lee"
+        ],
+        "institutions": [
+          "Ho Chi Minh City University of Transport",
+          "Sejong University",
+          "Institut National des Sciences Appliquées de Rennes",
+          "Laboratoire de génie civil et génie mécanique"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7244916426",
+        "doi": "10.1016/j.engstruct.2026.124256",
+        "title": "Simplified fire design method for axially loaded concrete encased steel slender columns with high-strength materials",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124256",
+        "authors": [
+          "Jie Li",
+          "David Medall",
+          "M.L. Romero",
+          "Ana Espinós"
+        ],
+        "institutions": [
+          "Universitat Politècnica de València"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "The increasing use of high-strength materials requires reliable fire resistance verification and design methods to ensure structural safety. However, research on the fire-resistant design of high-strength concrete-encased steel (CES) composite columns remains limited. This paper systematically evaluates the applicability of existing fire design methods for axially loaded CES composite columns under fire conditions. The results indicate that the existing code-based methods are unable to simultaneously achieve high prediction accuracy and engineering practicality for high-strength CES composite columns under fire conditions. To address this issue, a specific simplified fire design method for CES columns was developed based on the EN 1994–1–2 framework, using thermal and mechanical finite element analyses. First, 188 thermal case analyses were conducted to investigate the temperature distribution characteristics of CES composite columns. Using the equivalent temperature concept, simplified calculation formulas were developed for different representative parts of the cross-section. Subsequently, 1536 thermo-mechanical case analyses were performed to assess and improve the existing simplified design method in EN 1994–1–2 for composite columns. As the lack of flexural stiffness reduction coefficients specifically developed for CES columns may lead to unsafe predictions, a set of flexural stiffness reduction coefficients was derived in this investigation and incorporated into the proposed method. As a novelty for future code additions, the proposed simplified design method is applicable to CES columns incorporating high-strength materials, thereby significantly extending the current applicability limits of EN 1994–1–2. Comparisons with experimental results demonstrate that the proposed method provides accurate and safe predictions, indicating its potential for future incorporation into EN 1994–1–2.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7244014157",
+        "doi": "10.1016/j.ultras.2026.108403",
+        "title": "Projection-based shear wave speed estimation in ultrasound time-harmonic elastography",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108403",
+        "authors": [
+          "Mahsa Sotoodeh Ziksari",
+          "Chaoran Han",
+          "Andreas Austeng",
+          "Sven Peter Näsholm",
+          "Sverre Holm",
+          "Yücel Karabiyik"
+        ],
+        "institutions": [
+          "University of Oslo"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7244240056",
+        "doi": "10.1016/j.ultras.2026.108412",
+        "title": "Spin-locked mode-selective unidirectional emission of elastic waves in linear defect phononic crystal waveguide",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108412",
+        "authors": [
+          "Weitao Yuan",
+          "Jinfeng Zhao"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
