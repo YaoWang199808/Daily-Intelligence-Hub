@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-08",
+  "journals": {
+    "Automation in Construction": [],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7247204794",
+        "doi": "10.1016/j.ymssp.2026.115350",
+        "title": "Force-error perception-driven machining contour accuracy enhancement for robotic milling of deep cavity casing mockup",
+        "published": "2026-12-07",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115350",
+        "authors": [
+          "Chang Ni",
+          "Fangfang Dong",
+          "Xiaoqing Tian",
+          "Jiang Han"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7246970795",
+        "doi": "10.1016/j.ymssp.2026.115332",
+        "title": "Nonlinear vibration behavior analysis of rotor systems arising from non-uniform contact in rolling bearings",
+        "published": "2026-12-06",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115332",
+        "authors": [
+          "Chunyue Gao",
+          "Yang Liu",
+          "Yulai Zhao",
+          "Jiahui Wang",
+          "Xiaoyu Pan",
+          "Mingliang Shi",
+          "Zhou Zhuang",
+          "Xingyu Tai",
+          "Yuanping Xia",
+          "Hui Ma"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7242589998",
+        "doi": "10.1016/j.measurement.2026.123953",
+        "title": "Mamba-based dual-stream network with prototype enhancement for cross-domain few-shot hyperspectral image classification",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.measurement.2026.123953",
+        "authors": [
+          "Lin Wei",
+          "Haonan Zheng",
+          "Yuping Yin",
+          "Zhiyuan Qu",
+          "Jing Zhao"
+        ],
+        "institutions": [
+          "Liaoning Technical University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242443592",
+        "doi": "10.1016/j.measurement.2026.124164",
+        "title": "Measurement and analysis of pulse morphology for identifying erosion-effective regions in ultrasonically pulsating water jets",
+        "published": "2026-12-04",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124164",
+        "authors": [
+          "Kevin Miranda",
+          "Akash Nag",
+          "Michal Zeleňák",
+          "Munish Kumar Gupta",
+          "Smit Pancholi",
+          "Alice Chlupová",
+          "Jakub Poloprudský",
+          "Sergej Hloch"
+        ],
+        "institutions": [
+          "Czech Academy of Sciences",
+          "Czech Academy of Sciences, Institute of Geonics",
+          "Opole University of Technology",
+          "Czech Academy of Sciences, Institute of Physics of Materials"
+        ],
+        "journal": "Measurement",
+        "abstract": "Quantitative characterization of pulse morphology is essential for understanding how ultrasonically pulsating water jets (PWJs) evolve prior to impact and how this evolution influences material erosion. This study presents an image-based measurement methodology for identifying erosion-effective standoff regions from pulse-morphology characteristics. High-speed visualization was performed over a 50 mm jet-development region at supply pressures of 10, 20, and 30 MPa. A measurement workflow comprising image normalization, watershed-based segmentation, pulse tracking, and geometric characterization was developed to quantify pulse area, equivalent diameter, circularity, and symmetry along the jet axis. Kernel density estimation (KDE) was then used to identify standoff-distance intervals containing coherent and mature pulse structures. The identified regions were located at 6.5–9.5 mm, 15–17 mm, and 25–29 mm for supply pressures of 10, 20, and 30 MPa, respectively. Independent validation using three-dimensional optical profilometry and scanning electron microscopy demonstrated close agreement between these regions and the experimentally measured maxima of erosion volume occurring at approximately 6, 16, and 28 mm. The results show that pulse morphology provides measurable indicators of pulse maturity and erosion effectiveness, establishing a direct link between pre-impact jet evolution and material response. To extend the methodology to intermediate operating conditions, a CNN-ConvLSTM model was employed as a supporting tool to reconstruct pulse-image sequences at 15 and 25 MPa. The reconstructed sequences preserved the principal pulse morphology and pulsation characteristics and yielded predicted erosion-effective regions near 11 and 21 mm, respectively. The proposed framework provides a non-contact measurement approach for identifying erosion-effective PWJ operating regions.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7213626230",
+        "doi": "10.1016/j.measurement.2026.124151",
+        "title": "Self-powered triboelectric dual-modal soft gripper with integrated size and material perception",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124151",
+        "authors": [
+          "Yan Zhong",
+          "Chenghua Shen",
+          "Meng Hu",
+          "Guanggui Cheng",
+          "Yuchun Peng"
+        ],
+        "institutions": [
+          "Jiangsu University",
+          "Wenzhou Vocational College of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242402252",
+        "doi": "10.1016/j.measurement.2026.124169",
+        "title": "Measurement-based assessment of source load sensitivity and near-field PU inlet boundary implementation in one-dimensional duct acoustics",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124169",
+        "authors": [
+          "Muhammad Danish Idrees",
+          "Touraj Hashempour",
+          "Zengxin Gao",
+          "Carlo Pestelli",
+          "Petros Lappas",
+          "Xu Wang",
+          "Iman Chitsaz",
+          "Maciej Mikulski"
+        ],
+        "institutions": [
+          "University of Vaasa",
+          "RMIT University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Accurate prediction of low-frequency duct acoustics requires inlet and outlet boundary conditions that represent the coupled physical system. This study presents an experimental procedure for evaluating how source quantities measured independently of a duct should be implemented in a connected one-dimensional model. A piston-shaker source was tested under contrasting open- and closed-end loads at two excitation levels. Although the source-plane acoustic impedances differed substantially, the geometric piston volume velocity varied by only approximately ±0.5 dB over 100–1000 Hz, indicating weak mechanical load sensitivity. The source was then characterized with the duct disconnected using co-located near-field pressure–particle-velocity (PU) measurements, with a mean pressure–particle-velocity coherence of 0.979. The measured source quantities were evaluated using two inlet formulations: direct volume-velocity prescription, for which the imposed volume velocity is independent of the connected duct impedance, and a PU-parameterized load-coupled formulation, for which the inlet volume velocity varies with that impedance. Direct prescriptions of the PU-derived and piston-derived volume velocities produced broadband root-mean-square errors (RMSEs) in sound pressure level of 16.94 and 14.24 dB, respectively, demonstrating that weak mechanical load sensitivity alone is insufficient to justify a prescribed-volume-velocity inlet boundary. Retaining source-load coupling reduced the RMSE to 6.56 dB with the classical Levine–Schwinger termination. For the investigated semi-confined outlet, the frequency-dependent loss-augmented termination (FDLAT) provided a configuration-specific calibrated fit, further reducing the broadband SPL RMSE to 3.89 dB and improving agreement in resonance amplitudes and frequency positions. The results distinguish mechanical source load sensitivity from acoustic boundary validity and demonstrate a measurement-based route for transferring independently characterized near-field PU data to a connected duct model when source–load coupling is retained.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7242409092",
+        "doi": "10.1016/j.measurement.2026.124124",
+        "title": "Enhanced super-resolution union recurrent all-pairs field transforms: A joint deep learning method for super-resolution and optical flow estimation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124124",
+        "authors": [
+          "Qinyou Deng",
+          "Hongyang Dai",
+          "Jiayu Cheng",
+          "Ran Li"
+        ],
+        "institutions": [
+          "University of Shanghai for Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7242413086",
+        "doi": "10.1016/j.measurement.2026.124160",
+        "title": "Development and field tests of a deep-sea side-scan optical imaging system",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124160",
+        "authors": [
+          "Zihao Wei",
+          "Shuai Guan",
+          "Lu Dong",
+          "Wang Zihao",
+          "Xilin Zhang",
+          "Jinjia Guo"
+        ],
+        "institutions": [
+          "Ocean University of China",
+          "Ministry of Natural Resources",
+          "Qingdao Institute of Marine Geology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242429940",
+        "doi": "10.1016/j.measurement.2026.124082",
+        "title": "Multi-regional electrical measurement time series forecasting based on temporal decomposition and spatiotemporal fusion",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124082",
+        "authors": [
+          "Sen Xiang",
+          "Furong Zhang",
+          "Yuxuan Luo",
+          "Huiping Deng"
+        ],
+        "institutions": [
+          "Wuhan University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242445324",
+        "doi": "10.1016/j.measurement.2026.124143",
+        "title": "A novel iFEM-based methodology for monitoring hanger forces in suspension bridges",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124143",
+        "authors": [
+          "Jacopo Bardiani",
+          "Alfredo Cigada",
+          "Claudio Sbarufatti"
+        ],
+        "institutions": [
+          "Fondazione Politecnico di Milano",
+          "Politecnico di Milano"
+        ],
+        "journal": "Measurement",
+        "abstract": "This study presents a novel methodology based on the inverse finite element method (iFEM) for the structural health monitoring of suspension bridges, enabling the indirect estimation of hanger force variations from strain measurements acquired exclusively along the bridge deck. The proposed framework exploits discrete strain measurements collected through fiber Bragg grating (FBG) sensors to reconstruct the full-field deck displacement using iFEM, without requiring prior knowledge of external loads and their locations. Following the iFEM reconstruction, the vertical displacements at the hanger connection points are extracted and processed through a precomputed flexibility matrix to directly estimate the corresponding hanger force variations. This two-stage strategy extends the capabilities of iFEM beyond conventional displacement reconstruction, providing information on the force redistribution within the suspension system without requiring direct instrumentation of all hangers or prior knowledge of the operational loads. The methodology is experimentally validated on a 1:250-scale three-span suspension bridge model subjected to both static and dynamic moving loads. FBG sensors installed along the deck provide the strain measurements required for iFEM reconstruction, while independent laser displacement measurements are used to assess the reconstructed displacement field. Additional FBG sensors installed on selected representative hangers of the central span provide direct force measurements for validation of the estimated hanger force variations. The experimental validation yielded average relative differences of 10.8% for deck deflections and 14.3% for hanger-force variations under static loading, while the corresponding mean percentage differences under dynamic loading were 11.3% and 18.4%, respectively. These findings demonstrate the feasibility of the proposed approach for indirect hanger-force monitoring under controlled laboratory conditions and support its potential for future real-time SHM applications.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7242455238",
+        "doi": "10.1016/j.measurement.2026.124123",
+        "title": "RC-SLAM: Normal-guided neural implicit LiDAR SLAM for accurate and consistent 3D mapping",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124123",
+        "authors": [
+          "Sen Li",
+          "Jinping Guo",
+          "Hezhao Liu",
+          "Jialuo Yang",
+          "Jihao Xu",
+          "Huaizhou Li"
+        ],
+        "institutions": [
+          "Zhengzhou University of Light Industry"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242467885",
+        "doi": "10.1016/j.measurement.2026.124042",
+        "title": "Model-free calibration for polarimetry with multi-photoelastic modulator using maximum likelihood estimation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124042",
+        "authors": [
+          "Wenlong Chen",
+          "Xiuguo Chen",
+          "Yuhang Tang",
+          "Keran Yu",
+          "Ling Chen",
+          "Shiyuan Liu"
+        ],
+        "institutions": [
+          "Huazhong University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7246202059",
+        "doi": "10.1016/j.engstruct.2026.124247",
+        "title": "Fatigue risk assessment of vibration control-integrated lattice-tubular hybrid wind turbine towers",
+        "published": "2026-12-06",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124247",
+        "authors": [
+          "Yi Zhang",
+          "Dong Zhou",
+          "Ahmed Elgammal",
+          "Kaoshan Dai",
+          "Oguz C. Celik",
+          "Junlin Heng",
+          "Yongxue Li",
+          "Qinlin Cai"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7246297517",
+        "doi": "10.1016/j.engstruct.2026.124263",
+        "title": "A flexibility index and validity envelope for the planar pile-load distribution in large bridge pile groups",
+        "published": "2026-12-06",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124263",
+        "authors": [
+          "Sandesh Lamsal",
+          "Rubi Bhandari",
+          "Jiayi Ding",
+          "Daniel Castillo"
+        ],
+        "institutions": [
+          "University of Miami",
+          "Florida International University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7246700752",
+        "doi": "10.1016/j.engstruct.2026.124255",
+        "title": "Theoretical aspects of shareable imperfection measurements for the buckling analysis of cylindrical shells",
+        "published": "2026-12-06",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124255",
+        "authors": [
+          "Z. Sadovský",
+          "J. Kriváček",
+          "Milan Sokol"
+        ],
+        "institutions": [
+          "Slovak University of Technology in Bratislava",
+          "Slovak Academy of Sciences",
+          "Institute of Construction and Architecture of the Slovak Academy of Sciences"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7246834716",
+        "doi": "10.1016/j.ultras.2026.108410",
+        "title": "Biot-based modeling of ultrasonic wave propagation in porous aircraft icing: model assessment and global sensitivity analysis",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108410",
+        "authors": [
+          "Yang Zhang",
+          "Yan Wang",
+          "Yuan Wang",
+          "Chunling Zhu"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
