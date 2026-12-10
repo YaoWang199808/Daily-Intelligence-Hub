@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-10",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7248822304",
+        "doi": "10.1016/j.autcon.2026.107420",
+        "title": "Automation across the construction lifecycle: PRISMA-aligned review of pre-construction, off-site production, and on-site robotics",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107420",
+        "authors": [
+          "Hadil Helaly",
+          "Ayman Halabya"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7248873378",
+        "doi": "10.1016/j.autcon.2026.107419",
+        "title": "3D vibration sensing and multi-scale temporal deep learning for subgrade compaction quality assessment",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107419",
+        "authors": [
+          "Bingyi Li",
+          "Zhichao Gong",
+          "Yonghui Chen",
+          "Gangfeng Yao",
+          "Wenhao Shi",
+          "Feng Shen"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7248757238",
+        "doi": "10.1016/j.autcon.2026.107418",
+        "title": "Domain-adaptive multi-level framework for automated bridge component condition rating using textual inspection reports",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107418",
+        "authors": [
+          "Chengzhang Chai",
+          "Haijiang Li",
+          "Yan Gao",
+          "Jiucai Liu",
+          "Kehong Chen",
+          "安文斌"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248813269",
+        "doi": "10.1016/j.autcon.2026.107422",
+        "title": "Stepwise integration of correlation and connectivity: Hybrid machine learning and graph-based approach for GIS data completion in water distribution systems",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107422",
+        "authors": [
+          "Yipeng Wu",
+          "Guancheng Guo",
+          "Shuming Liu",
+          "赵赟峰",
+          "Zoran S. Kapelan"
+        ],
+        "institutions": [
+          "Delft University of Technology",
+          "Tsinghua University"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7204671038",
+        "doi": "10.1016/j.ymssp.2026.115367",
+        "title": "Self-data-driven remaining useful life prediction for semi-observable systems by integrating online monitoring data and offline inspection measurements",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115367",
+        "authors": [
+          "Yaguo Lei",
+          "Pengcheng Xu",
+          "Shuo Wang",
+          "Naipeng Li",
+          "Qinghua Wang",
+          "Mingrui Zhang",
+          "武通海"
+        ],
+        "institutions": [
+          "Xi'an Jiaotong University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248827001",
+        "doi": "10.1016/j.ymssp.2026.115368",
+        "title": "Dynamics analysis of turbine rotor under multidimensional ellipsoidal convex uncertainties",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115368",
+        "authors": [
+          "Mingming Shi",
+          "Huacong Yuan",
+          "Zeyu Jia",
+          "Zongzhan Gao",
+          "Yongfeng Yang"
+        ],
+        "institutions": [
+          "Northwestern Polytechnical University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248828271",
+        "doi": "10.1016/j.ymssp.2026.115341",
+        "title": "An artificial intelligence surrogate model-based safety boundary identification and high-reliability design method for compressor rotor systems",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115341",
+        "authors": [
+          "Qixin Wang",
+          "Huaitao Shi",
+          "Chengying Zhao",
+          "Fengxia He",
+          "Lichao Zhao",
+          "Tao Li",
+          "Mandi Li"
+        ],
+        "institutions": [
+          "Shenyang Jianzhu University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7242835189",
+        "doi": "10.1016/j.measurement.2026.124159",
+        "title": "Effects of acoustic black hole unit cells and connection types on broken-wire localization performance of waveguide rods",
+        "published": "2026-12-05",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124159",
+        "authors": [
+          "Shengli Li",
+          "Hao Wu",
+          "Jinlong Zhu",
+          "Huan Xiao",
+          "Yanqi Wu",
+          "Guangming Wu",
+          "Yiqing Zhao"
+        ],
+        "institutions": [
+          "Zhengzhou University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7203637727",
+        "doi": "10.1016/j.measurement.2026.124167",
+        "title": "Leakage monitoring of underground grain silos based on power-duration-modulated actively heated fiber optics sensing technology",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124167",
+        "authors": [
+          "Longxiang Wang",
+          "Tianran Han",
+          "Xin Wang",
+          "Zhen Sun",
+          "Jingyi Fang",
+          "Zhishen Wu"
+        ],
+        "institutions": [
+          "Southeast University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242606516",
+        "doi": "10.1016/j.measurement.2026.124158",
+        "title": "A cloud-edge collaborative IoT framework for multi-scale structural safety assessment using commodity smartphones",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124158",
+        "authors": [
+          "Yixian Li",
+          "Zhaohan Huang",
+          "Zhipeng Zhao",
+          "Di Su",
+          "Ying Lei"
+        ],
+        "institutions": [
+          "Xiamen University",
+          "The University of Tokyo",
+          "Nanjing University",
+          "Tongji University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242619957",
+        "doi": "10.1016/j.measurement.2026.124114",
+        "title": "Continuous hand kinematic estimation with limited calibration: Source-free temporal-spectral knowledge banks and online adaptation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124114",
+        "authors": [
+          "Chengwen Liu",
+          "Bo Li",
+          "Yinghao Zhang",
+          "Zhuoyue Chang",
+          "Hong Peng",
+          "Zhe Huang",
+          "Hao Peng"
+        ],
+        "institutions": [
+          "Lanzhou University",
+          "Beihang University",
+          "Hong Kong Metropolitan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242621228",
+        "doi": "10.1016/j.measurement.2026.124161",
+        "title": "A physically constrained ERT approach for quantitative solids concentration estimation in tailings slurry pipelines",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124161",
+        "authors": [
+          "Yue Xiong",
+          "Chenming Zhang",
+          "Thierry Boré",
+          "Guanxi Yan",
+          "Yuyang Zhu",
+          "Yucheng Shen",
+          "David John Williams"
+        ],
+        "institutions": [
+          "The University of Queensland"
+        ],
+        "journal": "Measurement",
+        "abstract": "Monitoring solids concentration in tailings slurry pipelines is essential for efficient transport and process control, whereas conventional nuclear densitometers involve radiation-related operational and regulatory constraints. A physically constrained Electrical Resistance Tomography (ERT) approach is proposed for quantitative solids concentration estimation in coal tailings slurry. This study combined independent laboratory electrical characterisation of the coal tailings slurry with gate-controlled slurry flow experiments incorporating ERT monitoring. The laboratory measurements were used to establish a conductivity model relating bulk conductivity, pore water conductivity, and solids concentration while accounting for surface conduction. In the flow experiments, ERT resistance measurements were converted to an equivalent bulk conductivity and then to solids concentration using the independently established conductivity model, without relying on quantitative tomographic image reconstruction. Across 26 concentration conditions ranging from 24.72 to 36.30 wt% under controlled laboratory conditions, the ERT estimated concentrations showed close agreement with the measured solids concentrations, with an overall MAE of 0.4864 percentage points and R 2 = 0.9593. By linking ERT measurements to independently characterised slurry electrical behaviour, the proposed approach provides a physically constrained, non-nuclear framework for quantitative solids concentration monitoring in slurry pipelines.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242834538",
+        "doi": "10.1016/j.measurement.2026.124165",
+        "title": "Triboelectric sensing for high-precision online monitoring of rotating machinery eccentricity",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124165",
+        "authors": [
+          "Yinglong Shang",
+          "Jianfeng Tang",
+          "Lingqin Meng",
+          "Baicheng Zheng",
+          "Jianhai Zhang",
+          "Yong Hu"
+        ],
+        "institutions": [
+          "Jilin University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7243586796",
+        "doi": "10.1016/j.measurement.2026.124173",
+        "title": "Weak-echo rotational Doppler measurement using physics-constrained posterior tracking in a directly generated petal-like beam detection system",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124173",
+        "authors": [
+          "Zhongyuan Jin",
+          "闫仁鹏",
+          "Tian Wu",
+          "Jiamei Chi",
+          "Li Jiang",
+          "Xinqiu Ma",
+          "Xuhang Fan",
+          "Xudong Li"
+        ],
+        "institutions": [
+          "Harbin Institute of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7246651120",
+        "doi": "10.1016/j.measurement.2026.124194",
+        "title": "A pseudo thevenin approach for voltage stability assessment using local bus measurements",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124194",
+        "authors": [
+          "Talha Enes Gümüş",
+          "Selçuk Emiroğlu",
+          "Mehmet Ali Yalçın",
+          "Mustafa Turan",
+          "Barış Cevher",
+          "Nihat Pamuk"
+        ],
+        "institutions": [
+          "Sakarya University",
+          "Zonguldak Bülent Ecevit University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7246831622",
+        "doi": "10.1016/j.measurement.2026.124192",
+        "title": "Gap detection method for wafer stage absolute position based on hybrid demodulation technique combining improved FFT and KNN",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124192",
+        "authors": [
+          "Tan Jiahang",
+          "Qin Feng",
+          "Weijian Kang",
+          "Ning Wang",
+          "Jie Zhang",
+          "Yong Zhu"
+        ],
+        "institutions": [
+          "Chongqing University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7246921567",
+        "doi": "10.1016/j.measurement.2026.124187",
+        "title": "A multi-angle synchronous wide-temperature calibration and compensation methodology for thermal convection MEMS accelerometers",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124187",
+        "authors": [
+          "Yonglei Shi",
+          "Erqian Ma",
+          "Jun Kong",
+          "Liang Zhao",
+          "Lijie Zhou",
+          "Ruilin Hao",
+          "Tiebi Zhang"
+        ],
+        "institutions": [
+          "Hebei University of Water Resources and Electric Engineering"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7162505007",
+        "doi": "10.1016/j.engstruct.2026.124210",
+        "title": "Carbon-efficient design strategies for mitigating footfall vibration in steel-framed floor systems",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124210",
+        "authors": [
+          "Skylar Farrow",
+          "Nathan Collin Brown",
+          "Ryan L. Solnosky"
+        ],
+        "institutions": [
+          "Pennsylvania State University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248835400",
+        "doi": "10.1016/j.engstruct.2026.124333",
+        "title": "Shake-table-based real-time hybrid simulation of a nuclear containment-tank system: Framework development and equivalent-benchmark validation",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124333",
+        "authors": [
+          "Xiaohui Dong",
+          "Zhenyun Tang",
+          "Hao Liu",
+          "Di Yao",
+          "Wu Lihua",
+          "Xiuli Du",
+          "Tao Wang",
+          "Tony T.Y. Yang"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7168300993",
+        "doi": "10.1016/j.engstruct.2026.124259",
+        "title": "A drive-by PBSHM framework for bridge damage detection under temperature variability",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124259",
+        "authors": [
+          "Jiangyu Zeng",
+          "Qipei Mei",
+          "Nima Shirzad‐Ghaleroudkhani",
+          "Maziar Jamshidi",
+          "Mustafa Gül"
+        ],
+        "institutions": [
+          "University of Alberta"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 1,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248809375",
+        "doi": "10.1016/j.engstruct.2026.124321",
+        "title": "Acoustic black hole based continuous-phase elastic metasurfaces for multifunctional flexural wave manipulations",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124321",
+        "authors": [
+          "Zhiqiang Li",
+          "Zeyang Bi",
+          "Yongbin Zhang",
+          "Yongyao Chen",
+          "Jun Jie Yang",
+          "Liuxian Zhao"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248812708",
+        "doi": "10.1016/j.engstruct.2026.124150",
+        "title": "A new column damage state classification for performance-based seismic assessment of temporary bridges",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124150",
+        "authors": [
+          "SeyyedMahdi Kashizadeh",
+          "Floriana Petrone",
+          "Sashi K. Kunnath"
+        ],
+        "institutions": [
+          "University of Nevada, Reno",
+          "University of California, Davis"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248834424",
+        "doi": "10.1016/j.engstruct.2026.124332",
+        "title": "Evaluation of restraining force in buckling-restrained braces with steel and bamboo casing",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124332",
+        "authors": [
+          "Ziling Xiao",
+          "XiangFei Zhang",
+          "Yan Xiao"
+        ],
+        "institutions": [
+          "University of Illinois Urbana-Champaign",
+          "Zhejiang University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7248836844",
+        "doi": "10.1016/j.engstruct.2026.124253",
+        "title": "Bending and shear failure of CLT: Layerwise model with tensile damage and delamination",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124253",
+        "authors": [
+          "G. Blondet",
+          "Jérémy Bleyer",
+          "Arthur Lebée"
+        ],
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "École nationale des ponts et chaussées",
+          "Laboratoire Navier",
+          "Institut Polytechnique de Paris",
+          "Université Gustave Eiffel"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "A stress based layerwise model is introduced and extended with phase-field and cohesive models to describe tensile damage in layers and delamination at interfaces, in order to simulate CLT panels. First, material parameters are selected based on a literature review, and the sensitivity of the model to these parameters is assessed. Then, we compare the predictions of the model and experimental results from three four-point bending tests on five-layer CLT. The proposed layerwise approach comes out relevant for modeling the behavior of CLT panels at the structural scale. Two global failure modes are observed in experiments, either a shear failure or a bending failure. While each mode is associated with either predicted delamination or predicted tensile damage, respectively, the model proposes more detailed failure profile as a combination of these two predicted mechanisms across the layup.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7248877824",
+        "doi": "10.1016/j.engstruct.2026.124254",
+        "title": "Direct parametric formulation of a multi-nut joint element for system-level dynamic analysis of space structures",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124254",
+        "authors": [
+          "Hassan Jalali",
+          "Dylan J. Brown",
+          "Hamed Farokhi",
+          "Elias Obreque",
+          "Robert T. Wicks"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7248802114",
+        "doi": "10.1016/j.ultras.2026.108373",
+        "title": "Contrast-free super-resolution ultrasound imaging of the rat brain: Validation with PD, ULM and micro-CT",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108373",
+        "authors": [
+          "Natalia Perez Jimenez",
+          "Emma Kanchana Ertner Bengtsson",
+          "L. Hansen",
+          "Eszter Olga Révész",
+          "Karin Larsen",
+          "Borislav Gueorguiev Tomov",
+          "Amy McDermott",
+          "Andre Ráth",
+          "Mostafa Amin Naji",
+          "Nathalie Sarup Panduro"
+        ],
+        "institutions": [
+          "Technical University of Denmark",
+          "University of Copenhagen",
+          "Rigshospitalet",
+          "IT University of Copenhagen"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7248838228",
+        "doi": "10.1016/j.tust.2026.108339",
+        "title": "Effect of initial saturation of bentonite buffer on temperature and saturation evolution in geological disposal of spent nuclear fuel",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.tust.2026.108339",
+        "authors": [
+          "T. Sasaki",
+          "Koji Hane",
+          "Taichi Esaki",
+          "Toshiyuki Sasaki",
+          "Shintaro Ohno",
+          "Shingo Watari",
+          "Fumio Hirano"
+        ],
+        "institutions": [
+          "Kajima Corporation (Japan)",
+          "Japan Atomic Energy Agency"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
