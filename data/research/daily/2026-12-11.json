@@ -1,0 +1,888 @@
+{
+  "date": "2026-12-11",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7163864472",
+        "doi": "10.1016/j.autcon.2026.107415",
+        "title": "Automated RGB-to-BIM: VLM-guided reconstruction from 2D monocular RGB and video to IFC-typed 3D objects",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107415",
+        "authors": [
+          "Serdar Erişen",
+          "Stavros Nousias",
+          "André Borrmann",
+          "Mansour Mehranfar"
+        ],
+        "institutions": [
+          "Hacettepe University",
+          "Technical University of Munich"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249562270",
+        "doi": "10.1016/j.autcon.2026.107433",
+        "title": "LLM-driven bridge siting and span arrangement in complex terrain via semantic representation and visual-geometric feedback",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107433",
+        "authors": [
+          "Hailong Wang",
+          "Ting He",
+          "Fei Lyu",
+          "Huajingyu Hu",
+          "丁发兴"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249855336",
+        "doi": "10.1016/j.autcon.2026.107432",
+        "title": "Deployment-oriented evaluation of field AI workloads in building AIoT edge systems: Real-device testing and building-scale analysis",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107432",
+        "authors": [
+          "Lingyun Xie",
+          "Hanfei Yu",
+          "Kui Shan",
+          "Hangxin Li",
+          "Shengwei Wang"
+        ],
+        "institutions": [
+          "Hong Kong Polytechnic University",
+          "City University of Hong Kong",
+          "Metropolitan University"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7171856425",
+        "doi": "10.1016/j.ymssp.2026.115334",
+        "title": "Coupled dynamic and thermo-elastohydrodynamic lubrication modeling of defective ball bearings for vibration mechanism analysis",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115334",
+        "authors": [
+          "Yuanyu Wei",
+          "Wenbo Zhang",
+          "Xingliang Li",
+          "Jianhua Liu",
+          "Borui Ren",
+          "Liming Shu"
+        ],
+        "institutions": [
+          "Dalian University of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7212424737",
+        "doi": "10.1016/j.ymssp.2026.115304",
+        "title": "Self-referenced complex synchronous-order analysis for attributing supply-pressure and thermal-history effects in aerostatic-spindle error motion",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115304",
+        "authors": [
+          "Jinyan Guo",
+          "Xitao Yuan",
+          "Chuanhai Chen",
+          "Zhifeng Liu",
+          "Qingyu Meng"
+        ],
+        "institutions": [
+          "Jilin University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249559954",
+        "doi": "10.1016/j.ymssp.2026.115331",
+        "title": "Identification of common and unique interface motion in dynamic substructuring with continuous interfaces",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115331",
+        "authors": [
+          "Jure Korbar",
+          "Francesco Trainotti",
+          "Miha Pogačar",
+          "Domen Ocepek",
+          "Gregor Čepon"
+        ],
+        "institutions": [
+          "University of Ljubljana",
+          "Technical University of Munich"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249578845",
+        "doi": "10.1016/j.ymssp.2026.115349",
+        "title": "A physics-guided flatness-aware fault sensitive orthogonal gradient descent framework for continual fault diagnosis under strong noise",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115349",
+        "authors": [
+          "Panpan Guo",
+          "Juanjuan Shi",
+          "Guifu Du",
+          "Weiguo Huang"
+        ],
+        "institutions": [
+          "Soochow University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249622822",
+        "doi": "10.1016/j.ymssp.2026.115243",
+        "title": "Theoretical and experimental analysis of the pad flutter characteristic of a tilting-pad journal bearing",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115243",
+        "authors": [
+          "Daniel Vetter",
+          "Maxim Scomarohov",
+          "Thomas Hagemann",
+          "Hubert Schwarze"
+        ],
+        "institutions": [
+          "Clausthal University of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Despite the very good rotor-dynamic stability properties of tilting-pad bearings in general, individual pads can become unstable and exhibit flutter movements depending on the operating parameters such as rotor speed, load and oil supply. This study provides a predictive hydrodynamic model that considers all rigid body degrees of freedom of the pads. Pad movement and pad stability are analyzed using a time-step method and eigenvalue analyses of the linearized system. Lubricant film forces are calculated with Reynolds differential equation. A feed model considers the supply flow rates and provides the pressure and flow rate boundary conditions at the leading edge of the pads. To validate the computational model, tests are performed on a 120 mm tilting-pad journal bearing with four centrally supported pads and double-radius pivot lubricated with ISO-VG 32. The influence of the following parameters on the pad behavior is examined: supply flow rate (30–110 L/min), supply temperature (30–60 °C), bearing load (0–4.0 MPa), load direction, and sliding surface speed (12–94 m/s). The three-dimensional pad flutter motion is measured with a set of acceleration sensors. Both, measurement and prediction show that the pad flutter is characterized by a tumbling motion. In the computational model, instability is caused by an unstable eigenvalue. The results show that the consideration of the secondary tilt axes and the pressure boundary conditions at the leading edge are crucial for the stability analysis of the pads.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7249623560",
+        "doi": "10.1016/j.ymssp.2026.115314",
+        "title": "Decoupled reassignment synchrosqueezing of harmonic and impulsive components for flexible thin-wall bearing fault diagnosis",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115314",
+        "authors": [
+          "Yanjiang Yu",
+          "Xuezhi Zhao"
+        ],
+        "institutions": [
+          "South China University of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249822313",
+        "doi": "10.1016/j.ymssp.2026.115371",
+        "title": "A method for predicting milling tool wear based on physical-information residual modeling",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115371",
+        "authors": [
+          "Minghao Liu",
+          "Caixu Yue",
+          "Xianli Liu",
+          "Rongyi Li",
+          "Lihui Wang",
+          "Xinhui Mao",
+          "Xingchen Zhao",
+          "Zhifeng Liu"
+        ],
+        "institutions": [
+          "Harbin University of Science and Technology",
+          "KTH Royal Institute of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7249843043",
+        "doi": "10.1016/j.ymssp.2026.115348",
+        "title": "A multiphysics digital twin for aerospace electromechanical servo mechanisms: Hierarchical model updating for fault data generation across operating conditions",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115348",
+        "authors": [
+          "Zeming Zhang",
+          "Chuanyang Li",
+          "Changhua Hu",
+          "Jianhui Hu"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249931925",
+        "doi": "10.1016/j.ymssp.2026.115366",
+        "title": "Simulation and experimental validation of nonlinear vibrations in an elastic ring squeeze film damper-rotor system considering bolted joint effects",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115366",
+        "authors": [
+          "Baobing Liang",
+          "Zhong Luo",
+          "Kai Sun",
+          "Lei Li",
+          "Zhengxi Jin",
+          "Fuzheng Dong",
+          "Fei Xie"
+        ],
+        "institutions": [
+          "Northeastern University",
+          "Northeast Electric Power University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250121770",
+        "doi": "10.1016/j.ymssp.2026.115351",
+        "title": "Parallel dynamic sub-band filters for recursive time-varying modal identification with variable forgetting factor",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115351",
+        "authors": [
+          "Yusheng Wang",
+          "Hui Qian",
+          "Zhuo Tang",
+          "Qinghua Liu",
+          "Yinhang Ma",
+          "Ying‐Qing Guo",
+          "Dong Liang Jiang"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7248871090",
+        "doi": "10.1016/j.measurement.2026.124145",
+        "title": "Open-set vibration event recognition for distributed fiber-optic sensing via multi-intermediate-layer representation and multi-prototype learning",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124145",
+        "authors": [
+          "Haoyu Zhang",
+          "Jingwei Zou",
+          "Qi Zhao",
+          "Yuxuan Chao",
+          "Yonghang Tai",
+          "Xiaoqiao Huang",
+          "Chengli Li"
+        ],
+        "institutions": [
+          "Yunnan Normal University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W4403704586",
+        "doi": "10.1016/j.measurement.2026.124262",
+        "title": "Accurate identification of waterborne bacteria using transmission spectroscopy (215–800 nm) combined with machine learning",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124262",
+        "authors": [
+          "Yuxia Hu",
+          "Ruixiang Zhang",
+          "Furong Xue",
+          "Longfeng Zhang",
+          "Long Hua Sun",
+          "Hongyan Zhang",
+          "Hui Shao"
+        ],
+        "institutions": [
+          "Anhui Jianzhu University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7124935346",
+        "doi": "10.1016/j.measurement.2026.124188",
+        "title": "Temperature- and frequency-dependent dielectric characterization of oil-sands using a multi-rod RF probe",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124188",
+        "authors": [
+          "Milad Arabloo",
+          "Apostolos Kantzas"
+        ],
+        "institutions": [
+          "University of Calgary"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7161703970",
+        "doi": "10.1016/j.measurement.2026.124190",
+        "title": "Research on multi-class defect recognition based on single-location electromagnetic ultrasonic resonance spectra",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124190",
+        "authors": [
+          "Pingshun Wu",
+          "Kang Zhang",
+          "Jiahui Li"
+        ],
+        "institutions": [
+          "Dalian Maritime University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7162397540",
+        "doi": "10.1016/j.measurement.2026.124184",
+        "title": "Insights into carbon fiber architecture-dependent wear self-sensing and tribological behaviors of CF/PU bearing composites",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124184",
+        "authors": [
+          "Dingyuan Zhao",
+          "Zhiwei Guo",
+          "Qiren Huang",
+          "Zumin Wu",
+          "Shaoqian Qin",
+          "Chengqing Yuan"
+        ],
+        "institutions": [
+          "Wuhan University of Technology",
+          "China Ocean Shipping (China)"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7171256781",
+        "doi": "10.1016/j.measurement.2026.124240",
+        "title": "Sound speed profile reconstruction for upward-looking multibeam under-ice measurements by UUV: A case study in Liaodong Bay",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124240",
+        "authors": [
+          "Yuhao Ye",
+          "Hongzhou Chai",
+          "Lulu Ming",
+          "Siyuan Bai",
+          "Haopeng Fan",
+          "Qiaoqiao Zhang"
+        ],
+        "institutions": [
+          "PLA Information Engineering University",
+          "Dalian Ocean University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7204095157",
+        "doi": "10.1016/j.measurement.2026.124219",
+        "title": "Full-depth velocity characterization in open-channel flow using complementary ADCP, PIV, and CFD: A regional framework across Reynolds numbers",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124219",
+        "authors": [
+          "Mohammd Tanvir Haque Tuhin",
+          "Marc Ladwig",
+          "Mudassar Razzaq",
+          "Florian B. Zirngibl",
+          "Daniel P. Gradzki",
+          "Ralph Lindken",
+          "Marcel Gurris",
+          "Reinhard Hinkelmann",
+          "Christoph Mudersbach"
+        ],
+        "institutions": [
+          "Bochum University of Applied Sciences",
+          "Technische Universität Berlin"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7204640765",
+        "doi": "10.1016/j.measurement.2026.124245",
+        "title": "Physics-constrained 3D electrical impedance tomography with pressure-dependent contact impedance compensation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124245",
+        "authors": [
+          "Yunqian Wang",
+          "Bo Sun",
+          "Yuyang Hao",
+          "Xiangpeng Wang",
+          "Xingyu Fan",
+          "Jiafeng Yao",
+          "Tong Zhao"
+        ],
+        "institutions": [
+          "Xi'an University of Technology",
+          "Zhengzhou People's Hospital",
+          "Jinan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7213441765",
+        "doi": "10.1016/j.measurement.2026.124222",
+        "title": "A photometric–geometric coupled measurement method for oriented object detection and quantification of randomly overlapped microwires",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124222",
+        "authors": [
+          "Zihui Wang",
+          "Ming Cheng",
+          "Maojian Wang",
+          "Yuting Zheng"
+        ],
+        "institutions": [
+          "Zhejiang University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7242622548",
+        "doi": "10.1016/j.measurement.2026.123954",
+        "title": "Optimal reduced-dimension sequential fusion filtering of β-quaternion signals under fading measurements, mixed attacks, and correlated noises",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.123954",
+        "authors": [
+          "Felicidad Gutiérrez-Trujillo",
+          "José D. Jiménez-López",
+          "Rosa M. Fernández-Alcalá"
+        ],
+        "institutions": [
+          "Universidad de Jaén"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7134909842",
+        "doi": "10.1016/j.engstruct.2026.124145",
+        "title": "Design, fabrication and testing of a 3D printed concrete shell with continuous fibre-reinforcement",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124145",
+        "authors": [
+          "Victor DE BONO",
+          "Romain Mesnil",
+          "Nicolas Ducoulombier",
+          "Jean‐François Caron"
+        ],
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "École nationale des ponts et chaussées",
+          "Université Paris Nanterre",
+          "Laboratoire Navier"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "This paper investigates a novel load-bearing system based on 3D Concrete Printing with continuous fibre-reinforcement. The process results in a material with anisotropic strength which is not yet handled properly by existing design codes, and whose applicability at large scale remains to be demonstrated. Design assumptions regarding the anisotropy of the mortar are discussed, and testing procedure for material properties have been tested. A shape-optimisation procedure is proposed. The main feature of the numerical approach is the handling of various load cases and constraints on load-bearing capacity through penalisation techniques to favour robust design. A case-study illustrates the structural efficiency of the resulting shell structures and the compromise between mechanical performance and manufacturability. A prototype of 2 m in span and 31 mm thickness has been constructed and tested until failure. The structure exhibited high ductility and structural hardening, with the creation of several hinges, and a failure load of 13.5 kN for a weight of 135 kg. The findings illustrate the potential of 3D-printed thin shell structures for efficient structures.",
+        "citation_count": 1,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7242066266",
+        "doi": "10.1016/j.engstruct.2026.124252",
+        "title": "Design of reinforced earth-based slabs for structural engineering applications",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124252",
+        "authors": [
+          "M. Franciosi",
+          "Luca Lanzoni",
+          "Angelo Marcello Tarantino",
+          "Marco Viviani"
+        ],
+        "institutions": [
+          "HES-SO University of Applied Sciences and Arts Western Switzerland",
+          "University of Modena and Reggio Emilia"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Earth-based materials are gaining attention due to their low environmental impact and economic advantages. However, their widespread adoption in modern construction is still hindered by the lack of full-scale experimental validation and reliable design-oriented predictive tools. This study addresses this gap by evaluating the feasibility of using reinforced earthen materials in slab elements through full-scale experimental testing and comparison with code-based predictive models. The proposed framework is developed and validated using Shot-earth (SE), adopted here as a representative stabilized earth composite. A pragmatic approach is employed, aligned with current construction practices, exploiting the similarities between SE and reinforced concrete. This enables the adaptation of established design procedures and predictive models commonly used in structural engineering. The experimental program includes rupture tests on three full-scale reinforced SE slabs (3 × 3 × 0.2 m³). The results confirm compliance with structural safety requirements. In particular, the adapted reinforced concrete shear model shows agreement with the experimental results, with a deviation below 1% from the mean experimental resistance, supporting its applicability to structural design.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7249843297",
+        "doi": "10.1016/j.engstruct.2026.124339",
+        "title": "Impact mechanism and crashworthiness enhancement of an unanchored segmental steel-concrete movable median barrier",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124339",
+        "authors": [
+          "Zhuochu Chen",
+          "Weiyuan Xu",
+          "Bingxiang Yuan",
+          "Zihan Yang",
+          "Guokai Gao"
+        ],
+        "institutions": [
+          "Guangdong University of Technology",
+          "South China University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249980508",
+        "doi": "10.1016/j.engstruct.2026.124315",
+        "title": "Impact behavior of composite box girder with CSWs-CFST truss chords-UHPC slab: Experiments and numerical simulations",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124315",
+        "authors": [
+          "Wei Xian",
+          "Shuang-Shuang Li",
+          "Wen-Da Wang",
+          "Yan‐Li Shi",
+          "Wei-Hong Wu",
+          "Wensu Chen"
+        ],
+        "institutions": [
+          "Lanzhou University of Technology",
+          "Curtin University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250041017",
+        "doi": "10.1016/j.engstruct.2026.124268",
+        "title": "A three-loop iterative form-finding method for improving surface accuracy and pretension uniformity in cable-network antennas",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124268",
+        "authors": [
+          "Priyankkumar Patel",
+          "S.H. Upadhyay"
+        ],
+        "institutions": [
+          "Indian Institute of Technology Roorkee"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7250128314",
+        "doi": "10.1016/j.ultras.2026.108406",
+        "title": "3-D ultrasonic volumetric reconstruction of multilayer structures via hybrid Bisection-Newton ray-tracing DAS with row-column-addressed array",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108406",
+        "authors": [
+          "Jiang Lu",
+          "Xuan Li",
+          "Shijun Wang",
+          "Yuncheng Zhang",
+          "Lishuai Liu",
+          "Yanxun Xiang"
+        ],
+        "institutions": [
+          "East China University of Science and Technology",
+          "State Grid Corporation of China (China)",
+          "Beibu Gulf University"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7249476452",
+        "doi": "10.1016/j.tust.2026.108345",
+        "title": "Ground shock mitigation using novel hollow concrete distribution layers for underground protective structures",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.tust.2026.108345",
+        "authors": [
+          "Xianyu Wang",
+          "Xiaojuan Wang",
+          "Hongyuan Zhou",
+          "Yonghui Wang",
+          "Hong Zhang",
+          "Tianyi Song"
+        ],
+        "institutions": [
+          "Beijing University of Technology",
+          "Beijing Institute of Technology",
+          "State Key Laboratory of Explosion Science and Safety Protection",
+          "Harbin Institute of Technology"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249637195",
+        "doi": "10.1016/j.tust.2026.108364",
+        "title": "Reuse of abandoned mines for underground data centres: A comprehensive review and site selection framework",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.tust.2026.108364",
+        "authors": [
+          "Debanjan Guha Roy",
+          "Trilok Nath Singh"
+        ],
+        "institutions": [
+          "Indian Institute of Technology Jodhpur",
+          "Indian Institute of Technology Patna",
+          "Indian Institute of Technology Bombay"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7249920776",
+        "doi": "10.1016/j.tust.2026.108382",
+        "title": "Response of pipe roofing deformation caused by jacking of box culvert under pipe roofing support: numerical and theoretical investigation",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.tust.2026.108382",
+        "authors": [
+          "Qian Bai",
+          "Pengjiao Jia",
+          "Chen Binbin",
+          "Xiaotao Lian",
+          "倪芃芃",
+          "Zhenchang Guan"
+        ],
+        "institutions": [],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": [
+      {
+        "id": "https://openalex.org/W7128544763",
+        "doi": "10.1007/s00603-026-06119-1",
+        "title": "Automated Rock Joint Trace Mapping Using a Supervised Learning Model Trained on Synthetic Data Generated by Parametric Modelling",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06119-1",
+        "authors": [
+          "Jessica Ka Yi Chiu",
+          "Tom F. Hansen",
+          "Eivind Magnus Paulsen",
+          "Ole J. Mengshoel"
+        ],
+        "institutions": [
+          "Norwegian Geotechnical Institute",
+          "Norwegian University of Science and Technology"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "This paper presents a geology-driven synthetic learning framework for automated rock joint trace mapping from images. The approach combines geological modelling, synthetic data generation and supervised image segmentation to address limited real data and class imbalance. Discrete Fracture Network (DFN) models are used to generate synthetic jointed rock images at field-relevant scales via parametric modelling, preserving joint persistence, connectivity and node-type distributions. Segmentation models are then trained using mixed training and pretraining followed by fine-tuning on real images. The method is tested in box and slope domains using several real datasets. The results show that synthetic data can support supervised joint trace detection when real data are scarce. Mixed training performs well when real labels are consistent (e.g. box-domain), whilst fine-tuning is more robust when labels are noisy (e.g. slope domain where labels can be biassed, incomplete and inconsistent). Zero-shot predictions using models trained solely on synthetic images show limited direct transfer to real images, but useful generalisation is achieved by fine-tuning with a small number of real data. Qualitative analysis shows clearer and more geologically meaningful joint traces than indicated by quantitative metrics alone. The proposed framework supports reliable joint mapping and provides a basis for further work on domain adaptation and evaluation. To facilitate transparency and reproducibility, the datasets, synthetic data generation scripts, machine learning code and a REFORMS checklist are provided through publicly accessible repositories (GitHub and Zenodo) and supplementary materials.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7249621441",
+        "doi": "10.1007/s00603-026-06167-7",
+        "title": "Microseismic Data-Driven Updating of Strain-Softening Constitutive Parameters Through an Energy–Damage–Plastic Shear Strain Mapping Framework",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06167-7",
+        "authors": [
+          "Rupei Zhang",
+          "Siyuan Gong",
+          "Wu Cai",
+          "BingRui Chen",
+          "Hui Li",
+          "Xinyuan TIAN"
+        ],
+        "institutions": [
+          "China University of Mining and Technology",
+          "Northeastern University",
+          "Inner Mongolia University of Science and Technology"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249636723",
+        "doi": "10.1007/s00603-026-06187-3",
+        "title": "Early Back-Analysis of Equivalent Rock-Mass Parameters and Support Optimization in Deep Squeezing Railway Tunnels Using a Physics-Informed CNN Surrogate Framework",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06187-3",
+        "authors": [
+          "Baojin Zhang",
+          "Zhenliang Zhou",
+          "Zhanzhi Tan",
+          "Jinpeng Zhao",
+          "Zikai Dong"
+        ],
+        "institutions": [
+          "Beijing Jiaotong University",
+          "University of Science and Technology Beijing"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7249661656",
+        "doi": "10.1007/s00603-026-06176-6",
+        "title": "Machine Learning for Slope Stability: Challenging Test R2 as a Model Selection Criterion",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06176-6",
+        "authors": [
+          "Kürşat Hasözdemir",
+          "Tolga Başçetin",
+          "Ataç Başçetin",
+          "Serik Kurashovich Moldabayev",
+          "Hüseyin Onur Dönmez",
+          "Hasan Çelt"
+        ],
+        "institutions": [
+          "Istanbul Technical University",
+          "Yıldız Technical University",
+          "Satbayev University"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7249664737",
+        "doi": "10.1007/s00603-026-06144-0",
+        "title": "Impact of Microstructural and Diagenetic Heterogeneities on Seismic and Mechanical Properties of Carbonate Rocks",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06144-0",
+        "authors": [
+          "Tahoura Ahsani",
+          "Ardavan Darkhal",
+          "Ghasem Aghli",
+          "Mengdi Sun",
+          "Bo Liu",
+          "Naser Hafezi Moghaddas",
+          "Frank Wuttke",
+          "Mehdi Ostadhassan"
+        ],
+        "institutions": [
+          "Ferdowsi University of Mashhad",
+          "University of Tehran",
+          "Northeast Petroleum University",
+          "Christian-Albrechts-Universität zu Kiel"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "The inherent complexity of carbonate rocks, originating from unique diagenetic processes, results in pronounced heterogeneity and significant velocity anisotropy, which are critical factors in reservoir characterization and seismic interpretation. This study investigates the impact of heterogeneity on seismic and geomechanical properties of carbonate samples extracted from the Sarvak Formation, a major oil reservoir in the Middle East. Three different plugs in horizontal, diagonal (45°), and vertical direction were cut from each core in three varying depths to assess directional dependencies of wave velocities and bulk modulus under isostatic conditions to study intrinsic heterogeneity and direction dependence of measured sonic waves’ values. To mineralogy, porosity and permeability of the samples were quantified followed by optical, electron microscopy, and CT-scanning, to characterize pore geometry, and internal structural features of the samples. Ultrasonic pulse transmission technique was utilized to measure P- and S-wave velocities under increasing pressure from 5 to 65 MPa at a constant reservoir temperature of 90 °C. Additionally, both static and dynamic bulk modulus values were determined to evaluate mechanical behavior of the samples with respect to pressure and direction. Results revealed notable variations in V p and V s values in three separate directions, exceeding 250 m/s and 300 m/s, respectively, with pressure. The results indicate that bulk porosity alone does not fully explain the observed variations in ultrasonic velocities and mechanical response. In several cases, specific structural features, including fractures, solution seams, stylolites, and vuggy pore geometry, appear to exert an additional and locally strong influence on the response. Moreover, bulk modulus measurements indicated that K d were consistently larger than K s across all samples, with angle-dependent variations observed in Samples I and III, and uniform ratios in Sample II. These findings highlight the dominant influence of structural heterogeneities—such as cracks, micro-stylolites, and solution seams—over porosity as a single value, controlling elastic response of the samples in the different directions. Collectively, it was concluded that incorporating detailed pore structural analysis and knowing internal heterogeneities is necessary in geomechanical and anisotropic interpretations as well as rock-physics modeling for accurate reservoir characterization and seismic interpretation, particularly in carbonate formations that are highly heterogeneous.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7249762333",
+        "doi": "10.1007/s00603-025-04421-y",
+        "title": "Discussion on \"Assessment of the Relationship Between Rock Mass Classification Systems Using Hybrid XGBoost Algorithms: Insights from the Mechanized Tunnelling Project Database [RMRE, 2024]\"",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-025-04421-y",
+        "authors": [
+          "Ebrahim Ghorbani"
+        ],
+        "institutions": [
+          "University of Tehran"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7249831338",
+        "doi": "10.1007/s00603-026-06180-w",
+        "title": "Rock Stress Threshold Identification Method Based on Damage Model",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06180-w",
+        "authors": [
+          "Bowen Li",
+          "Zhongjie Yu",
+          "Zuhao Lyu",
+          "Maiyong Jiang",
+          "Guan Rong"
+        ],
+        "institutions": [
+          "Wuhan University"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7249897718",
+        "doi": "10.1007/s00603-026-06183-7",
+        "title": "Influence Mechanism of Mining Width on Blasting Fragmentation of Narrow Veins Without Cutting Free-Faces",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1007/s00603-026-06183-7",
+        "authors": [
+          "Zhen Liu",
+          "Renshu Yang",
+          "Jinjing Zuo",
+          "Guoliang Yang",
+          "Zhao Yong",
+          "Chenxi Ding",
+          "Shenxin Lan"
+        ],
+        "institutions": [
+          "University of Science and Technology Beijing",
+          "China University of Mining and Technology - Beijing"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ]
+  }
+}
