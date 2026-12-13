@@ -1,0 +1,650 @@
+{
+  "date": "2026-12-13",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W4415349731",
+        "doi": "10.1016/j.autcon.2026.107430",
+        "title": "Agentic AI-driven digital twin system for autonomous urban flood monitoring",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107430",
+        "authors": [
+          "Dohyun Kim",
+          "Sang‐Hoon Lee"
+        ],
+        "institutions": [
+          "University of Seoul"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 2,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7136670774",
+        "doi": "10.1016/j.autcon.2026.107429",
+        "title": "RAG-LLM-augmented BIM for automated fall hazard identification and prevention during design",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107429",
+        "authors": [
+          "M. Hussain",
+          "Tan Tan",
+          "Karim Farghaly"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W4415181584",
+        "doi": "10.1016/j.ymssp.2026.115339",
+        "title": "Mirror milling chatter monitoring method for large ultra-thin parts based on attention representation enhancement, chatter fundamental frequency feature extraction and improved capsule network",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115339",
+        "authors": [
+          "Qile Bo",
+          "Lei Ning",
+          "Mengmeng Xi",
+          "Pengfei Wang",
+          "Xilong Gao",
+          "Ping Deng",
+          "Yibo Zhang",
+          "Haibo Liu",
+          "Zhen Li",
+          "Zhibin Zhang"
+        ],
+        "institutions": [
+          "Dalian University of Technology",
+          "Shenyang Aerospace University",
+          "Beijing Institute of Power Machinery (China)",
+          "Viatris"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7131642278",
+        "doi": "10.1016/j.ymssp.2026.115319",
+        "title": "Convolutional autoencoder-driven cascaded compression for vibration signals from power plant rotating machinery",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115319",
+        "authors": [
+          "Jingquan Xu",
+          "Dongchao Chen",
+          "Wanjun Tuo",
+          "Heyong Si",
+          "Lihua Cao"
+        ],
+        "institutions": [
+          "Northeast Electric Power University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250331469",
+        "doi": "10.1016/j.ymssp.2026.115383",
+        "title": "Fault diagnosis model architecture for plunger pumps based on physics-aware multi-scale transformer",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115383",
+        "authors": [
+          "Deng Jianxin",
+          "Shengsen Lu",
+          "Haoqing Wei",
+          "Zhongben Yang",
+          "Binran Yan",
+          "Chongyao Huang"
+        ],
+        "institutions": [
+          "Guangxi University",
+          "Guangxi Key Lab of Manufacturing System and Advanced Manufacturing Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7250360938",
+        "doi": "10.1016/j.ymssp.2026.115378",
+        "title": "Displacement-dependent hysteretic mechanics of a variable-friction sliding isolation device: Modeling and experimental validation",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115378",
+        "authors": [
+          "Yuxiang Zhou",
+          "Qiang Zhang",
+          "Wenfu He",
+          "Wenguang Liu",
+          "Yuqing Hou",
+          "Jie Yang",
+          "Kai Wang"
+        ],
+        "institutions": [
+          "Shanghai University",
+          "Shanghai Nuclear Engineering Research and Design Institute (China)"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250403895",
+        "doi": "10.1016/j.ymssp.2026.115358",
+        "title": "Topology-dependent low/high frequency control mechanisms of tuned inerter systems with negative stiffness in nonlinear isolated structures",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115358",
+        "authors": [
+          "Jia‐Lin Chen",
+          "Meng Wang",
+          "Mi Zhao",
+          "Satish Nagarajaiah",
+          "Xiu-Li Du"
+        ],
+        "institutions": [
+          "Beijing University of Technology",
+          "Rice University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250409739",
+        "doi": "10.1016/j.ymssp.2026.115376",
+        "title": "Efficient Bayesian model updating from operational data using hybrid spring elements",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115376",
+        "authors": [
+          "Masoomeh Farrokhtar",
+          "Reza S. Jalali",
+          "Morteza Sohrabi Gilani",
+          "Dianelys Vega Ruiz"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7168174796",
+        "doi": "10.1016/j.measurement.2026.124091",
+        "title": "Adaptive covariance tuning of the extended Kalman filter for pitch and roll estimation of floating offshore structures",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124091",
+        "authors": [
+          "Ankang Meng",
+          "Hong Song",
+          "Zhe Tian",
+          "Fushun Liu",
+          "Changbo Jiang"
+        ],
+        "institutions": [
+          "Ocean University of China",
+          "Changsha University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7249573480",
+        "doi": "10.1016/j.measurement.2026.124191",
+        "title": "Development of an air-coupled GPR antenna for concrete inspection in civil structures",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124191",
+        "authors": [
+          "Donghao Zhang",
+          "Zhengzheng Wang",
+          "Hui Qin",
+          "Yuanzheng Wang",
+          "Chenhao Wang"
+        ],
+        "institutions": [
+          "Dalian University of Technology",
+          "State Key Laboratory of Coastal and Offshore Engineering"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250210200",
+        "doi": "10.1016/j.measurement.2026.124172",
+        "title": "Optical proxy metrology for phase calibration of mechanically rotated helical arrays: Measurement model, geometric estimation, uncertainty, and validation",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124172",
+        "authors": [
+          "Song Qiu",
+          "Fengyu Shen",
+          "Chuangzhou Du",
+          "刘庆想"
+        ],
+        "institutions": [
+          "Southwest Jiaotong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250262221",
+        "doi": "10.1016/j.measurement.2026.124085",
+        "title": "Scale-consistent feed-forward 3D reconstruction method from monocular aerial videos",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124085",
+        "authors": [
+          "Junchi Bin",
+          "Jiahong Ling",
+          "Mengwei Liu",
+          "Zhenhua Jiang",
+          "Jiahao Guo",
+          "Feiyu Zheng"
+        ],
+        "institutions": [
+          "Guangxi Academy of Sciences",
+          "South China Normal University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7249887948",
+        "doi": "10.1016/j.measurement.2026.124150",
+        "title": "Topology matrix–based shape sensing framework for complex space frames",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124150",
+        "authors": [
+          "Fangfang Zhang",
+          "Rui Nie",
+          "Baiyan He",
+          "Yesen Fan",
+          "Guobiao Wang"
+        ],
+        "institutions": [
+          "Tianjin University",
+          "Xi'an Institute of Space Radio Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248781449",
+        "doi": "10.1016/j.measurement.2026.124135",
+        "title": "Joint compensation of camera self-heating and off-axis projection errors in vision-based DIC displacement measurement",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124135",
+        "authors": [
+          "Lang Wang",
+          "Ze Hui",
+          "Ruoqiang Feng",
+          "Shijun Huang",
+          "Peng He",
+          "Xiaoyu Tong"
+        ],
+        "institutions": [
+          "Southeast University",
+          "Xi'an Jiaotong University",
+          "State Grid Jiangsu Electric Power (China)"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248846953",
+        "doi": "10.1016/j.measurement.2026.124153",
+        "title": "Thermal–magnetic coupling noise suppression through frequency-response characterization and decomposition in SERF atomic sensor",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124153",
+        "authors": [
+          "Yijin Liu",
+          "Bin Wang",
+          "Haipeng Zhu",
+          "Di Gong",
+          "Qingyun Yin"
+        ],
+        "institutions": [
+          "Beihang University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248848501",
+        "doi": "10.1016/j.measurement.2026.124204",
+        "title": "Design and evaluation of a conformable agar gel interface for localized electrochemical measurement of atmospheric corrosion",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124204",
+        "authors": [
+          "Yuanyuan Dan",
+          "Bowei Huang",
+          "常晔",
+          "Xinyu Chang",
+          "夏天令",
+          "Jianyang Zhou",
+          "Chenhao Zhou",
+          "Hualong Yu"
+        ],
+        "institutions": [
+          "Jiangsu University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7247718749",
+        "doi": "10.1016/j.measurement.2026.124195",
+        "title": "Analog circuit fault diagnosis based on CEEMDAN with soft sifting criterion and AdaBN-ResNet",
+        "published": "2026-12-07",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124195",
+        "authors": [
+          "Weiwei Hu",
+          "Yuwen Wang",
+          "Haoyan Wu",
+          "Xiaohan Sun"
+        ],
+        "institutions": [
+          "Beihang University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7247059974",
+        "doi": "10.1016/j.measurement.2026.124185",
+        "title": "Few-shot tiny object defect detection for printed circuit board with mask-guided memory-augmented GAN and partial attention-enhanced YOLO",
+        "published": "2026-12-06",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124185",
+        "authors": [
+          "Zhiqiang Wu",
+          "Yong Hu",
+          "Qun Chao",
+          "Chengliang Liu"
+        ],
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "State Key Laboratory of Mechanical System and Vibration"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7250371891",
+        "doi": "10.1016/j.engstruct.2026.124365",
+        "title": "Stage-dependent equivalent flexural stiffness of steel-truss composite cable-stayed bridges considering interfacial slip",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124365",
+        "authors": [
+          "Mingwei Mao",
+          "Zhiqi He",
+          "Yong Jiang",
+          "Jingquan Wang"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250329456",
+        "doi": "10.1016/j.engstruct.2026.124258",
+        "title": "Suspended-floor building systems: Historical overview and state-of-the-art review",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124258",
+        "authors": [
+          "Kyoungyeon Lee",
+          "Γεώργιος Τσάμπρας"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7250363116",
+        "doi": "10.1016/j.engstruct.2026.124330",
+        "title": "Shear performance of combined connectors in a thin concrete encased inverted T‑shaped spliced composite beam",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124330",
+        "authors": [
+          "Wei Zhou",
+          "Xuechun Liu",
+          "Xu-Ze Feng",
+          "Senping Wang"
+        ],
+        "institutions": [
+          "Beijing University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250375958",
+        "doi": "10.1016/j.engstruct.2026.124265",
+        "title": "Fragility approaches to lateral connections in cross-laminated timber subjected to biodeterioration and reverse-cyclic loading",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124265",
+        "authors": [
+          "Ian Morrell",
+          "Sujit Bhandari",
+          "Kenneth Emamoke Udele",
+          "Arijit Sinha"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250380229",
+        "doi": "10.1016/j.engstruct.2026.124342",
+        "title": "Analytical study of compressed stiffener in double-sided beam-to-column connections",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124342",
+        "authors": [
+          "Sabra Bougoffa",
+          "Omar Mezghanni",
+          "Sébastien Durif",
+          "Abdelhamid Bouchaïr"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7250383054",
+        "doi": "10.1016/j.engstruct.2026.124334",
+        "title": "Performance-based seismic design of low-rise steel structures supporting heavy industrial equipment with enhanced seismic performance objectives",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124334",
+        "authors": [
+          "Sook-Jin Ahn",
+          "Byeong-Hun Kwak",
+          "Ji‐Hun Park"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7250361151",
+        "doi": "10.1016/j.ultras.2026.108416",
+        "title": "Acoustic vortices in biomedicine: from structured wave physics to mechanism-guided manipulation and therapy",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108416",
+        "authors": [
+          "Qi Zhang",
+          "Honghui Xue",
+          "Gepu Guo",
+          "Qingyu Ma"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250389384",
+        "doi": "10.1016/j.ultras.2026.108411",
+        "title": "Unveiling microstructural damage: Scattering matrix approach to separate High Temperature Hydrogen Attack from porosity",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108411",
+        "authors": [
+          "Aubin A. Chaboty",
+          "Sévan Bouchy",
+          "Pierre Bélanger"
+        ],
+        "institutions": [
+          "École de Technologie Supérieure"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7250387193",
+        "doi": "10.1016/j.tust.2026.108390",
+        "title": "An integrated inspection framework for water leakage detection and spatial quantification in shield tunnels",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.tust.2026.108390",
+        "authors": [
+          "Jun Min Shen",
+          "Jiazhi Huang",
+          "Xiaohua Bao",
+          "Heqi Kong",
+          "Xiangsheng Chen",
+          "Zhiheng Zhu",
+          "Hongzhi Cui"
+        ],
+        "institutions": [],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7210275806",
+        "doi": "10.1016/j.tust.2026.108372",
+        "title": "Threshold-based semi-analytical methodology for reliability-based design of tunnels via the Lagrange multiplier and a single response surface",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.tust.2026.108372",
+        "authors": [
+          "Bin Li",
+          "Zi-Jun Cao",
+          "Hong-Xi Yao",
+          "Peng-Yu Wei",
+          "Yi‐Chen Li",
+          "Yu Zheng"
+        ],
+        "institutions": [
+          "Wuhan University of Technology",
+          "Southwest Jiaotong University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7250362474",
+        "doi": "10.1016/j.tust.2026.108389",
+        "title": "Planning-level assessment for the adaptive reuse of existing metro infrastructure in urban underground freight transport: A multi-scale spatial matching approach",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.tust.2026.108389",
+        "authors": [
+          "Qing Liu",
+          "Wanjie Hu",
+          "Jianjun Dong",
+          "Kai Yang",
+          "Zhilong Chen"
+        ],
+        "institutions": [
+          "Beijing University of Technology",
+          "Nanjing University of Science and Technology",
+          "Beijing Jiaotong University",
+          "State Key Laboratory of Rail Transit Control and Safety",
+          "PLA Army Engineering University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250363216",
+        "doi": "10.1016/j.tust.2026.108304",
+        "title": "A corrected SPH-based method for modeling excavation damage zones in deep tunnels considering thermo-hydro-mechanical coupling",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.tust.2026.108304",
+        "authors": [
+          "Chengzhi Xia",
+          "Zhenming Shi",
+          "Liu Liu",
+          "Yong Zhi Zhao",
+          "Shaoqiang Meng",
+          "Lexin Chen",
+          "Xinyi Guo"
+        ],
+        "institutions": [
+          "Tongji University",
+          "Hong Kong University of Science and Technology",
+          "KTH Royal Institute of Technology",
+          "Chinese Academy of Sciences",
+          "Institute of Rock and Soil Mechanics",
+          "State Key Laboratory of Geomechanics and Geotechnical Engineering"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
