@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-14",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7250714755",
+        "doi": "10.1016/j.autcon.2026.107431",
+        "title": "Selective sharing of cement carbon evidence across separate blockchain networks",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107431",
+        "authors": [
+          "Junyu Li",
+          "Zhihan Yang",
+          "Xiao Li",
+          "Xiaodong Li"
+        ],
+        "institutions": [
+          "Tsinghua University",
+          "University of Hong Kong"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250728127",
+        "doi": "10.1016/j.autcon.2026.107414",
+        "title": "Autonomous pavement crack sealing robot via cross-modal perception and synergistic motion control",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107414",
+        "authors": [
+          "Xu Feng",
+          "Yixue Chen",
+          "Xu Yang",
+          "Taibo Fan",
+          "Jinyi Zhang",
+          "Jianqi Zhang"
+        ],
+        "institutions": [
+          "Chang'an University"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7160279908",
+        "doi": "10.1016/j.ymssp.2026.115352",
+        "title": "Equation-free digital twins for nonlinear structural dynamics",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115352",
+        "authors": [
+          "Mohammad Mahdi Abaei",
+          "Ahmad BahooToroody",
+          "Arttu Polojärvi",
+          "Heikki Remes",
+          "Ulf Tyge Tygesen",
+          "Mikko Suominen",
+          "Michael Beer"
+        ],
+        "institutions": [
+          "Aalto University",
+          "Leibniz University Hannover"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Monitoring high-dimensional engineering structures in extreme environments is limited not only by nonlinearity but also by the combination of non-stationary excitation, nonlinear structural kinematics and complex stochastic forcing. Traditional model-based and black-box data-driven frameworks often fail to resolve such dynamic behaviour in real time or lead to the curse of dimensionality during sensor failure. This paper introduces a rank-optimized digital twin framework based on Koopman operator theory. It uses Hankel-matrix embeddings and dynamic mode decomposition to link high-fidelity physics with real-time processing. By lifting operational data into a linear invariant subspace, the model gives an output-only reconstruction of the structural state without a priori mass or stiffness matrices. A sufficient identifiability condition is derived for the modal amplitudes recovered from sparse, delay-embedded observations. It shows how the time-delay structure compensates for missing spatial information. The amplitudes are estimated by a Tikhonov-regularized projection. As a stochastic extension, the same identified operator is used in a Kalman form in which the unmeasured forcing enters as process noise. The framework was validated on an NREL 5MW spar-buoy FOWT model, which is a demanding case of coupled aero-hydro-servo-elastic dynamics. It was also verified on basin-test data of a 1:70-scale IEA 15MW semi-submersible floating turbine. In the simulations, the identified tower modes agree with stochastic subspace identification and frequency-domain decomposition (MAC ≥ 0.99 ). The deterministic 3P rotor harmonic is identified as a distinct DMD pole whose frequency changes proportionally with rotor speed. Identification from the output correlation functions gives more reliable damping estimates than response-domain identification. The simulated sensor responses are strongly correlated and have a low effective dimension; consequently, all tested linear estimators reconstruct the hidden channels accurately when five or more sensors remain. With one to three sensors the delay embedding becomes essential. The regularized projection then reaches R 2 = 0.78 –0.98 and its Kalman form 0.91–0.99, against 0.59–0.95 for static least squares. The open-loop forecast skill decays as R 2 ( h ) ≈ e − 2 ζ 1 ω 1 h , so the horizon over which the twin can bridge missing measurements follows from the identified damping. In the basin tests, Hankel-DMD identifies the first fore-aft and side-to-side tower modes at 0.430 and 0.415 Hz, with mode shapes matching SSI-COV at MAC = 1.00 , and separates them from the rotor harmonics using the measured rotor speed. On unseen runs, the tower-base bending moment is reconstructed with R 2 = 0.83 –0.89 when three of the four sensors are available; with only the nacelle accelerometer, the Kalman form retains R 2 = 0.56 –0.69, within the coherence limit of the measured signals. The framework thus offers a computationally efficient and resilient structural-state layer for real-time digital twins of complex structural dynamics.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7165809448",
+        "doi": "10.1016/j.ymssp.2026.115342",
+        "title": "Uncertainty law for ambient and free vibration data with minimal asymptotic assumptions",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115342",
+        "authors": [
+          "Siu‐Kui Au",
+          "Yan‐Chun Ni"
+        ],
+        "institutions": [
+          "Nanyang Technological University",
+          "Tongji University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7167839851",
+        "doi": "10.1016/j.ymssp.2026.115369",
+        "title": "Frequency-response-function-traceable dynamic source correction for vibration-constrained gear wear prediction under a single dry operating condition",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115369",
+        "authors": [
+          "Jingqi Zhang",
+          "Yuliang Yang",
+          "Jianxing Zhou",
+          "Jie Wei",
+          "Quanwei Cui",
+          "Ronghua zhang",
+          "Ning Dong"
+        ],
+        "institutions": [
+          "Xinjiang University",
+          "Chongqing University",
+          "Goldwind (China)",
+          "Northwestern Polytechnical University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250710217",
+        "doi": "10.1016/j.ymssp.2026.115357",
+        "title": "Deep Koopman operator-based health indicator and probabilistic hazard zone for fault diagnosis and prognosis of turbofan engines",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115357",
+        "authors": [
+          "Fernando A. Bittelman-Gutiérrez",
+          "Marcos E. Orchard",
+          "David E. Acuña-Ureta"
+        ],
+        "institutions": [
+          "Pontificia Universidad Católica de Chile",
+          "Universidad de Chile"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250710366",
+        "doi": "10.1016/j.ymssp.2026.115384",
+        "title": "Physics-data hybrid neural networks for prediction of mechanical behavior in shell-structure digital twins",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115384",
+        "authors": [
+          "Geyong Cao",
+          "Xiaojun Wang",
+          "Yifei Wang"
+        ],
+        "institutions": [
+          "Beihang University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7250711607",
+        "doi": "10.1016/j.ymssp.2026.115325",
+        "title": "A Functional Model framework for the identification of systems under unobservable Operating Conditions and its application to robust structural damage detection: The linear dependence case",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115325",
+        "authors": [
+          "Panayotis E. Spiliotopoulos",
+          "Spilios D. Fassois",
+          "John S. Sakellariou"
+        ],
+        "institutions": [
+          "University of Patras"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "The problem of global, Functional Model based, stochastic identification of systems and structures operating under distinct, yet unobservable, Operating Conditions that remain constant over certain periods of time while pseudo-statically affecting the dynamics is for the first time addressed. A framework for overcoming the lack of identifiability incurred is postulated based on the introduction of pseudo Operating Condition variables and the formulation of a re-parametrized Functional Model identification framework employing data pooling. Various aspects and implications of this formulation are discussed, and a Maximum Likelihood based procedure for the joint estimation of the pseudo Operating Conditions and the re-parametrized model is introduced for the linear affine dependence case, and its asymptotic properties are analyzed. The re-parametrized representation is then cast into the setting of the Functional Model based methodology for random vibration based damage detection. A methodology capable of achieving robust detection under unobservable Operating Conditions and a limited number of training random vibration signals is then postulated based on the model-data consistency concept. The effectiveness of the postulated global identification framework and the robust damage detection method is demonstrated via extensive numerical and laboratory experiments using suitable performance metrics.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250719641",
+        "doi": "10.1016/j.ymssp.2026.115363",
+        "title": "Inverse finite element fusion of strain and acceleration reconstructs operating structures with quantified uncertainty",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115363",
+        "authors": [
+          "Shikun Chen"
+        ],
+        "institutions": [
+          "Ningbo University of Finance & Economics"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7250731441",
+        "doi": "10.1016/j.ymssp.2026.115372",
+        "title": "A low-frame-rate visual stripe sensing method for rotational speed: application to calibration of elevator overspeed governors",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115372",
+        "authors": [
+          "Jianfeng Zhong",
+          "Yongcheng Huang",
+          "Hao Guo",
+          "Yuanping Lan",
+          "Shuncong Zhong",
+          "Weifeng Wu",
+          "肖顺根"
+        ],
+        "institutions": [
+          "Fuzhou University",
+          "Minjiang University",
+          "Fujian Special Equipment Inspection Institute",
+          "Ningde Normal University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250731872",
+        "doi": "10.1016/j.ymssp.2026.115340",
+        "title": "Real-time implementation of generalized error innovation-based adaptive estimation Kalman filter for MIMO active noise control",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115340",
+        "authors": [
+          "Tahmida Islam",
+          "Miguel Ferrer",
+          "María de Diego",
+          "Alberto González"
+        ],
+        "institutions": [
+          "Universitat Politècnica de València"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "This paper proposes a generalized error innovation-based adaptive estimation Kalman filter (GeIAEKF) for multiple-input multiple-output (MIMO) active noise control (ANC) systems employing filtered-x structures. Standard Kalman filter (SKF)-based ANC methods offer strong tracking capabilities but rely on fixed, manually tuned covariance matrices, limiting their applicability in real-time and dynamic acoustic environments. The proposed GeIAEKF incorporates an error-driven adaptive mechanism that updates the process noise covariance matrix online using only the measured residual error signals and estimates the innovation covariance matrix online from these residual error signals, which is directly used to calculate the Kalman gain, rather than updating the measurement noise covariance matrix. Simulation results demonstrate that the GeIAEKF achieves a convergence speed comparable to the SKF while maintaining steady-state attenuation within 2-5 dB of the SKF performance across both stationary and non-stationary scenarios. Real-time experiments further confirm its practical suitability for embedded MIMO ANC systems. The GeIAEKF has also been compared with other adaptive Kalman filters, such as the error-innovation-based adaptive estimation Kalman filter (eIAEKF), as well as adaptive Kalman-like algorithms. Simulation results under gradual and continuous dynamic conditions indicate that the GeIAEKF achieves faster convergence and better transient stability than both the eIAEKF and adaptive Kalman-like algorithms. Additionally, real-time experiments on a static Single Input Single Output (SISO) ANC system show that the proposed GeIAEKF outperforms the previously established eIAEKF algorithm. The proposed GeIAEKF therefore bridges the gap between high-performance state-estimation-based ANC and practical real-time implementation in dynamic MIMO environments.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7250380775",
+        "doi": "10.1016/j.measurement.2026.124130",
+        "title": "Unsupervised gray-level compression for improved automatic measurement of vickers indentations",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124130",
+        "authors": [
+          "Zexian Li",
+          "Xiang Yao",
+          "Jianyun Mao",
+          "Huijie Li",
+          "Jingchao Lai"
+        ],
+        "institutions": [
+          "University of South China",
+          "Hunan Vocational Institute of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7168421114",
+        "doi": "10.1016/j.measurement.2026.124157",
+        "title": "Optimization of autonomous vehicles geomagnetic perceiving navigation fusing long short-term memory network and artificial potential field method",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124157",
+        "authors": [
+          "Hong Li",
+          "Hui Wen"
+        ],
+        "institutions": [
+          "Xi’an University of Posts and Telecommunications"
+        ],
+        "journal": "Measurement",
+        "abstract": "Long-distance autonomous navigation in environments with limited external positioning and communication remains challenging because conventional geomagnetic navigation methods commonly depend on pre-established geomagnetic reference maps and may be affected by local magnetic disturbances. To improve navigation adaptability under such conditions, this study proposes a geomagnetic perception navigation method that combines an attention-enhanced Long Short-Term Memory (LSTM) network with a heading fusion decision framework. Geomagnetic measurements and inertial motion information are first integrated to construct a geomagnetic–motion time-series representation. The LSTM network captures the temporal relationship between geomagnetic variations and vehicle motion, while the attention mechanism emphasizes informative historical states and suppresses less relevant or disturbed observations. Based on the learned temporal features, the local geomagnetic environment is evaluated and incorporated into a unified heading decision strategy that combines target-oriented guidance, anomaly avoidance, and candidate-heading search. The method therefore performs navigation using continuously perceived geomagnetic information without requiring a pre-established geomagnetic reference map along the navigation route. Simulation experiments under normal and disturbed geomagnetic conditions, together with field-data-based verification, demonstrate that the proposed approach can maintain stable navigation behavior, smooth trajectory evolution, and effective adaptation to geomagnetic disturbances. These results indicate the potential of the proposed framework for autonomous geomagnetic navigation in unfamiliar and magnetically complex environments.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250242801",
+        "doi": "10.1016/j.measurement.2026.124156",
+        "title": "ConformityGate: Machine learning for cross-domain quality ranking of low-cost PM2.5 sensor data products",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124156",
+        "authors": [
+          "Yanbo Bian",
+          "Zhihai Wang"
+        ],
+        "institutions": [
+          "Beijing Jiaotong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250260207",
+        "doi": "10.1016/j.measurement.2026.124193",
+        "title": "An operational intent safety assessment method for heavy-duty physical human–robot collaboration",
+        "published": "2026-12-11",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124193",
+        "authors": [
+          "Wenxuan Zhang",
+          "Xiaohui Jia",
+          "Jinyue Liu",
+          "Renlong Ma",
+          "Tiejun Li"
+        ],
+        "institutions": [
+          "Hebei University of Technology",
+          "Hebei University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250112861",
+        "doi": "10.1016/j.measurement.2026.124263",
+        "title": "Transfer function modeling of muscle thermal response during incremental exercise using skin calorimetry",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124263",
+        "authors": [
+          "Pedro Jesús Rodríguez de Rivera",
+          "Miriam Rodríguez de Rivera",
+          "Fabiola Socorro",
+          "Eduardo García-Gonzalez",
+          "Elisabetta De Nigris",
+          "José A L Calbet",
+          "Manuel Rodríguez de Rivera"
+        ],
+        "institutions": [
+          "Universidad de Las Palmas de Gran Canaria",
+          "Marqués de Valdecilla University Hospital",
+          "University of British Columbia"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250210988",
+        "doi": "10.1016/j.measurement.2026.124244",
+        "title": "Faraday rotation measurement of magnetic nanoparticles based on balanced coherent optical heterodyne detection",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124244",
+        "authors": [
+          "Boya Xie",
+          "Ziruo Xiao",
+          "Zhen Zeng",
+          "Liu Da",
+          "Peng Yang",
+          "Zhongsheng Zhai"
+        ],
+        "institutions": [
+          "Hubei University of Technology",
+          "Hubei Open University",
+          "Hubei Polytechnic University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250254618",
+        "doi": "10.1016/j.measurement.2026.124214",
+        "title": "A geometrically nonlinear diaphragm for enhanced bidirectional overload capacity in piezoresistive differential-pressure sensors",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124214",
+        "authors": [
+          "Meng Li",
+          "Huifeng Qiu",
+          "Xiaochen Yang",
+          "Bingnan Liu",
+          "Bingze Shang",
+          "Liqun Du",
+          "Jianfeng Cui"
+        ],
+        "institutions": [
+          "Dalian University of Technology",
+          "Hebei University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250259777",
+        "doi": "10.1016/j.measurement.2026.124203",
+        "title": "NeighborDIC: A self-supervised digital image correlation method with iterative neighborhood feedback for full-field displacement measurement",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124203",
+        "authors": [
+          "Yao Xu",
+          "Qibing Zhu",
+          "Min Huang"
+        ],
+        "institutions": [
+          "Jiangnan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7249643787",
+        "doi": "10.1016/j.measurement.2026.124174",
+        "title": "Robust full-field reconstruction of magnetocardiographic measurements from incomplete sensor arrays via physics-inspired spatiotemporal graph learning",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124174",
+        "authors": [
+          "Xiaokang Geng",
+          "Xu Zhang",
+          "Kangqi Tian",
+          "Ziyang Shi",
+          "Changxu Zhu",
+          "Tianhao Fu",
+          "杨轲婷",
+          "Gang Liu",
+          "Shiqiang Zheng",
+          "Xiangyang Zhou"
+        ],
+        "institutions": [
+          "Beihang University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250140020",
+        "doi": "10.1016/j.measurement.2026.124175",
+        "title": "RTS-mamba: A real-time lightweight mamba framework for accurate detection and coordinate extraction of railway track screw spikes",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124175",
+        "authors": [
+          "Qi Sun",
+          "Yinjuan Chen",
+          "Yuntao Zhao",
+          "Zonggang Li",
+          "Wenlong Li",
+          "Guangqing Xia"
+        ],
+        "institutions": [
+          "Lanzhou Jiaotong University",
+          "State Key Laboratory of Digital Manufacturing Equipment and Technology",
+          "Huazhong University of Science and Technology",
+          "Dalian University of Technology",
+          "State Key Laboratory of Structural Analysis for Industrial Equipment"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7165678243",
+        "doi": "10.1016/j.engstruct.2026.124360",
+        "title": "Numerical detuning in Newmark-β time integration for near-resonant responses of lightly damped structures: Closed-form time-step criteria and frequency pre-warping strategies",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124360",
+        "authors": [
+          "Nankui Cao",
+          "Huawei Niu",
+          "Yafei Wang",
+          "Zheng Yang",
+          "Zhixiong Zhang",
+          "Zhengqing Chen"
+        ],
+        "institutions": [
+          "Hunan University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250709221",
+        "doi": "10.1016/j.engstruct.2026.124264",
+        "title": "Out-of-plane structural performance of South African pine and eucalyptus-pine hybrid cross-laminated timber",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124264",
+        "authors": [
+          "Benedict Edouard Boulle",
+          "Johann Eduard van der Merwe",
+          "Chris P. Roth"
+        ],
+        "institutions": [
+          "University of Pretoria"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Cross-laminated timber (CLT) manufactured with hardwood lamellae may offer improved structural performance compared with conventional softwood-only layups. This study investigates the out-of-plane structural behaviour of two five-layer CLT layups manufactured from South African timber: a pine-only layup and a eucalyptus–pine hybrid layup with eucalyptus longitudinal layers. Long-span third-point bending and short-span central-point tests were performed in the major and minor directions in accordance with ANSI/APA PRG 320 (American National Standard, 2019). The experimentally determined stiffness and bending strength results were compared between layups and subsequently evaluated using Timoshenko beam theory (TBT), the modified gamma method (MGM), and the shear analogy method (SAM), with analytical input values obtained from flat-wise sawn timber tests. The hybrid CLT exhibited significantly greater major direction stiffness and strength than the pine-only layup, while no significant differences were observed under long-span minor direction bending. Under short-span loading, the hybrid layup exhibited greater stiffness in both directions, demonstrating the increased influence of eucalyptus transverse layers under shear-dominated behaviour. Almost all major direction hybrid specimens failed at finger-joints in the eucalyptus tension lamellae, indicating that finger-joint performance may limit the utilisation of the hardwood’s superior mechanical properties. Under long-span bending, TBT and SAM generally predicted stiffness within 10%–15% of experimental results, while the MGM produced lower estimations. All methods showed reduced accuracy under non-linear, shear-dominated short-span bending. Considering its predictive accuracy and comparatively simple calculation procedures, TBT is considered the most suitable of the investigated methods as a basis for future CLT structural design provisions.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250716938",
+        "doi": "10.1016/j.engstruct.2026.124374",
+        "title": "Assessment of structural performance in steel-FRP composite bar reinforced concrete beams based on three-dimensional cohesive zone modeling",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124374",
+        "authors": [
+          "Wei Zhang",
+          "Xuhaoyu Zhao"
+        ],
+        "institutions": [
+          "Fuzhou University",
+          "Fujian University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7250720196",
+        "doi": "10.1016/j.engstruct.2026.124354",
+        "title": "Vision transformer-guided subdomain adversarial adaptation network for unsupervised cross-domain bridge damage detection under distribution shift",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124354",
+        "authors": [
+          "Qinyong Wang",
+          "Jian Cui",
+          "Siwei Hong",
+          "Naiwei Lu"
+        ],
+        "institutions": [
+          "Hunan Institute of Engineering",
+          "Changsha University of Science and Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7250733670",
+        "doi": "10.1016/j.engstruct.2026.124349",
+        "title": "Mechanical characteristics of a novel radial split-type straight thread coupler: Experimental, numerical simulation, and theoretical analysis",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124349",
+        "authors": [
+          "Haitao Lan",
+          "Shuting Liang",
+          "Xiaojun Zhu",
+          "Wenkang Wang",
+          "Tengteng Zheng"
+        ],
+        "institutions": [
+          "Southeast University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250734356",
+        "doi": "10.1016/j.engstruct.2026.124364",
+        "title": "Tensile behavior and design of through-stiffened flange connections for CFDST members",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124364",
+        "authors": [
+          "Wenlong Lu",
+          "Xiantie Wang",
+          "Bofan LI",
+          "Bo Ding",
+          "Yuncan Ma"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250738916",
+        "doi": "10.1016/j.engstruct.2026.124336",
+        "title": "Post-fire seismic repair of high-strength RC columns using thin UHPC jackets: Cyclic testing and computational modeling",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124336",
+        "authors": [
+          "Bo-Jun Huang",
+          "Jun-Jie Luo",
+          "Chung‐Chan Hung"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7250742878",
+        "doi": "10.1016/j.engstruct.2026.124318",
+        "title": "Inelastic buckling load of multi-story and multi-bay steel planar frames",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124318",
+        "authors": [
+          "Bojan Čas",
+          "I. Planinc",
+          "Sebastjan Bratina",
+          "Peter Kočman"
+        ],
+        "institutions": [
+          "University of Ljubljana"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "This study presents an analytical formulation for the inelastic bifurcation analysis of multi-story and multi-bay sway and non-sway planar steel frames. The formulation incorporates material inelasticity together with axial and shear deformability, enabling the analytical determination of critical buckling loads, i.e., the tangent-modulus bifurcation loads of geometrically perfect frames. The key feature of the formulation is a story-dependent tangent modulus, which consistently governs both the axial and the flexural stiffness of the columns and is coupled with the load level through a system of nonlinear algebraic equations. To the best of the authors’ knowledge, an analytical formulation of this type for the inelastic buckling of multi-story and multi-bay planar steel frames has not been reported before. The proposed formulation is verified against finite element solutions, standard-based approaches, and benchmark examples, showing consistently good agreement across the investigated cases. The verified formulation is then applied to representative steel frames to investigate the influence of structural parameters on inelastic buckling behavior. The results demonstrate that lateral support, by changing the governing buckling mode from sway to non-sway, governs the transition between elastic and inelastic buckling. They further show that the accuracy of tangent modulus-based methods depends on the accuracy of the tangent modulus prediction. For the investigated cases, the classical tangent modulus approach overestimates the critical loads by at most about 8% relative to the analytical solution, whereas the ANSI/AISC-modified tangent modulus method provides conservative predictions for sway frames. The proposed formulation provides an analytical reference solution for validating computational models and inelastic buckling modes that can guide the definition of geometric imperfections in advanced nonlinear analyses, and advances the understanding of inelastic bifurcation in planar steel frames.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7250744613",
+        "doi": "10.1016/j.ultras.2026.108405",
+        "title": "Evaluation of viscoelastic moduli and thickness of isotropic plates via the through-transmission of normal incidence finite-sized ultrasonic beam",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108405",
+        "authors": [
+          "V. Gayoux",
+          "M. Rénier",
+          "F. Zhang",
+          "Michel Castaings"
+        ],
+        "institutions": [
+          "Centre National de la Recherche Scientifique",
+          "Université de Bordeaux",
+          "Arts et Métiers",
+          "Centre Technique des Industries Mécaniques",
+          "Institut de Mécanique et d'Ingénierie de Bordeaux",
+          "Institut Polytechnique de Bordeaux"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7250729231",
+        "doi": "10.1016/j.tust.2026.108383",
+        "title": "Study on mechanical performance and acoustic emission damage evolution of shield tunnel segment joints strengthened with aluminum Alloy–UHPC",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.tust.2026.108383",
+        "authors": [
+          "Zhen Huang",
+          "Zhaojian Hu",
+          "Guowang Meng",
+          "Chenlong Zhang"
+        ],
+        "institutions": [
+          "Guangxi University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
