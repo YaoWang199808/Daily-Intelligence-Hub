@@ -1,0 +1,904 @@
+{
+  "date": "2026-12-15",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7167037495",
+        "doi": "10.1016/j.autcon.2026.107437",
+        "title": "Digital twin-enabled LiDAR-UWB fusion for automated facility monitoring and worker–asset tracking",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107437",
+        "authors": [
+          "Dong Yan",
+          "Yufeng Xiao"
+        ],
+        "institutions": [
+          "Southwest University of Science and Technology"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7171694963",
+        "doi": "10.1016/j.ymssp.2026.115381",
+        "title": "Identification of transfer paths for vibration and structure-borne sound: utilizing the rotational component of structural intensity vector fields",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115381",
+        "authors": [
+          "Sebastian Zettel",
+          "René Winter",
+          "Marc Böswald",
+          "Marcus Maeder",
+          "Steffen Marburg"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Vector fields of structural intensity contain information about transfer paths for vibrational power flow. Because these fields can be challenging to interpret, researchers have proposed various approaches to simplify the analysis and identify transfer paths, including vectorfield decomposition and streamline visualization. However, a standard method for identifying vibrational powerflow paths has not yet been established. Pattern recognition by the human eye, supported by such visualization techniques, allows path identification to some extent, but the results are not always reliable, reproducible, or robust. In this paper, a dedicated method for path identification in structural intensity vector fields is developed. To this end, the vectorfield component obtained from a Hodge–Helmholtz decomposition that exhibits strong frequency dependence, namely the divergencefree component, has been identified as the key contributor. This component has received little attention in previous publications. Using a validated finite element model, the reader is guided stepbystep to the central finding: calculating the absolute gradient field of the scalar potential associated with the divergencefree component provides a promising and deterministic approach for identifying powerflow paths. The results are discussed and linked to a fundamental physical interpretation based on the presence of curl networks in structural intensity fields. Furthermore, the developed path identification approach is applied to structural response measurement dataset of a full-scale fuselage structure to showcase the applicability to relevant large-scale structures prone to vibrations.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7214235208",
+        "doi": "10.1016/j.ymssp.2026.115333",
+        "title": "Model updating via an efficient approximate Bayesian method for multi-modal (posterior) distributions",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115333",
+        "authors": [
+          "ANIS BEN ABDESSALEM"
+        ],
+        "institutions": [
+          "Université d'Angers"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251742982",
+        "doi": "10.1016/j.ymssp.2026.115398",
+        "title": "A self-sensing tumbler-inspired electromagnetic dynamic vibration absorber for low-frequency vibration absorption of circular braiding machines",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115398",
+        "authors": [
+          "Xiagui Pan",
+          "Shangwen Wang",
+          "Jingtao Yu",
+          "Yanzhi Shen",
+          "Haifeng Zhang",
+          "Bo Yan"
+        ],
+        "institutions": [
+          "Zhejiang Sci-Tech University",
+          "Huazhong University of Science and Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251988690",
+        "doi": "10.1016/j.ymssp.2026.115391",
+        "title": "Time-frequency-oriented proactive feature refinement framework for fault diagnosis under time-varying speed conditions",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115391",
+        "authors": [
+          "Yiyang Wang",
+          "Tangbin Xia",
+          "Yuhui Xu",
+          "Yujun Zhou",
+          "Dong Wang",
+          "Lifeng Xi"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252063769",
+        "doi": "10.1016/j.ymssp.2026.115401",
+        "title": "Mass distribution design for ultra-low-frequency acceleration sensing with an ultra-high piezoelectric-like film",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115401",
+        "authors": [
+          "Yutong Zhang",
+          "Shiwei Yang",
+          "Yifan Li",
+          "Zirong Chen",
+          "Yang Liu",
+          "Zhangfeilong Chen",
+          "Wuhui Pan",
+          "Yilin Guo",
+          "Chongpu Zhai",
+          "Shuwen Zhang"
+        ],
+        "institutions": [
+          "State Key Laboratory of Mechanical Structure Strength and Vibration",
+          "Xi'an Jiaotong University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252120466",
+        "doi": "10.1016/j.ymssp.2026.115365",
+        "title": "First-order sensitivity of sparsity measures to weak additive perturbation in (nearly) Gaussian noise: A unified statistical theory",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115365",
+        "authors": [
+          "Jiamei Li",
+          "Dong Wang",
+          "Zhike Peng"
+        ],
+        "institutions": [
+          "Ningxia University",
+          "Shanghai Jiao Tong University",
+          "State Key Laboratory of Mechanical System and Vibration"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7252163918",
+        "doi": "10.1016/j.ymssp.2026.115390",
+        "title": "Identification of bridge modes and damage based on optimal time-frequency fusion technology",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115390",
+        "authors": [
+          "Yang Yang",
+          "Xu Zhang",
+          "Yaoxin Li",
+          "Kexun Zhou",
+          "Yuqing Gao",
+          "Giuseppe Lacidogna",
+          "Jie Luo"
+        ],
+        "institutions": [
+          "Chongqing University",
+          "Tongji University",
+          "Politecnico di Torino"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252242729",
+        "doi": "10.1016/j.ymssp.2026.115393",
+        "title": "Finite element model updating under incomplete modal observations via surrogate-assisted optimization with matching support",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115393",
+        "authors": [
+          "Zhibo Guo",
+          "Jia He",
+          "Jiren Zhang",
+          "Zhouquan Feng",
+          "Xugang Hua",
+          "Zhengqing Chen"
+        ],
+        "institutions": [
+          "Hunan University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7252305531",
+        "doi": "10.1016/j.ymssp.2026.115373",
+        "title": "Deck-stay modal coupling and the bias of vibration-based cable force identification on cable-stayed bridges",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115373",
+        "authors": [
+          "Sandesh Lamsal",
+          "Rubi Bhandari"
+        ],
+        "institutions": [
+          "Atkins (United States)",
+          "University of Miami",
+          "Florida International University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7250864226",
+        "doi": "10.1016/j.ymssp.2026.115346",
+        "title": "Brake judder detection and severity quantification for a production vehicle under real-driving conditions",
+        "published": "2026-12-13",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115346",
+        "authors": [
+          "Jian Wu Zhao",
+          "Ruijie Dang",
+          "Jiayi Han",
+          "Zhicheng Chen",
+          "Bing Zhu",
+          "达 崔",
+          "Feixiang Xu"
+        ],
+        "institutions": [
+          "Jilin University",
+          "China University of Mining and Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7250397657",
+        "doi": "10.1016/j.measurement.2026.124224",
+        "title": "Muscle fatigue estimation using sEMG and IMU signals for human-robot collaborative disassembly",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124224",
+        "authors": [
+          "Yanghui Wang",
+          "Yong Zhou",
+          "Weidong Li",
+          "A.Y.C. Nee",
+          "S.K. Ong"
+        ],
+        "institutions": [
+          "National University of Singapore",
+          "Wuhan University of Technology",
+          "University of Shanghai for Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7250733038",
+        "doi": "10.1016/j.measurement.2026.124168",
+        "title": "Source-calibrated saturation prior for regeneration-aware battery capacity estimation: Cross-cell evaluation and calibration sensitivity",
+        "published": "2026-12-12",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124168",
+        "authors": [
+          "Yuefeng Liu",
+          "Ning Yang",
+          "Ziyu Yang"
+        ],
+        "institutions": [
+          "Inner Mongolia University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7212144531",
+        "doi": "10.1016/j.measurement.2026.124215",
+        "title": "Clock-consistent temporal alignment and spatial residual compensation for asynchronous optical pose measurement against a laser tracker reference",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124215",
+        "authors": [
+          "Songjie Peng",
+          "Hongpeng Yu",
+          "Tianshi Yang",
+          "Zhihai Li"
+        ],
+        "institutions": [
+          "Shenyang Institute of Automation",
+          "Chinese Academy of Sciences",
+          "University of Chinese Academy of Sciences",
+          "State Key Laboratory of Robotics"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7249615549",
+        "doi": "10.1016/j.measurement.2026.124249",
+        "title": "Numerical investigation on vortex shedding characteristics and geometric sensitivity of T-shaped shedders in 90 K liquid oxygen flows",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124249",
+        "authors": [
+          "Zeling Zhao",
+          "Xinhua Wang",
+          "Zhen Zhang",
+          "Zisheng Guo",
+          "Tao Sun",
+          "Shuo Cai",
+          "Mengmeng Li",
+          "Amjad Ali",
+          "Jiayi Xu"
+        ],
+        "institutions": [
+          "Beijing University of Technology",
+          "University of Science and Technology Beijing",
+          "Dalian University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7250250193",
+        "doi": "10.1016/j.measurement.2026.124246",
+        "title": "Observability of machine-tool error motions and passport-anchored reduced calibration (PARC) with minimax-optimal certified accuracy",
+        "published": "2026-12-10",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124246",
+        "authors": [
+          "Yaroslav I. Pimushkin",
+          "Ivan D. Rodionov",
+          "Sergey Nikolaevich Grigoriev"
+        ],
+        "institutions": [
+          "Moscow State Technological University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248818314",
+        "doi": "10.1016/j.measurement.2026.123980",
+        "title": "Graph attention network-based prognostics of transformer insulation degradation with uncertainty-aware health forecasting",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.measurement.2026.123980",
+        "authors": [
+          "Samson Okikiola Oparanti",
+          "Issouf Fofana",
+          "Patrick Picher",
+          "Fethi Meghnefi",
+          "Marc-André Lavoie"
+        ],
+        "institutions": [
+          "Université du Québec à Chicoutimi",
+          "Institut de recherche d'Hydro-Québec",
+          "Rio Tinto (Canada)"
+        ],
+        "journal": "Measurement",
+        "abstract": "Transformer insulation degradation is one of the primary factors affecting transformer reliability, service life, and operational performance. This study proposes a Graph Attention Network (GAT) framework for transformer health assessment and long-term insulation degradation prognostics using industrial transformer condition-monitoring data. A transformer Health Index (HI) was developed by integrating complementary liquid and solid insulation aging indicators, including service age, moisture content, acid number, dissolved oxygen concentration, and estimated degree of polymerization (DP), thereby capturing oxidation, hydrolytic degradation, and cellulose aging processes. Unlike conventional machine-learning approaches that analyze transformers independently, the proposed framework constructs a fleet-level graph by connecting transformers exhibiting similar degradation signatures using a Manhattan-distance k-nearest-neighbor approach, enabling the learning of shared aging patterns and degradation trajectories. The proposed GAT model was applied to transformer health-state classification and five-year future prediction of both HI and DP. The model achieved a test accuracy and F1-score of 84.62% for health-state classification. For future HI prediction, the framework achieved a test RMSE of 0.0378 and an R 2 value of 0.9733, while future DP degradation prediction yielded a test RMSE of 0.0662 and an R 2 value of 0.9401. Comparison with a Multi-Layer Perceptron (MLP) baseline demonstrated the superior predictive capability and robustness of the graph-based approach. Monte Carlo dropout was further incorporated during inference to quantify predictive uncertainty and generate confidence intervals for future degradation forecasts. The results show that incorporating inter-transformer relationships through graph attention mechanisms provides an effective and uncertainty-aware framework for transformer health monitoring, degradation forecasting, and condition-based asset management.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7249709926",
+        "doi": "10.1016/j.measurement.2026.124144",
+        "title": "A novel generalized feature-guided multi-task learning framework for fault diagnosis",
+        "published": "2026-12-09",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124144",
+        "authors": [
+          "Xiaodong Zhai",
+          "Lihang Fan",
+          "Lerui Chen",
+          "Mohammed Woyeso Geda",
+          "Wentao Shi",
+          "Qiyang Xiao"
+        ],
+        "institutions": [
+          "Henan University",
+          "Zhongyuan University of Technology",
+          "Hong Kong Polytechnic University",
+          "Northwestern Polytechnical University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7247601887",
+        "doi": "10.1016/j.measurement.2026.124202",
+        "title": "Convex-cone-approximation-based framework for tilt-angle-aware weak-echo detection",
+        "published": "2026-12-08",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124202",
+        "authors": [
+          "Xuzhao Yang",
+          "Hui Tian",
+          "Fan Wang",
+          "Jinping Ni",
+          "Weihao Yi"
+        ],
+        "institutions": [
+          "Xi'an Technological University",
+          "Xi'an University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7247202820",
+        "doi": "10.1016/j.measurement.2026.124186",
+        "title": "Full-scale validation of low-cost IMUs for vessel dynamics assessment",
+        "published": "2026-12-06",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124186",
+        "authors": [
+          "Oriol Carrasco-Serra",
+          "Toni Llull",
+          "Anna Mujal-Colilles",
+          "Marcel.La Castells"
+        ],
+        "institutions": [
+          "Universitat Politècnica de Catalunya"
+        ],
+        "journal": "Measurement",
+        "abstract": "Accurate measurements of vessel motions are essential for stability assessment, operability analysis, and onboard safety. Although commercial inertial measurement units (IMUs) provide reliable measurements, their cost limits their use in small-vessel monitoring applications. This study experimentally validates two low-cost, open-source IMUs against a commercial-grade IMU through controlled tests, as well as real onboard measurements collected during fishing operations. The assessment considers vessel orientation, motion spectra, dominant motion periods and linear accelerations under both controlled and real operational conditions. The low-cost IMUs showed very good agreement with the commercial sensor for heel angle measurements, with mean differences of ±0.06° during the inclining test. During the free roll decay test, all IMUs identified roll periods with differences of ±0.03 s, while roll angle differences remained below ±0.5°. Under real operating conditions, the low-cost IMUs reproduced vessel roll dynamics, with differences in the estimated dominant roll period consistently below ±0.05 s. Greater discrepancies were observed for low-amplitude motions and acceleration measurements due to the lower signal-to-noise ratio. The results demonstrate that low-cost IMUs can capture the main characteristics of vessel motions under the conditions investigated in this study.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7106854605",
+        "doi": "10.1016/j.measurement.2026.124267",
+        "title": "Relative angle: A rotation-invariant feature to replace normal vector in 3D concrete defect segmentation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124267",
+        "authors": [
+          "Linxin Hua",
+          "Jianghua Deng",
+          "Ye Lu"
+        ],
+        "institutions": [
+          "Monash University",
+          "Changzhou Institute of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Point clouds capture the surface geometry, avoiding the background noise that degrades image-based methods in damage detection on concrete surfaces. The normal vector is a common geometric feature for 3D defect detection, but it is three-dimensional and changes with the scan orientation. A normal-based model therefore needs rotation augmentation to become robust to orientation changes. This study proposes a new feature, the relative angle, computed as the angle between the normal vector of a point and the average normal vector of its local neighbourhood. The relative angle is a one-dimensional feature that replaces the three-dimensional normal vector at each point. The relative angle and the normal vector are compared as the input feature to point-cloud segmentation networks. Models based on the relative angle reach performance comparable to those based on the three-dimensional normal vector. In addition to this comparable accuracy, the relative angle is invariant to rotation by construction. Within the experimental settings evaluated in this study, orientation-robust segmentation was achieved without relying on rotation augmentation.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W4413075561",
+        "doi": "10.1016/j.engstruct.2026.124368",
+        "title": "Bio-inspired Ti-6Al-4V lattices with cross-strategy for delaying structural failure and enhancing the mechanical performance",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124368",
+        "authors": [
+          "Jiawen Li",
+          "Yu Bai",
+          "Endian Liu",
+          "Wei Ji",
+          "Jiaqi Zhang",
+          "Wei Yu",
+          "Hai Hao"
+        ],
+        "institutions": [
+          "Dalian University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7160283013",
+        "doi": "10.1016/j.engstruct.2026.124331",
+        "title": "Response characterization of bolted joint connection for demountable sliding-installed beam on HSS column",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124331",
+        "authors": [
+          "최형진",
+          "Dave Osabel",
+          "Youngju Kim",
+          "Jaehoon Bae"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7165952382",
+        "doi": "10.1016/j.engstruct.2026.124320",
+        "title": "Stochastic energy-based framework for damage simulation of concrete structures",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124320",
+        "authors": [
+          "Zhibin Wang",
+          "Fabio Biondini"
+        ],
+        "institutions": [
+          "Politecnico di Milano"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7204100679",
+        "doi": "10.1016/j.engstruct.2026.124357",
+        "title": "Shear performance and DIC-based strain evolution of local containment specimens under thermo-mechanical coupling",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124357",
+        "authors": [
+          "Dechun Lu",
+          "Xuhua Liang",
+          "Guosheng Wang",
+          "Xiangyu Yao",
+          "Jianwei li",
+          "Jiachi Zhang",
+          "Xiuli Du"
+        ],
+        "institutions": [
+          "Beijing University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7251586708",
+        "doi": "10.1016/j.engstruct.2026.124359",
+        "title": "Multi-objective parameter design of a bowl-shaped metal rubber isolator considering vibration isolation performance and dynamic stability",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124359",
+        "authors": [
+          "Zihao Huang",
+          "Chunhui Zhou",
+          "Yuedan Li",
+          "Kun Xie",
+          "Zhiying Ren",
+          "Yangang Li",
+          "Fan Lu"
+        ],
+        "institutions": [
+          "Fuzhou University",
+          "Hebei Provincial Department of Science and Technology",
+          "Xiamen University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251634344",
+        "doi": "10.1016/j.engstruct.2026.124355",
+        "title": "Energy absorption properties of a novel bio-inspired compression-twist metamaterial",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124355",
+        "authors": [
+          "Yi Ke Wang",
+          "Xiang Jie Wei",
+          "Yi Zhang",
+          "Zhu Kun Mi",
+          "Xin Guo",
+          "Tao Ding",
+          "Jia Hui Zhang",
+          "Wang Lin Xiong",
+          "Kai Hao Lin",
+          "Ze Hua Gu"
+        ],
+        "institutions": [
+          "Nanjing Tech University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251716916",
+        "doi": "10.1016/j.engstruct.2026.124366",
+        "title": "Local hinge-joint damage identification in prefabricated hollow slab bridges using Bayesian mapping of vehicle-induced responses",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124366",
+        "authors": [
+          "Gan Yang",
+          "Pengtao Chen",
+          "Shizhi Chen",
+          "Pengbin Liang",
+          "Shuying Zhang",
+          "Wanshui Han"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251948373",
+        "doi": "10.1016/j.engstruct.2026.124362",
+        "title": "Transformer-based customized inverse design of seismic metamaterials with E(2)CNN-based dispersion relation prediction",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124362",
+        "authors": [
+          "Muhammad Muzamil",
+          "Ziying Yang",
+          "Nosheen Rahman",
+          "Yawen Shen",
+          "Hongwu Yang",
+          "Fengming Liu",
+          "Pai Peng",
+          "Wenshuai Zhang",
+          "Qiujiao Du"
+        ],
+        "institutions": [
+          "China University of Geosciences",
+          "University of Southern California",
+          "Chinese Academy of Sciences",
+          "Institute of Rock and Soil Mechanics",
+          "State Key Laboratory of Geomechanics and Geotechnical Engineering",
+          "Huazhong University of Science and Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7251956124",
+        "doi": "10.1016/j.engstruct.2026.124376",
+        "title": "Three-dimensional CFD analysis of flow around a corner-cut suspension bridge tower and its influence on aerodynamic performance",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124376",
+        "authors": [
+          "Manabu Inoue",
+          "Dionysius M. Siringoringo",
+          "Shinichi Kuroda",
+          "Yozo Fujino"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251985338",
+        "doi": "10.1016/j.engstruct.2026.124341",
+        "title": "Design assisted by testing of low damage connections for C3 demonstration building",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124341",
+        "authors": [
+          "Vincenzo Piluso",
+          "Massimo Latour",
+          "Rosario Montuori",
+          "Elide Nastri"
+        ],
+        "institutions": [
+          "University of Salerno"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Beam-to-column connections are fundamental components in the seismic design of steel moment-resisting frames (MRFs), as their flexural strength determines the development and distribution of dissipative zones. In addition, their cyclic response governs the ability of the structure to dissipate seismic energy, while also influencing both the extent of damage and the practicality of post-earthquake repair. Consequently, the selection of connection typology and the associated design approach play a decisive role in the overall seismic performance. The increasing need for structural systems capable of minimizing damage during severe seismic events - thereby limiting economic losses and downtime - has fostered the development of low-damage design solutions. Among these, connections equipped with friction dampers have gained significant attention. Unlike conventional approaches based on supplementary dissipation, these systems adopt a substitution strategy in which traditional plastic hinges are replaced by friction-based devices acting as the primary energy dissipation mechanism. This study presents the outcomes of a design assisted by testing (DAT) approach applied to beam-to-column connections with friction dampers. Key aspects addressed include the control and stability of the friction coefficient, variability associated with fabrication processes, the accuracy of bolt preloading, and the representation of cyclic behavior in nonlinear dynamic analyses. The investigation focuses on the beam-to-column joints of the “C3 Building” at the University of Salerno campus, a pioneering application of Symmetric Friction Connections (SFCs) as beam-to-column energy dissipating devices within a steel moment-resisting frame.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Ultrasonics": [],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7250945498",
+        "doi": "10.1016/j.tust.2026.108393",
+        "title": "Shear failure mechanism of frozen soil–steel interfaces in artificial ground freezing: A frozen soil–ice film–steel three-layer framework",
+        "published": "2026-12-13",
+        "url": "https://doi.org/10.1016/j.tust.2026.108393",
+        "authors": [
+          "Shengjun Deng",
+          "Peng Wang",
+          "Jinhai Zhang"
+        ],
+        "institutions": [
+          "Nanjing Tech University",
+          "Zhejiang University"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": [
+      {
+        "id": "https://openalex.org/W7251585385",
+        "doi": "10.1007/s00603-026-06166-8",
+        "title": "A Method for Simultaneous Identification of Joint Aperture and Dip Angle Based on Drilling Response Features",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06166-8",
+        "authors": [
+          "Yuheng Wang",
+          "Qinglei Yu",
+          "Shuo Wang",
+          "Huhu Wan",
+          "Yufei Jia",
+          "Xuerui Yang"
+        ],
+        "institutions": [
+          "Northeastern University"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251637975",
+        "doi": "10.1007/s00603-026-06128-0",
+        "title": "Creep Constitutive Model of Rock Salt Considering Coupled CO2 Mineralization–Mechanical Damage and Safe Operating Window for Salt Cavern CO2 Storage",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06128-0",
+        "authors": [
+          "Tingting Jiang",
+          "Yiyun Zhang",
+          "Dongzhou Xie",
+          "Tao He",
+          "Youqiang Liao"
+        ],
+        "institutions": [],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251712530",
+        "doi": "10.1007/s00603-026-06192-6",
+        "title": "The mining-induced progressive damage effect to surrounding rock during fault reactivation in a gold mine in Shandong, China: Insights from analogue physical modelling",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06192-6",
+        "authors": [
+          "Hongxu Shi",
+          "Jianpo Liu",
+          "Fengtian Li",
+          "Yufu Sun",
+          "Xiaonan Wang"
+        ],
+        "institutions": [
+          "China University of Mining and Technology",
+          "Northeastern University"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7251734022",
+        "doi": "10.1007/s00603-026-06198-0",
+        "title": "Dynamic Compressive Strength of Coal Under Real-Time High-Temperature Conditions",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06198-0",
+        "authors": [
+          "Xinyang Chen",
+          "Shengwei Li",
+          "Jari Rämö",
+          "Mikko Hokka"
+        ],
+        "institutions": [],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251931332",
+        "doi": "10.1007/s00603-026-06184-6",
+        "title": "Anisotropic Fracture-Damage Behavior and Fatigue Sensitivity of Layered Slate Under Multi-level Cyclic Disturbance",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06184-6",
+        "authors": [
+          "Wenhao Li",
+          "Xinping Li",
+          "Zhengrong Zhou",
+          "Xiaofan Peng",
+          "Deqiang Xiao",
+          "Yingwei Zhu",
+          "Qu Dengxing",
+          "Wenjie Li"
+        ],
+        "institutions": [
+          "Wuhan University of Technology",
+          "National University of Singapore"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7251987161",
+        "doi": "10.1007/s00603-026-06199-z",
+        "title": "Extending Conventional Taguchi Analysis Through Surrogate-Assisted Response-Space Interpretation: An Exploratory Landscape Analysis Framework for Abrasive Waterjet Granite Cutting",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06199-z",
+        "authors": [
+          "Kerim Aydıner"
+        ],
+        "institutions": [
+          "Karadeniz Technical University"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252221961",
+        "doi": "10.1007/s00603-026-06195-3",
+        "title": "Physical Modeling of Strainbursts in Rock Tunnels Based on Dynamic Similarity",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06195-3",
+        "authors": [
+          "Chenlong Yan",
+          "Linming Dou",
+          "Zonglong Mu",
+          "Zihao Kan",
+          "Haobing Li",
+          "Tianqi Nan"
+        ],
+        "institutions": [
+          "China University of Mining and Technology"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7252288269",
+        "doi": "10.1007/s00603-026-06189-1",
+        "title": "A Theoretical Investigation of the Plastic Shear and Pore Collapse Mechanisms for Porous Geomaterials and Its Applications",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06189-1",
+        "authors": [
+          "Wanqing Shen"
+        ],
+        "institutions": [
+          "Polytech Lille",
+          "Wenzhou University of Technology"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7252297298",
+        "doi": "10.1007/s00603-026-06182-8",
+        "title": "Study of Graphene Oxide-Modified Superfine Cement for Grouting Reinforcement in Quartz Sandstone Tunnels",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1007/s00603-026-06182-8",
+        "authors": [
+          "Anxiang Zhou",
+          "Bochun Wang",
+          "Mingkun Wang",
+          "Huayun Li",
+          "Hengbo Wang",
+          "Junfu Fu"
+        ],
+        "institutions": [
+          "Sichuan University",
+          "State Key Laboratory of Hydraulics and Mountain River Engineering",
+          "Xihua University",
+          "Southwest Jiaotong University"
+        ],
+        "journal": "Rock Mechanics and Rock Engineering",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ]
+  }
+}
