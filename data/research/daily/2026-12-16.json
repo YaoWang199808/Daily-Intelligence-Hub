@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-16",
+  "journals": {
+    "Automation in Construction": [],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7251288312",
+        "doi": "10.1016/j.ymssp.2026.115380",
+        "title": "Non-Markovian shock response spectra of hereditary oscillators: Experimental validation and finite-dimensional realization",
+        "published": "2026-12-13",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115380",
+        "authors": [
+          "Pramod Kumar Verma",
+          "Venkoba Shrikanth"
+        ],
+        "institutions": [
+          "Indian Institute of Technology Dharwad"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7251426941",
+        "doi": "10.1016/j.ymssp.2026.115211",
+        "title": "Multi-sensor signal fusion for tool wear prediction in nonstandard machining via knowledge-graph augmented consensus learning",
+        "published": "2026-12-13",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115211",
+        "authors": [
+          "Pengjie Gao",
+          "Haihang Wang",
+          "Kenan Zhang",
+          "Tai Ma",
+          "Zhijian Zhang",
+          "Guangzhe Zhou",
+          "Weiwei Ming",
+          "Qinglong An",
+          "Ming Chen"
+        ],
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "State Key Laboratory of Mechanical System and Vibration",
+          "Commercial Aircraft Corporation of China (China)"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7153992986",
+        "doi": "10.1016/j.measurement.2026.124268",
+        "title": "A flexible miniature RFID tag for strain measurement on metal surface",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124268",
+        "authors": [
+          "FengLong Wang",
+          "Yating Yu",
+          "Cheng Sun",
+          "Zhiwen Luo",
+          "Shiying Tu",
+          "Zhicheng Liu"
+        ],
+        "institutions": [
+          "University of Electronic Science and Technology of China"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7163754780",
+        "doi": "10.1016/j.measurement.2026.124128",
+        "title": "Dual-domain adversarial learning for active sonar reverberation suppression in shallow water",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124128",
+        "authors": [
+          "Zhen Wang",
+          "Yuan An",
+          "Xiao Chen",
+          "Ning Tang",
+          "Manli Zhou"
+        ],
+        "institutions": [
+          "Ocean University of China",
+          "Dalian Maritime University",
+          "Chinese Academy of Sciences",
+          "Institute of Acoustics",
+          "Qingdao Huanghai University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7164157043",
+        "doi": "10.1016/j.measurement.2026.124265",
+        "title": "Low-cost sparse RGB-view 3D reconstruction and view budget analysis for drought-related phenotypic measurement in pepper plants",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124265",
+        "authors": [
+          "Yanran Xia",
+          "Jinbiao Cui",
+          "Taiheng Gao",
+          "Menghan Duan",
+          "Xiaoyong Sun",
+          "Xia Geng"
+        ],
+        "institutions": [
+          "Shandong Agricultural University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7166832401",
+        "doi": "10.1016/j.measurement.2026.124294",
+        "title": "Automated surface patch extraction for region-based characterisation of additively manufactured shell-based triply periodic minimal surface lattices",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124294",
+        "authors": [
+          "Ronnie Ssebaggala",
+          "Joseph John Lifton",
+          "Andrew Alexander Malcolm",
+          "Lei Zhang",
+          "Paul J. Scott",
+          "Xiangqian Jiang",
+          "Wenhan Zeng",
+          "Shan Lou"
+        ],
+        "institutions": [
+          "Engineering and Physical Sciences Research Council",
+          "University of Huddersfield",
+          "University of Southampton",
+          "Agency for Science, Technology and Research",
+          "Singapore Institute of Manufacturing Technology",
+          "Shanghai Jiao Tong University",
+          "State Key Laboratory of Mechanical System and Vibration"
+        ],
+        "journal": "Measurement",
+        "abstract": "Surface roughness in additively manufactured (AM) components is inherently non-uniform and can vary with surface inclination, build orientation, process parameters and location. This is particularly relevant to complex shell-based triply periodic minimal surface lattices, where local surface variations may affect functional performance. Conventional surface characterisation often relies on a limited number of sampled areas due to time-consuming, step-by-step manual operations. This can overlook local surface variations and limit the assessment of spatial distribution of AM surface roughness. Furthermore, such an approach is difficult to scale up for industrial AM XCT applications. Comprehensive characterisation requires consistent multiple surface patch extraction from different specimen regions, enabling the spatial variability of AM surface roughness to be more precisely captured and assessed. The presented methodology enables automatic extraction of multiple freeform surface patches from Schwarz Primitive shell-based lattice specimens fabricated using different laser scanning speeds. Labelled regions of interest across the unit cell are used to guide patch extraction, while unsupervised Gaussian Mixture Modelling and Hierarchical Linkage clustering are employed to separate the internal and external patch surfaces. The methodology is evaluated on 4 AM specimens, examining the performance of the two clustering approaches and the influence of the manufacturing parameters. The proposed method reduces reliance on manual surface extraction and enables the systematic acquisition of multiple local surface patches as well as precise local CAD alignment for subsequent surface texture characterisation, providing a basis for investigating spatial variations in AM surface texture and their relationships with AM parameter optimisation and functional performance assessment.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7202300248",
+        "doi": "10.1016/j.measurement.2026.124250",
+        "title": "Benchmark measurements of absolute frequencies and collisional line-shape parameters in the CO–Ar system using comb-based FTS",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124250",
+        "authors": [
+          "Akiko Nishiyama",
+          "Grzegorz Kowzan",
+          "Dominik Charczun",
+          "R. Ciuryło",
+          "Piotr Masłowski"
+        ],
+        "institutions": [
+          "Nicolaus Copernicus University",
+          "National Metrology Institute of Japan"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7213030414",
+        "doi": "10.1016/j.measurement.2026.124217",
+        "title": "Flow-induced noise response and phase flow rate prediction for gas–water flow in an 85° inclined pipe",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124217",
+        "authors": [
+          "Xuemei Jian",
+          "Meng Chen",
+          "Xiangjun Liu",
+          "Haizhou Tan",
+          "Wenjun Zhao",
+          "W.‐D. Shao",
+          "Guofeng Yang"
+        ],
+        "institutions": [
+          "Southwest Petroleum University",
+          "Sinopec (China)"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7213766535",
+        "doi": "10.1016/j.measurement.2026.124213",
+        "title": "Multi-harmonic Convolution-Transformer neural network (MH-CTNN) for simultaneous parameter retrieval in wavelength modulation spectroscopy",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124213",
+        "authors": [
+          "Tianyu Wan",
+          "Da Wu",
+          "Xin Wang",
+          "Enbo Wang",
+          "Zhimin Peng",
+          "Yanjun Ding",
+          "Y.P. Yang"
+        ],
+        "institutions": [
+          "North China Electric Power University",
+          "State Key Laboratory of Power System Operation and Control",
+          "Tsinghua University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7247639818",
+        "doi": "10.1016/j.measurement.2026.124138",
+        "title": "An ultra-low latency FPGA-based measurement instrument for real-time Ventricular Fibrillation detection",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124138",
+        "authors": [
+          "Bin Lin",
+          "Yanjie Lu",
+          "Anwu Huang",
+          "Guodao Zhang",
+          "Mingying Zhang",
+          "Xiaotian Pan",
+          "Zhongping Shi"
+        ],
+        "institutions": [
+          "Wenzhou Central Hospital",
+          "Hangzhou Dianzi University",
+          "Wuyi University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248766845",
+        "doi": "10.1016/j.measurement.2026.124196",
+        "title": "A multi-electrode capacitance detection method for iron ore grade measurement",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124196",
+        "authors": [
+          "Baokun Zhou",
+          "Zhenjun Huang",
+          "Fuming Qu",
+          "Yizhuo Li",
+          "Anlin Shao",
+          "Xiaoqing Chen",
+          "Haokai XIONG"
+        ],
+        "institutions": [
+          "University of Science and Technology Beijing",
+          "University of Science and Technology Liaoning"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7248871499",
+        "doi": "10.1016/j.measurement.2026.124198",
+        "title": "TA-C2F-AOI: Topology-aware coarse-to-fine automated optical inspection of defects in high-density micro-LED display arrays",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124198",
+        "authors": [
+          "Fengchen Zhang",
+          "Ke Zhang",
+          "Runfeng Yao",
+          "Zhaojun Liu"
+        ],
+        "institutions": [
+          "Southern University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7251995609",
+        "doi": "10.1016/j.engstruct.2026.124377",
+        "title": "A physics-informed framework for assessing the credibility of PS-InSAR in monitoring bridge longitudinal displacement under low-sensitivity observation geometry",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124377",
+        "authors": [
+          "Yuxing Xie",
+          "Xin Yang",
+          "Qingrui Yue",
+          "Yi Zhou",
+          "Xiao Huang",
+          "Xiaolong Li",
+          "Qiuyu He"
+        ],
+        "institutions": [
+          "University of Science and Technology Beijing",
+          "Emory University",
+          "CCCC Highway Consultants (China)"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252052903",
+        "doi": "10.1016/j.engstruct.2026.124335",
+        "title": "Compressive stress-strain relationship of recycled lump concrete confined by both inclined-crossed stirrups and tie bars",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124335",
+        "authors": [
+          "Bo Wu",
+          "Yimin Ma"
+        ],
+        "institutions": [
+          "State Key Laboratory of Subtropical Building Science",
+          "South China University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252097597",
+        "doi": "10.1016/j.engstruct.2026.124369",
+        "title": "A novel optimal time-ordered actuation strategy for adaptive rhombic-strut beam string structures: Theoretical analysis and experimental study",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124369",
+        "authors": [
+          "Jun Zou",
+          "Jinyu Lu",
+          "Haichen Zhang",
+          "Dingbing Deng",
+          "Zhiyin Xu",
+          "Na Li"
+        ],
+        "institutions": [
+          "Southeast University",
+          "Nanjing Forestry University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7252150425",
+        "doi": "10.1016/j.engstruct.2026.124358",
+        "title": "Effect of the setting of horizontal joints on the blast resistance of the face slab of CFRDs",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124358",
+        "authors": [
+          "Z Liu",
+          "Wenbo Lu",
+          "Gaohui Wang",
+          "Peng Yan",
+          "Junwei Xiong"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7252291940",
+        "doi": "10.1016/j.engstruct.2026.124367",
+        "title": "Experimental study on wind pressures and non-Gaussian characteristics of aerodynamic forces for grooved stay cables",
+        "published": "2026-12-14",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124367",
+        "authors": [
+          "Qingkuan Liu",
+          "Haotian Gu",
+          "Yifei Sun",
+          "Zekai Chu",
+          "Yuhang Liu",
+          "Haoyang Su",
+          "Zishang Zhang"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Ultrasonics": [],
+    "Tunnelling and Underground Space Technology": [],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
