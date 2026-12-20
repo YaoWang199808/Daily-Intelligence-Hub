@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-20",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7253008880",
+        "doi": "10.1016/j.autcon.2026.107438",
+        "title": "Ontology embedding approach for BIM based on multi-view-aware post-training and multi-task learning",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107438",
+        "authors": [
+          "Shengyi Yan",
+          "Ren Li",
+          "Jianxi Yang",
+          "Tianjin Mo",
+          "Shixin Jiang",
+          "Tianwei Yan"
+        ],
+        "institutions": [
+          "Chongqing Jiaotong University",
+          "Chongqing Polytechnic University of Electronic Technology"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7125501503",
+        "doi": "10.1016/j.ymssp.2026.115423",
+        "title": "A hierarchical Bayesian framework for model-based prognostics",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115423",
+        "authors": [
+          "Xinyu Jia",
+          "Iason Papaioannou",
+          "Dániel Straub"
+        ],
+        "institutions": [
+          "Technical University of Munich",
+          "National Technical University of Athens"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "In prognostics and health management (PHM) of engineered systems, maintenance decisions ideally are informed by predictions of a system’s remaining useful life (RUL) based on operational data. Model-based prognostics algorithms rely on a parametric model of the system degradation process, whose parameters are learned from real-time operational data collected from the system. However, valuable information may also be available from similar systems or components, but this information is not typically utilized in PHM. In this contribution, we propose a hierarchical Bayesian modelling (HBM) framework for PHM that integrates both operational data and run-to-failure data from similar systems or components. The HBM framework uses hyperparameter distributions learned from data from similar systems or components as priors. It enables efficient updating of predictions as more information becomes available, allowing for an increasingly accurate assessment of the degradation process and its associated variability. The effectiveness of the proposed framework is demonstrated through two experimental applications involving real-world data from crack growth and lithium-ion battery degradation. Results show significant improvements in RUL prediction accuracy and demonstrate how the framework facilitates the management of uncertainty through predictive distributions.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7154986026",
+        "doi": "10.1016/j.ymssp.2026.115370",
+        "title": "Neuro-symbolic ODE discovery with Latent Grammar Flow",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115370",
+        "authors": [
+          "Karin L. Yu",
+          "Eleni N. Chatzi",
+          "Georgios Kissas"
+        ],
+        "institutions": [
+          "ETH Zurich",
+          "Institute of Structural Engineering",
+          "Swiss Data Science Center"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Understanding natural and engineered systems often relies on symbolic formulations, such as ordinary differential equations (ODEs), which provide interpretability, transferability and a theoretical basis for simulation, prediction and control of dynamical systems beyond black-box models. Symbolic regression methods aim to discover interpretable mathematical expressions, such as ODEs, from data. However, they struggle in engineering applications with noise, partial state observations and the incorporation of physical knowledge. We introduce Latent Grammar Flow (LGF), a neuro-symbolic generative framework for discovering ODEs from data. LGF embeds candidate equations as grammar-based representations in a discrete latent space and encourages semantically similar equations to be positioned closer together with a behavioural loss based on the vector fields of the intrinsic dynamics. A discrete flow model then recursively guides the sampling of candidate equations that best fit the observed data. Domain knowledge and physical properties, such as stability, can be either embedded into the grammar rules or used as guidance through conditional predictors. We validate LGF on various dynamical systems, including engineering systems with partially observed states and noise, against state-of-the-art symbolic regression methods. For these more complex engineering problems, LGF demonstrates more accurate ODE inference. LGF thus discovers more physically meaningful equations and supports data-driven model discovery for dynamics modelling and system identification tasks.",
+        "citation_count": 3,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7252977926",
+        "doi": "10.1016/j.ymssp.2026.115417",
+        "title": "SYMGT: A cross-domain bearing fault diagnosis method based on a synergistic multi-domain graph transformer",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115417",
+        "authors": [
+          "Yuanjie Hu",
+          "Xueyi Li",
+          "Hua Li",
+          "Yun Kong",
+          "Tianyang Wang",
+          "Fulei Chu"
+        ],
+        "institutions": [
+          "Northeast Forestry University",
+          "Tsinghua University",
+          "Guizhou University",
+          "Beijing Institute of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7252987717",
+        "doi": "10.1016/j.ymssp.2026.115420",
+        "title": "Quasi-synchronous hybrid wind harvesting based on dual-wake galloping and novel unified equivalent circuit analysis",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115420",
+        "authors": [
+          "Kai Xue",
+          "Jisu Ryu",
+          "Hyeongbin Park",
+          "Byeonggeol Mun",
+          "Jongwon Seok"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253038290",
+        "doi": "10.1016/j.ymssp.2026.115427",
+        "title": "Drive configuration and leakage sensitivity in hydraulic injection molding machines: a physics-based comparison of monitoring channels",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115427",
+        "authors": [
+          "Yu-Fan Wu",
+          "Wu‐Sung Yao"
+        ],
+        "institutions": [
+          "National Kaohsiung First University of Science and Technology",
+          "University of Science and Technology",
+          "National Kaohsiung University of Science and Technology",
+          "National Kaohsiung University of Applied Sciences"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W4417193351",
+        "doi": "10.1016/j.measurement.2026.124342",
+        "title": "Uniaxial load and damage effect evaluation using acoustic micro-perturbation signatures of Lamb waves with PZT transducers",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124342",
+        "authors": [
+          "Guangtao Lu",
+          "Haoyu Bai",
+          "Bohao Wei",
+          "Junxiao Xu",
+          "Tao Wang",
+          "Dan Yang"
+        ],
+        "institutions": [
+          "Wuhan University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252838124",
+        "doi": "10.1016/j.measurement.2026.124326",
+        "title": "Fracture evolution and acoustic emission characteristics of pre-notched rock-like specimens under biaxial compression: Experimental investigation and PFC simulation",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124326",
+        "authors": [
+          "Jinwei Fu",
+          "Vahab Sarfarazi",
+          "Hadi Haeri",
+          "Navid Moradi moghadam",
+          "Amir Rezaei"
+        ],
+        "institutions": [
+          "North China University of Water Resources and Electric Power",
+          "Hamedan University of Technology",
+          "Shahid Bahonar University of Kerman"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7213313595",
+        "doi": "10.1016/j.measurement.2026.124314",
+        "title": "Real-time detection of process disturbances in recycled polymer composite filament production using acoustic emission",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124314",
+        "authors": [
+          "Daniel Brudniak",
+          "Anupam Deshpande",
+          "Petar Milanovic",
+          "Yayue Pan",
+          "Didem Ozevin"
+        ],
+        "institutions": [
+          "University of Illinois Chicago"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252544267",
+        "doi": "10.1016/j.measurement.2026.124301",
+        "title": "Predicting full-array forward-link activation thresholds in dense linear UHF RFID arrays via physical decomposition",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124301",
+        "authors": [
+          "Wenzhen Wang",
+          "Yunfei Liu",
+          "Xingchen Lu",
+          "Xiaolei Yu"
+        ],
+        "institutions": [
+          "Nanjing Forestry University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252548106",
+        "doi": "10.1016/j.measurement.2026.124335",
+        "title": "Claim-support auditing for data-driven measurement systems under provenance confounding: an acoustic drone case study",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124335",
+        "authors": [
+          "Xinglong Zhou",
+          "Dan Zhang"
+        ],
+        "institutions": [
+          "Nanjing Forestry University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252575031",
+        "doi": "10.1016/j.measurement.2026.124292",
+        "title": "Acoustic emission multi-parameter analysis and enhanced non-pseudo-source location for fatigue crack characteristics in orthotropic steel decks",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124292",
+        "authors": [
+          "Jia-Hao Nie",
+          "Dan Li",
+          "Hao Wang",
+          "Wu-Hua Zeng",
+          "Y.W. Wang"
+        ],
+        "institutions": [
+          "Southeast University",
+          "Sanming University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252676477",
+        "doi": "10.1016/j.measurement.2026.124212",
+        "title": "Zero-mean decoupled multi-state error-monitoring method for closed-loop interferometric fiber-optic gyroscopes",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124212",
+        "authors": [
+          "Zhiyuan Wu",
+          "Wenqiang Li",
+          "Gongliu Yang"
+        ],
+        "institutions": [
+          "Zhejiang University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252679131",
+        "doi": "10.1016/j.measurement.2026.124334",
+        "title": "Experimental evaluation of modified exponential k-space filtering and traditional Tikhonov regularization for LDR-based near-field acoustic holography using a MEMS analog microphone array",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124334",
+        "authors": [
+          "Manish Sharma",
+          "Tanmoy Bose"
+        ],
+        "institutions": [
+          "National Institute of Technology Rourkela"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252696959",
+        "doi": "10.1016/j.measurement.2026.124328",
+        "title": "Orientation-robust magnetic source localization via reconstructed magnetic gradient tensor",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124328",
+        "authors": [
+          "Zhiwei Jing",
+          "Yuanrui Zhou",
+          "Chao Wang",
+          "Yanzhang Wang",
+          "Zhijian Zhou"
+        ],
+        "institutions": [
+          "Jilin University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252738534",
+        "doi": "10.1016/j.measurement.2026.124329",
+        "title": "Development of TDLAS technique for NO rovibrational temperature time-history measurements and thermal relaxation behavior studies",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124329",
+        "authors": [
+          "Ting Si",
+          "Tielou Liu",
+          "Dong He",
+          "Xisheng Luo"
+        ],
+        "institutions": [
+          "University of Science and Technology of China",
+          "State Key Laboratory of High Temperature Gas Dynamics"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7160089653",
+        "doi": "10.1016/j.engstruct.2026.124404",
+        "title": "Structural behaviour of nickel-free austenitic stainless steel lap joints",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124404",
+        "authors": [
+          "Manuela Cabrera",
+          "Marios Theofanous",
+          "Ruizhi Zhang",
+          "Leroy Gardner"
+        ],
+        "institutions": [
+          "University of Glasgow",
+          "University of Birmingham",
+          "Imperial College London"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "This paper reports the first investigation into the structural performance of lap joints fabricated from the novel nickel-free stainless steel grade EN 1.4678. For comparison, equivalent specimens with the same geometry in conventional austenitic stainless steel grade EN 1.4307 and S355 carbon steel were also tested. The observed failure modes of the 20 tested specimens included 11 by bearing (tear-out or splitting) failure, 7 by net-section fracture, 2 bolt shear failure and 2 by premature surface crack-induced fracture. The study reveals that, overall, the novel stainless steel lap joints exhibit excellent strength and ductility, but these properties can be significantly compromised when shearing is used to cut the constituent plates. In addition to the lap joint tests, material coupon tests on standard dog-bone specimens, notched tension, flat-grooved plate and pure shear specimens were conducted to characterise the material response and fracture behaviour across a range of stress triaxialities and Lode angle parameters. This experimental work is complemented by a nonlinear finite element (FE) modelling campaign that explicitly simulates fracture. Upon validation of the FE model, extensive parametric studies are carried out over a range of end and edge distances. Based on both experimental and numerical results, the accuracy of European code predictions and literature-based design methods for the bearing failure of lap joints is assessed, considering both strength and serviceability criteria. Finally, new design equations are proposed for strength-based and deformation-based design. These new equations are demonstrated to provide, accurate and consistent resistance predictions than current codified methods. A reliability assessment conducted in accordance with Annex D of EN 1990 further confirmed that the proposed equations satisfy the adopted reliability criterion.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7162561197",
+        "doi": "10.1016/j.engstruct.2026.124382",
+        "title": "Experimental evaluation of BRBs under seismic loading: Implications for resilience beyond the structural fuse concept",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124382",
+        "authors": [
+          "Héctor Guerrero",
+          "Chung‐Che Chou",
+          "Edgar Tapia-Hernández",
+          "Javer Vargas",
+          "Fernando Cueto"
+        ],
+        "institutions": [
+          "Universidad Nacional Autónoma de México",
+          "National Taiwan University",
+          "Universidad Autónoma Metropolitana"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "This paper presents results of an experimental study on four Buckling-Restrained Braces (BRBs), tested at the National Center for Research on Earthquake Engineering (NCREE) in Taiwan. Two BRBs were evaluated under a cyclic incremental protocol, while the other two were subjected to seismic loading. The seismic loading was defined based on: i ) two 2D moment-resisting frames, equipped with BRBs, which were designed using a displacement-based approach; ii ) while one frame was subjected to the SCT-EW record of September 19, 1985 Mexico City earthquake, the other was subjected to the CHY015-NS record of the September 21, 1999 Chi-Chi earthquake; iii ) the BRBs from the frames with the largest deformation and energy demands were selected; and iv ) the selected BRBs were manufactured and tested under their corresponding seismic deformation demands. The experimental results showed that each BRB was capable of sustaining 30 design-basis ground motions without failure. Subsequently, low-cycle fatigue tests were conducted to determine their full energy dissipation capacity. The findings demonstrated that BRBs should no longer be regarded as structural fuses or sacrificial devices, but rather as high cumulative deformation capacity and stable components which might even be reused in other structural systems.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252984326",
+        "doi": "10.1016/j.engstruct.2026.124324",
+        "title": "Temperature compensation in model updating for structural health monitoring",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124324",
+        "authors": [
+          "Niklas Dierksen",
+          "Jasper Ragnitz",
+          "Sören Kai Möller",
+          "Clemens Jonscher",
+          "Raimund Rolfes",
+          "Clemens Hübler"
+        ],
+        "institutions": [
+          "Leibniz University Hannover",
+          "Technische Universität Darmstadt"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Finite element (FE) model updating is a popular tool for damage localisation and quantification in structural health monitoring (SHM). One general challenge in SHM for civil infrastructure arises from variations due to changing temperature. Another problem is that the amount of observation data can be limited or not cover all temperature states (no permanent monitoring setup or incomplete data). Although various approaches to temperature compensation in model updating exist, a comprehensive and systematic direct comparison of these methods under varying observation data scenarios is still lacking in the literature. Previous works often focus on individual methods and limited case studies, making it difficult for practitioners to assess the relative strengths and weaknesses of the different approaches. As a result, selecting an appropriate method for specific use cases remains challenging. This paper addresses this gap by systematically comparing state-of-the-art temperature compensation techniques for model updating across multiple SHM scenarios and provides recommendations to support practitioners in selecting methods. This work analyses two alternative methods for handling temperature variation in model updating. First, an external approach where observation results are normalised prior to the damage assessment using model updating. Second, an internal approach in which temperature compensation is directly incorporated into the model-updating process by adapting the simulation model to changing temperatures. The study also examines the effectiveness of these approaches when dealing with limited observation data. These methods will be compared for two damage localisation problems with a single damage position: a laboratory steel beam in a climate chamber (an easy-to-follow case study) and an outdoor lattice mast (a complex engineering case study). For both structures, different scenarios concerning the amount of observation data and temperature coverage will be investigated.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7252988805",
+        "doi": "10.1016/j.engstruct.2026.124399",
+        "title": "Research on the mechanical performance of bolt connected precast ceramic concrete wall panel structure with resilience",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124399",
+        "authors": [
+          "Qi Ge",
+          "Jiali Feng",
+          "Jianghong Mao",
+          "Yongjie Meng",
+          "Zhipeng He",
+          "Yonghan Khoo",
+          "Chunqian Loo"
+        ],
+        "institutions": [
+          "Sichuan University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253032901",
+        "doi": "10.1016/j.engstruct.2026.124406",
+        "title": "Self-adaptive physics-informed neural network based digital image correlation for full-field structural deformation measurement",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124406",
+        "authors": [
+          "Zhuhong Wang",
+          "Hang Zhou",
+          "Hanlong Liu"
+        ],
+        "institutions": [
+          "Chongqing University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7252991170",
+        "doi": "10.1016/j.ultras.2026.108417",
+        "title": "Impact localization with a single metasurface-empowered sensor via lamb wave encoding and machine learning decoding",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108417",
+        "authors": [
+          "Shengbo Shan",
+          "Yuxi Guo",
+          "Xin Fang",
+          "Cheng Li"
+        ],
+        "institutions": [
+          "National University of Defense Technology",
+          "Hong Kong Polytechnic University"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7253057510",
+        "doi": "10.1016/j.tust.2026.108396",
+        "title": "Water saturation effects on rock abrasivity and zone-specific disc cutter life prediction in TBM tunneling",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.tust.2026.108396",
+        "authors": [
+          "Lei She",
+          "Zong-yuan Liang",
+          "Chao Wang",
+          "She-rong Zhang",
+          "Ruilang Cao",
+          "Zhao-yu Li",
+          "Yan-long Li",
+          "Yuan Yao"
+        ],
+        "institutions": [],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
