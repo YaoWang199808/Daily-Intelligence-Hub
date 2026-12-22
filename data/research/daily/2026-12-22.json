@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-22",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7253870607",
+        "doi": "10.1016/j.autcon.2026.107421",
+        "title": "Multi-robot inspection planning for built infrastructure: Integrating visual quality constraints and reinforcement learning",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107421",
+        "authors": [
+          "Fangzhou Lin",
+          "Chao Yin",
+          "Zhengyi Chen",
+          "Mingkai Li",
+          "Boyu Wang",
+          "Xiao Zhang",
+          "Jack C. P. Cheng"
+        ],
+        "institutions": [
+          "Hong Kong University of Science and Technology",
+          "Southeast University",
+          "Hong Kong Polytechnic University"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7214614630",
+        "doi": "10.1016/j.ymssp.2026.115416",
+        "title": "Analytical solution for wind turbine tower vibration considering aerodynamic damping coupling",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115416",
+        "authors": [
+          "Zhouyang Dai",
+          "Shuai Zhou",
+          "Cong Fang",
+          "Wenxi Wang",
+          "Chao Chen",
+          "Xugang Hua"
+        ],
+        "institutions": [
+          "Hunan University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7253842998",
+        "doi": "10.1016/j.ymssp.2026.115395",
+        "title": "Modelling and optimisation of Acoustic Black Hole structures with viscoelastic damping layers under distributed external loading",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115395",
+        "authors": [
+          "Xingxing Lin",
+          "Vladislav S. Sorokin",
+          "Andrew J. Hall"
+        ],
+        "institutions": [
+          "University of Auckland"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "This study presents an analytical approach for the dynamic analysis and damping optimisation of a finite Acoustic Black Hole (ABH) beam treated with a non-uniform viscoelastic damping layer under external distributed excitation. Building on the Method of Varying Amplitudes and Classical Laminate Theory, the proposed approach efficiently predicts natural frequencies, mode shapes, modal loss factors, and forced responses under arbitrarily distributed loads. The formulation is established in the frequency domain by embedding the frequency-dependent storage modulus and loss factor into the complex bending stiffness, while consistently accounting for spatially varying stiffness and the mass contribution of the damping layer. Case studies covering different distributed loads, damping layer thickness distributions, and boundary conditions are conducted with results compared to numerical simulations to verify the accuracy and robustness of the proposed method. Finally, a constrained optimisation is performed to redistribute the damping layer to improve modal loss factors and thereby enhance broadband damping performance, providing a practical and efficient tool for parametric studies and vibration suppression design of ABH structures with viscoelastic damping layers.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7253867964",
+        "doi": "10.1016/j.ymssp.2026.115402",
+        "title": "Performance of a quad-stable piezoelectric energy harvesting system with adjustable magnet distances in random environments",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115402",
+        "authors": [
+          "Qiqi Zhang",
+          "Wei Li",
+          "Nataša R. Trišović"
+        ],
+        "institutions": [
+          "Xidian University",
+          "University of Belgrade"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253869694",
+        "doi": "10.1016/j.ymssp.2026.115409",
+        "title": "Milling chatter detection for multiple types of thin-walled parts based on multi-channel feature fusion, temporal attention mechanism and Bayesian MAML strategy",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115409",
+        "authors": [
+          "Yongliang Lu",
+          "Jun Zhao",
+          "Pengcheng Hu",
+          "Anhai Li",
+          "Rensheng Deng"
+        ],
+        "institutions": [
+          "Shandong University",
+          "The Hong Kong University of Science and Technology (Guangzhou)",
+          "University of Hong Kong"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7151290127",
+        "doi": "10.1016/j.measurement.2026.124420",
+        "title": "High sensitivity optical fiber pressure sensor based on cascaded FPIs with ceramic ferrule packaging and harmonic Vernier effect",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124420",
+        "authors": [
+          "Rui Pan",
+          "Yaowei Wang",
+          "Dali Meng",
+          "Liuyang Zhang",
+          "Shuang Yu",
+          "Yu Wang",
+          "Yuanyuan Ren",
+          "Dong Yan",
+          "Haibin Wu",
+          "Wenlong Yang"
+        ],
+        "institutions": [
+          "Harbin University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253824248",
+        "doi": "10.1016/j.measurement.2026.124394",
+        "title": "Dynamic response and deformation compatibility of embedded sensors in asphalt pavement structures: structural optimization and field validation",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124394",
+        "authors": [
+          "Ming Liang",
+          "Junyao Hui",
+          "Jing Gao",
+          "Xingchi Zhao",
+          "Linping Su",
+          "Xue Xin",
+          "Xuehao Luan",
+          "Zhanyong Yao",
+          "Xiaobo Lv"
+        ],
+        "institutions": [],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253841845",
+        "doi": "10.1016/j.measurement.2026.124315",
+        "title": "Reliability-constrained RGB-HSI fusion for PCB component inspection",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124315",
+        "authors": [
+          "Hanlin Xu",
+          "Qiuhui Chen",
+          "Qingchao Jiang",
+          "Weimin Zhong"
+        ],
+        "institutions": [
+          "East China University of Science and Technology",
+          "Key Laboratory of Smart Manufacturing in Energy Chemical Process, Ministry of Education"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253857454",
+        "doi": "10.1016/j.measurement.2026.124374",
+        "title": "Numerical simulation of material uncertainty and contrast in a terahertz split ring biosensor for dispersive breast tissue models",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124374",
+        "authors": [
+          "İbrahim Nazem Qader",
+          "Karukh Ali Babakr",
+          "Peshawa H. Mahmood"
+        ],
+        "institutions": [
+          "University of Raparin"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7253276912",
+        "doi": "10.1016/j.measurement.2026.124322",
+        "title": "Stent-electrode array engineered via micro-welding for stable electrophysiological monitoring",
+        "published": "2026-12-20",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124322",
+        "authors": [
+          "You Zhou",
+          "He Gong",
+          "Yuan Gao",
+          "Jie Qi",
+          "Xin Peng",
+          "Haoyang Xu",
+          "Junrui Zhang",
+          "Xingyu Jiang",
+          "Yueqi Zhu",
+          "Yuehua Li"
+        ],
+        "institutions": [
+          "Southern University of Science and Technology",
+          "Chongqing University of Technology",
+          "Shanghai Sixth People's Hospital"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253440017",
+        "doi": "10.1016/j.measurement.2026.124381",
+        "title": "Highly accurate and fault-tolerant fusion model based on piezo-SAW strain sensors for structural health monitoring",
+        "published": "2026-12-20",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124381",
+        "authors": [
+          "Qiuhang Liu",
+          "Junbin Yu",
+          "Zhenglin Li",
+          "Yupeng Zhang",
+          "Jian He",
+          "Jiliang Mu",
+          "Xiujian Chou"
+        ],
+        "institutions": [
+          "North University of China"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253471843",
+        "doi": "10.1016/j.measurement.2026.124320",
+        "title": "Trend-aware feature consistency guided incremental sparse learning for early bearing fault diagnosis",
+        "published": "2026-12-20",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124320",
+        "authors": [
+          "Yaobo Liu",
+          "Dazhong Ma",
+          "Qing Xu",
+          "Qingchen Wang"
+        ],
+        "institutions": [
+          "Northeastern University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7164134932",
+        "doi": "10.1016/j.measurement.2026.124338",
+        "title": "Decoupling method for a column-type six-axis force/torque sensor based on a physical-model-assisted residual neural network",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124338",
+        "authors": [
+          "Wei Liang",
+          "Linfeng Liu",
+          "Nan Li",
+          "Quanbin Que",
+          "Lepeng Li",
+          "Fengshuo Zhang",
+          "Jinlin Li",
+          "Shuncong Zhong"
+        ],
+        "institutions": [
+          "Fujian Metrology Institute",
+          "Fuzhou University",
+          "National Institute of Metrology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7202177732",
+        "doi": "10.1016/j.measurement.2026.124354",
+        "title": "Inverse design of non-magnetic heating coil for miniaturized atomic sensor based on cuckoo catfish optimizer",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124354",
+        "authors": [
+          "Junjie Zhang",
+          "Hao Tian",
+          "Hanyu Wang",
+          "Jianli Li",
+          "Zhanchao Liu"
+        ],
+        "institutions": [
+          "Beihang University",
+          "National Institute of Extremely-Weak Magnetic Field Infrastructure"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7204812785",
+        "doi": "10.1016/j.measurement.2026.124293",
+        "title": "A high-precision gantry robot testbed for multimodal wireless measurements: Metrological characterization and an open multimodal dataset",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124293",
+        "authors": [
+          "Tomás Domínguez-Bolaño",
+          "Ángel Carro-Lagoa",
+          "Valentín Barral",
+          "Liz Gámez Picó",
+          "Carlos J. Escudero",
+          "Jose Antonio Garcia-Naya"
+        ],
+        "institutions": [
+          "Universidade da Coruña"
+        ],
+        "journal": "Measurement",
+        "abstract": "Data-driven approaches to indoor localization, radio map estimation, and wireless sensing, including generative AI (GenAI) models, depend heavily on the data used to train and evaluate them. Many datasets in the literature use synthetic data because it is reproducible and easy to obtain, but its quality depends on the assumptions and the propagation model used. Others use real measurements, but such datasets rarely quantify the accuracy of their own reference. This work addresses that gap with three contributions: a gantry robot testbed conceived as a measurement instrument, a calibration and correction software framework, and an open multimodal dataset generated with it. The testbed is a large-volume gantry (5.3 m x 5.2 m x 1 m) that automatically moves a sensor or target along programmed trajectories with a high-precision ground-truth reference. This enables fast, repeatable, and in-motion measurements for indoor localization and wireless sensing research. The gantry positioning error is characterized against an OptiTrack motion-capture system over a calibrated volume of 4.7 m x 4.5 m x 0.4 m, and we propose a position-dependent correction model to calibrate the testbed, which reduces the RMS positioning error within that volume from 6.02 mm to 2.54 mm. We used the testbed to acquire the dataset, with synchronized ultra-wideband, Wi-Fi fine time measurement, millimeter-wave radar, inertial measurement unit, video, and OptiTrack streams. The dataset is released openly following findable, accessible, interoperable, and reusable (FAIR) principles, so that data-driven wireless sensing methods, including GenAI models, can be evaluated on real measured data.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7166800863",
+        "doi": "10.1016/j.engstruct.2026.124347",
+        "title": "Minimal perturbation of seismic records—Application to nonlinear time history analysis of building structures",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124347",
+        "authors": [
+          "Pramodit Adhikari",
+          "Milad Roohi",
+          "Eric Hernandez"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253834813",
+        "doi": "10.1016/j.engstruct.2026.124401",
+        "title": "EMS maglev track abnormal condition intelligent identification and localization method: Field experiment, development and numerical validation",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124401",
+        "authors": [
+          "Yang Feng",
+          "Chunfa Zhao",
+          "Wanmei Luo",
+          "Shanqiang Fu",
+          "Haixia Guo"
+        ],
+        "institutions": [
+          "Southwest Jiaotong University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7253877766",
+        "doi": "10.1016/j.engstruct.2026.124370",
+        "title": "Local crushing–global buckling competition in cylindrical lattice tubes regulated by Poisson’s ratio",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124370",
+        "authors": [
+          "Song Yi",
+          "Zhong Yifeng",
+          "Tang Yuxin",
+          "Leong Hien Poh"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253889863",
+        "doi": "10.1016/j.engstruct.2026.124395",
+        "title": "High-accuracy vibration monitoring method for long-span bridges based on space-division multiplexing of multi-core fiber",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124395",
+        "authors": [
+          "Tianjiao Ma",
+          "Shiwen Han",
+          "Qian Feng",
+          "Jinping Ou"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7253888541",
+        "doi": "10.1016/j.ultras.2026.108421",
+        "title": "A threaded traveling-wave ultrasonic motor for direct-drive precision microinfusion: design, optimization and experimental characterization",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108421",
+        "authors": [
+          "Ruifeng Wang",
+          "Taolai Zhou",
+          "Xiaofan Wu",
+          "Liang Wang",
+          "Tao Liu",
+          "Mingli Li"
+        ],
+        "institutions": [
+          "Anhui University of Technology",
+          "State Key Laboratory of Mechanical Structure Mechanics and Control",
+          "Nanjing University of Aeronautics and Astronautics"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7253895083",
+        "doi": "10.1016/j.tust.2026.108394",
+        "title": "Few-shot heat release rate prediction in tunnel cable fires using a PSO-optimized pseudo-source domain transfer LSTM",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.tust.2026.108394",
+        "authors": [
+          "Jie Wang",
+          "Nana Cai",
+          "Yong Wang",
+          "Kaihua Lu"
+        ],
+        "institutions": [],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
