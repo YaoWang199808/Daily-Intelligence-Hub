@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-23",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7253950505",
+        "doi": "10.1016/j.autcon.2026.107455",
+        "title": "Evaluation and assurance practices for neurosymbolic artificial intelligence in construction decision workflows: A scoping review",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107455",
+        "authors": [
+          "Abiola Adegoke",
+          "Abiola Abosede Akanmu",
+          "Dawei Zhou"
+        ],
+        "institutions": [
+          "Virginia Tech"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7253955416",
+        "doi": "10.1016/j.autcon.2026.107416",
+        "title": "End-to-end human-robot collaborative 3D concrete printing framework via multimodal large language models for safety and autonomy enhancement",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107416",
+        "authors": [
+          "Song Du",
+          "Wei Tong",
+          "Dong Zhang",
+          "Yiwei Weng"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7253940525",
+        "doi": "10.1016/j.ymssp.2026.115438",
+        "title": "Attractor evolution of high-speed train hunting motion based on lateral-longitudinal coupled phase space reconstruction",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115438",
+        "authors": [
+          "Zixuan Wang",
+          "Jing Ning",
+          "Huajiang Ouyang",
+          "Bing Zhang",
+          "Chunjun Chen"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253961132",
+        "doi": "10.1016/j.ymssp.2026.115430",
+        "title": "Thermo-mechanically coupled vibration control of smart laminated joint plates: An integrated approach to actuator layout optimization and hysteresis compensation",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115430",
+        "authors": [
+          "Hui Zhang",
+          "Yu Zhang",
+          "Dongxu Du",
+          "Yu Zhang",
+          "Wei Sun",
+          "Kunpeng Xu",
+          "Hui Li"
+        ],
+        "institutions": [
+          "Northeastern University",
+          "Zhejiang University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253966954",
+        "doi": "10.1016/j.ymssp.2026.115432",
+        "title": "From sparse measurement points to the full stress field: an active-learning Kriging reconstruction driven by a fused graph–spectral distance",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115432",
+        "authors": [
+          "Ruiqing Li",
+          "Wu Ouyang",
+          "Yong Jin",
+          "Shiwei Peng"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253976463",
+        "doi": "10.1016/j.ymssp.2026.115436",
+        "title": "A novel DIC-TSA approach for ODS characterisation incorporating frequency-variant thermoelastic calibration",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115436",
+        "authors": [
+          "Ángel Jesús Molina-Viedma",
+          "Luis Felipe-Sesé",
+          "Elías López‐Alba",
+          "Francisco A. Díaz"
+        ],
+        "institutions": [
+          "Universidad de Jaén"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "This paper presents an innovative methodology for the spatial co-registration of 3D Digital Image Correlation (DIC) and Thermoelastic Stress Analysis (TSA) for the comprehensive characterisation of Operational Deflection Shapes (ODS) under vibration. This non-invasive approach spatially co-registers full-field three-dimensional displacements and the first stress invariant, thereby overcoming limitations of traditional contact methods. Spatial calibration of both optical systems was performed to ensure precise correspondence between DIC and TSA measurements. Notably, the attenuation of the thermoelastic signal and its effect on the thermoelastic constant is overcome by employing a stress–temperature calibration factor, based on strain gauge references to ensure accurate quantitative stress measurements across the frequency spectrum. Experimental results from a simple aluminium plate and a bolted joint demonstrate the robustness of the co-registered DIC-TSA framework for ODS characterisation. The calibration factor decreased linearly with frequency on a logarithmic scale, highlighting the necessity of frequency-specific calibration. The displacement and stress maps showed high sensitivity, revealing detailed information on the stress concentrations in the bolted joint. An additional novelty is the correction factor applied to compensate for thermal signal underestimation due to IR camera integration time, ensuring quantitative accuracy. This methodology validates DIC and TSA as powerful, precise, and non-invasive tools for ODS characterisation, offering a more complete understanding of mechanical behaviour under vibration, with significant implications for structural design, monitoring, and diagnosis.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253986215",
+        "doi": "10.1016/j.ymssp.2026.115442",
+        "title": "A lightweight frequency identification method based on Hankel matrix completion for blade tip timing",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115442",
+        "authors": [
+          "Tianxu Qiu",
+          "Baijie Qiao",
+          "Ming Zhong",
+          "Yanan Wang",
+          "Meiru Liu",
+          "Songlin Zhang",
+          "Xuefeng Chen"
+        ],
+        "institutions": [
+          "Xi'an Jiaotong University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253997148",
+        "doi": "10.1016/j.ymssp.2026.115405",
+        "title": "Runge–Kutta evolution neural network for identifying nonlinear dynamical systems from noisy partial observations",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115405",
+        "authors": [
+          "Xing Chai",
+          "Changming Cheng",
+          "Yun Wang",
+          "Shangyu Zhao",
+          "Zhike Peng"
+        ],
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "State Key Laboratory of Mechanical System and Vibration",
+          "Ningxia University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      },
+      {
+        "id": "https://openalex.org/W7254014248",
+        "doi": "10.1016/j.ymssp.2026.115422",
+        "title": "Uncertainty quantification of train-track-bridge dynamic interaction using ARD-GPR surrogate modelling",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115422",
+        "authors": [
+          "Naveen Kumar Kedia",
+          "Chayut Ngamkhanong",
+          "Yogendra Singh",
+          "Lei Xu"
+        ],
+        "institutions": [
+          "Chulalongkorn University",
+          "Indian Institute of Technology Roorkee",
+          "Central South University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7253832123",
+        "doi": "10.1016/j.measurement.2026.124443",
+        "title": "Research on digital twin-driven defect detection, state mapping, and remaining useful life prediction for reducer bearings",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124443",
+        "authors": [
+          "Guangchao Wang",
+          "Changyou Guo",
+          "Cong Liu",
+          "Bowen Chen",
+          "Wei Chen",
+          "Guang Wang",
+          "Bin Zou"
+        ],
+        "institutions": [
+          "Dezhou University",
+          "Shandong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253907946",
+        "doi": "10.1016/j.measurement.2026.124355",
+        "title": "Adaptive energy-dissipating fiber Bragg grating temperature sensors for in-situ thermal monitoring of airborne systems",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124355",
+        "authors": [
+          "Xueli Yang",
+          "Jun Rao",
+          "Han Song",
+          "Mingyao Liu"
+        ],
+        "institutions": [
+          "Wuhan Polytechnic University",
+          "Wuhan University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253919822",
+        "doi": "10.1016/j.measurement.2026.124421",
+        "title": "Microwave imaging for defect detection in PMI thermal protection composites based on resonance-optimized energy focusing",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124421",
+        "authors": [
+          "Mingyu Gao",
+          "Fei Wang",
+          "Yulong Zhou",
+          "Chuang Wei",
+          "Wenlong Li",
+          "Guohui Yang",
+          "Zhipeng Liang",
+          "Стефано Сфарра",
+          "Peng Song",
+          "Honghao Yue"
+        ],
+        "institutions": [
+          "Harbin Institute of Technology",
+          "State Key Laboratory of Robotics and Systems",
+          "University of L'Aquila",
+          "China University of Petroleum, Beijing"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253945577",
+        "doi": "10.1016/j.measurement.2026.124248",
+        "title": "Adaptive mitigation method for optical turbulence-induced distortion in vision-based displacement measurement",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124248",
+        "authors": [
+          "Haotian Tang",
+          "Derui Li",
+          "Kang Xiang",
+          "Sheng Xiang",
+          "Bin Cheng",
+          "Min Duan"
+        ],
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "State Key Laboratory of Ocean Engineering",
+          "Chongqing University",
+          "Merchants Chongqing Communications Research and Design Institute"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253847509",
+        "doi": "10.1016/j.measurement.2026.124297",
+        "title": "Effects of cutting parameters on surface integrity under different tool configurations in Waspaloy precision turning",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124297",
+        "authors": [
+          "Tao Zhao",
+          "Luosheng Yu",
+          "Wang Shating",
+          "Shuming Yang"
+        ],
+        "institutions": [
+          "State Key Laboratory of Mechanical Manufacturing System Engineering",
+          "Xi'an Jiaotong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7253885789",
+        "doi": "10.1016/j.measurement.2026.124300",
+        "title": "Spatial sensitivity of an inclined ultrasonic pitch-catch configuration for gas bubble detection",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124300",
+        "authors": [
+          "Juehui Wang",
+          "Gui Tang",
+          "Qiuyue Wang",
+          "滕士阶",
+          "Mingzhang Luo"
+        ],
+        "institutions": [
+          "Yangtze University",
+          "CNPC Chuanqing Drilling Engineering Company Limited (China)"
+        ],
+        "journal": "Measurement",
+        "abstract": "Early gas invasion during drilling can appear as discrete bubbles carried by drilling fluid, making their detection important for well control. A pitch-catch configuration with both transducers on the same side of a drill string provides fixed transmitter–receiver spacing, but the two-dimensional relationship between bubble position and received energy remains uncharacterized. We characterize this relationship for a 15° configuration using finite-element scans of an individual bubble and of bubble columns of 2 to 12 bubbles, together with gas injection experiments in water and a water-based drilling mud. The simulations reveal a position-dependent signed response, which is negative near the surface of the measurement sub, positive in the mid-field zone, and weak farther away. Columns simulated in water at the far position give positive changes in every random realization and exceed the ＋1% threshold, consistent with the high positive fraction measured at the far release position in water. Simulations at all four tested angles retain the sign transition along a common profile but alter baseline energy, response amplitude, and far-field response magnitude. At Q = 30 mL/min and a ＋1% threshold, the positive response fractions in water are 0.5% at near and 23.0% at mid. A corresponding near–mid contrast is observed in the drilling mud experiment. The bubble response therefore cannot be described solely as attenuation. A two-sided energy criterion and statistics based on response signs are candidate features for gas invasion sensing.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7253900712",
+        "doi": "10.1016/j.measurement.2026.124368",
+        "title": "Type A uncertainty evaluation and acquisition guidance for signal parameters reconstructed by differential evolution from short noisy records",
+        "published": "2026-12-21",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124368",
+        "authors": [
+          "Michał Nowicki",
+          "Roman Szewczyk",
+          "Na Peng",
+          "Tomasz Charubin"
+        ],
+        "institutions": [
+          "Warsaw University of Technology",
+          "Systems Research Institute",
+          "Polish Academy of Sciences",
+          "Wuhan University of Science and Technology",
+          "Huazhong University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7163025087",
+        "doi": "10.1016/j.measurement.2026.124299",
+        "title": "An attention-guided adaptive graph-temporal soft sensor for online estimation of f-CaO in cement clinker",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124299",
+        "authors": [
+          "Rongrong Yin",
+          "Yu Li",
+          "Ruijie Li",
+          "Xiaochen Hao"
+        ],
+        "institutions": [
+          "Yanshan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252920550",
+        "doi": "10.1016/j.measurement.2026.124343",
+        "title": "A physics-informed measurement inversion method for corrosion defect sizing from axial magnetic flux leakage signals: A generalized ellipsoidal magnetic charge model approach",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124343",
+        "authors": [
+          "Zeyu Ma",
+          "Jian Ren",
+          "Xiulan Li",
+          "Luyao He",
+          "Bin Liu",
+          "Ziqi Liu"
+        ],
+        "institutions": [
+          "Shenyang University of Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252981793",
+        "doi": "10.1016/j.measurement.2026.124366",
+        "title": "Acoustic damage detection of wind turbine blades based on variable-scale spectrogram",
+        "published": "2026-12-19",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124366",
+        "authors": [
+          "Bin Chen",
+          "Yisha Shi",
+          "Yuchen Song"
+        ],
+        "institutions": [
+          "Beijing University of Posts and Telecommunications"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7131844622",
+        "doi": "10.1016/j.engstruct.2026.124216",
+        "title": "Experimental characterization of fiber-structure coupling for coherent laser interferometric structural modal identification",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124216",
+        "authors": [
+          "Hasan Ceylan",
+          "Alper Kanyilmaz",
+          "Simone Donadello",
+          "Cecilia Clivati",
+          "Carmelo Gentile"
+        ],
+        "institutions": [
+          "Politecnico di Milano",
+          "Istituto Nazionale di Ricerca Metrologica"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Fiber optic (FO) sensing adopting coherent laser interferometry (LI) promises path-integrated, high-sensitivity measurements for structural health monitoring (SHM), while practical performance depends critically on how fibers are coupled to the host structure. In this study, a coherent LI setup, recently developed for seismicity detection over telecom fibers, is applied for SHM and a systematic laboratory investigation is reported on a simply supported timber beam. Natural frequencies and damping ratios identified with coherent LI from single-channel path-integrated strain measurements are compared with those from conventional accelerometers under hammer-impact and ambient excitations. Mode shapes were identified from the accelerometer array since a single FO channel provides only scalar (natural frequency and damping) modal information. The comparison covers a total of nine attachment strategies, combining three configurations that include the bare beam and a PVC conduit mounted on the beam with either weak (clamped) or strong (screwed) coupling. Each of the three configurations is tested with a single fiber under coupled, partially coupled, and uncoupled conditions. Natural frequencies agree to within ~1% for the first three modes in six of nine configurations. The FO damping ratios are more scattered, with the largest scatter in the weakly coupled (clamped) cases. Under ambient vibration, LI-based FO robustly identified the first and second bending modes (with the third mode detectable but not consistently stable) along with additional spectral components, reflecting the path-integrated nature of the measurements. The results confirm that the proposed methodology can track frequency shifts induced by attachment-dependent stiffness changes and offer practical guidance on coupling considerations for field applications. In the longer term, the goal is to enable dual use of telecom fiber infrastructure for SHM via coherent LI, and the present results characterize the coupling-related uncertainty that must be managed for such deployment.",
+        "citation_count": 2,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7214209414",
+        "doi": "10.1016/j.engstruct.2026.124407",
+        "title": "Fatigue life prediction of CFRP-strengthened concrete beams based on an interfacial crack growth model",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124407",
+        "authors": [
+          "Jinguang Zhang",
+          "Xinyan Guo",
+          "Chihui Huang",
+          "Junqi Wang",
+          "Jiahao Bai",
+          "Qijia Zou",
+          "Yilin Wang"
+        ],
+        "institutions": [
+          "South China University of Technology",
+          "Beijing Institute of Technology",
+          "Ghent University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253951810",
+        "doi": "10.1016/j.engstruct.2026.124397",
+        "title": "Automated operational modal analysis method for time-varying structures fusing visual object detection and Bayesian approach",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124397",
+        "authors": [
+          "Liu Lexiang",
+          "Huaiyi Su",
+          "Jie Kang"
+        ],
+        "institutions": [
+          "Nanjing University of Aeronautics and Astronautics"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253957565",
+        "doi": "10.1016/j.engstruct.2026.124393",
+        "title": "Analytical reliability-based design optimization of tuned mass damper inerters for base-isolated structures under evolutionary pulse-like ground motions",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124393",
+        "authors": [
+          "Renjie Han",
+          "Robby Caspeele",
+          "Mia Loccufier",
+          "Kevin Dekemele",
+          "Giuseppe Quaranta",
+          "Antonina Pirrotta",
+          "Yongbo Peng"
+        ],
+        "institutions": [
+          "Tongji University",
+          "Ghent University",
+          "University of Liège",
+          "Sapienza University of Rome",
+          "University of Palermo",
+          "Shanghai Institute of Disaster Prevention and Relief"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7253948242",
+        "doi": "10.1016/j.ultras.2026.108423",
+        "title": "Stability of holmium microspheres during ultrasound-triggered microbubble destruction: Implications for transarterial radioembolization",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108423",
+        "authors": [
+          "Shannen Gerarda Agnieta Ubbink",
+          "Milou Boswinkel",
+          "Erik Groot Jebbink",
+          "J. Frank W. Nijsen"
+        ],
+        "institutions": [
+          "Radboud University Medical Center",
+          "Radboud Institute for Health Sciences",
+          "University of Twente"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Objectives Transarterial radioembolization (TARE) is an established locoregional treatment for liver malignancies, but treatment efficacy remains limited in some patients. Ultrasound-triggered microbubble destruction (UTMD) is a potential radiosensitization strategy to enhance the therapeutic effects of TARE. However, the potential destruction of microspheres by cavitation-induced mechanical forces remains an open question which hinders the combination with ultrasound. Therefore, this study evaluated the structural and chemical stability of organic holmium poly-(L-lactic acid) microspheres (Ho-PLLA-MS) and inorganic holmium hydroxide microspheres (Ho–(OH) 3 -MS) following UTMD. Methods Non-irradiated and gamma-irradiated microspheres were exposed to continuous infusion and destruction of SonoVue® microbubbles for 5, 15, or 30 UTMD cycles (9 L4 transducer, 4 MHz, mechanical index (MI) 1.5) using an in vitro setup. Structural stability was assessed by light microscopy and coulter counter based particle size distribution analysis. Chemical stability was assessed by quantifying holmium and acetylacetone release. Results Both microsphere formulations demonstrated high structural stability following UTMD, with no evidence of widespread morphological damage or bulk fragmentation. Approximately ≥ 95% of Ho-PLLA-MS and ≥ 98% of Ho–(OH) 3 -MS remained morphologically intact across all groups. The debris generation (particles below 20 µm) increased with the number of UTMD cycles for non-irradiated Ho-PLLA-MS and gamma-irradiated Ho-PLLA-MS from 23.4% to 44.8% and 21.7% to 31.0%, respectively. The volume fraction of the generated debris was remarkably low: particles < 20 µm accounted for less than 1.5% of the total volume in Ho-PLLA-MS groups, while particles < 15 µm accounted for less than 0.7% in Ho–(OH) 3 -MS groups. Consequently, no progressive chemical leakage occurred, as holmium and acetylacetone release remained consistently low and independent of the UTMD exposure. Conclusion Ho-PLLA-MS and Ho–(OH) 3 -MS resist exposure to repeated UTMD remarkably well. These findings support further investigation of ultrasound-triggered microbubble destruction as a potential adjunct to transarterial radioembolization.",
+        "citation_count": 0,
+        "method": "Analytical / Theoretical"
+      },
+      {
+        "id": "https://openalex.org/W7253957361",
+        "doi": "10.1016/j.ultras.2026.108425",
+        "title": "The role of the oleic acid–kerosene binary collector system, chemical dispersion, and ultrasonic treatment in improving the flotation of low-rank coal",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108425",
+        "authors": [
+          "K. Esmeli",
+          "S. Kalaycıoğlu"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [
+      {
+        "id": "https://openalex.org/W7253989496",
+        "doi": "10.1016/j.tust.2026.108399",
+        "title": "Predictive queue-aware A* for dynamic evacuation route planning at multi-line metro interchange stations",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.tust.2026.108399",
+        "authors": [
+          "Ziyi Gao",
+          "Liping Yu",
+          "Zhiming Fang",
+          "Yayun You",
+          "Fan Pan",
+          "Chang Zhou"
+        ],
+        "institutions": [
+          "University of Shanghai for Science and Technology"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253993555",
+        "doi": "10.1016/j.tust.2026.108402",
+        "title": "Thermo-mechanical fire response and remaining flexural capacity of a double-skin steel tubular joint with ultra-high-performance concrete for submerged floating tunnels",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.tust.2026.108402",
+        "authors": [
+          "Teng-Fang Dong",
+          "Rui Qian",
+          "Chengquan Wang",
+          "Yonggang Shen",
+          "Weiwei Zhang",
+          "Yuxuan Ding",
+          "Xinquan Wang",
+          "Xiao Li"
+        ],
+        "institutions": [
+          "Zhejiang University",
+          "Hangzhou City University",
+          "Fuzhou University",
+          "Guilin University of Technology"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7253994135",
+        "doi": "10.1016/j.tust.2026.108405",
+        "title": "Mechanism-informed framework for resilience-oriented renewal of aging immersed tunnels: A case study of Waihuan Tunnel, Shanghai, China",
+        "published": "2026-12-22",
+        "url": "https://doi.org/10.1016/j.tust.2026.108405",
+        "authors": [
+          "Bin-Lin Gan",
+          "Dongmei Zhang",
+          "Mu-Han Li",
+          "Hai-Xi Jiang",
+          "Hao-Ran Lai",
+          "Bin Ye"
+        ],
+        "institutions": [
+          "Tongji University",
+          "Shanghai Urban Construction Design and Research Institute (Group)",
+          "Chongqing Construction Engineering Investment Holding (China)"
+        ],
+        "journal": "Tunnelling and Underground Space Technology",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
