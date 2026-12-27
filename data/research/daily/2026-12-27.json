@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-27",
+  "journals": {
+    "Automation in Construction": [],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7254782881",
+        "doi": "10.1016/j.ymssp.2026.115453",
+        "title": "MILL-VISTA: Mechanism-informed virtual sensing with sequential machining-state learning for milling surface roughness prediction and parameter recommendation",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115453",
+        "authors": [
+          "Shuai Yuan",
+          "Xingjian Zeng",
+          "Long Bai",
+          "Jianfeng Xu"
+        ],
+        "institutions": [
+          "Huazhong University of Science and Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7254777950",
+        "doi": "10.1016/j.measurement.2026.124427",
+        "title": "Measurement-oriented defective-region correction for reliable CMOS-based laser far-field measurements",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124427",
+        "authors": [
+          "Jingwei Kou",
+          "Zhengzhou Wang",
+          "Le Kang",
+          "Yue Sui",
+          "Yongquan Chen"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Xi'an Institute of Optics and Precision Mechanics",
+          "University of Chinese Academy of Sciences"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252828053",
+        "doi": "10.1016/j.measurement.2026.124284",
+        "title": "Low-voltage series arc fault detection based on LFAC-HATWD and TabPFN",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124284",
+        "authors": [
+          "Yang Xue",
+          "Penghe Zhang",
+          "Runan Song",
+          "Shaoxiong Chen",
+          "Hongshan Zhao",
+          "Ganchao Chen",
+          "Kehan Chen",
+          "Jiaying Wang"
+        ],
+        "institutions": [
+          "North China Electric Power University",
+          "China Electric Power Research Institute"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252831483",
+        "doi": "10.1016/j.measurement.2026.124122",
+        "title": "Calibration of Hall effect based current sensors through elliptical modeling of hysteresis effect",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124122",
+        "authors": [
+          "Ege Aydın",
+          "Alper Girgin",
+          "Tufan Coşkun Karalar"
+        ],
+        "institutions": [
+          "TU Wien",
+          "Istanbul Technical University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7252834781",
+        "doi": "10.1016/j.measurement.2026.124356",
+        "title": "A compact dual-axis multi-core optical fiber-tip inclinometer with built-in temperature compensation",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124356",
+        "authors": [
+          "Jure Javornik",
+          "Denis Đonlagić"
+        ],
+        "institutions": [
+          "University of Maribor"
+        ],
+        "journal": "Measurement",
+        "abstract": "A compact, high-resolution dual-axis inclinometer is presented, based on multiple Fabry–Pérot interferometers integrated at the tip of a four-core optical fiber. The device employs a miniature inertial mass suspended from the fiber tip by a thin silica beam. The entire assembly is immersed in silicone oil, and its displacement is monitored continuously by a set of Fabry–Pérot interferometers formed at the fiber tip. The sensor exhibits a linear static response with a sensitivity of approximately 1300 nm/° and cross-axis sensitivity of less than 3%. By using a commercial fiber optic sensor interrogation system, a spectral phase resolution better than 3.5 × 10 −4 ° was demonstrated experimentally at a sampling rate of 1 Hz , while an Allan-deviation analysis indicates a resolution below 1 × 10 −4 ° when appropriate averaging or low-pass filtering was applied. The measurement device temperature stability was achieved through a multi-level temperature compensation scheme, including differential optical path length measurement between oppositely acting interferometers, intrinsic reduction of the sensing interferometers' temperature sensitivity via material-based thermo-optic balancing, and direct temperature compensation using in-situ temperature readings from the set of available Fabry–Pérot interferometers. This approach reduces the temperature-induced inclination error to below 1.5 × 10 −4 ° /K across the full ±5° measurement range of the proposed device.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252856641",
+        "doi": "10.1016/j.measurement.2026.124340",
+        "title": "UWAFT-PIV: An unsupervised warping-alone field transforms network for particle image velocimetry",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124340",
+        "authors": [
+          "Runming He",
+          "Wei Zhang",
+          "Qinglin Guan",
+          "Xue yan Dong",
+          "Shuogui Xu"
+        ],
+        "institutions": [
+          "Shanghai Jiao Tong University",
+          "Second Military Medical University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252866696",
+        "doi": "10.1016/j.measurement.2026.124349",
+        "title": "Research on a seepage velocity identification model based on temperature response segmented temporal features",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124349",
+        "authors": [
+          "Zhengyi Zeng",
+          "Jiang Chen",
+          "Yihao Yin",
+          "Tong Su"
+        ],
+        "institutions": [
+          "Sichuan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252882039",
+        "doi": "10.1016/j.measurement.2026.124359",
+        "title": "Interpretable sparse representation and fusion of dual-modal measurements for induction motor fault diagnosis",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124359",
+        "authors": [
+          "You He",
+          "Ke Li",
+          "Lei Su",
+          "Yunxia Lou",
+          "Xu Zhang",
+          "Xinwei Zhao"
+        ],
+        "institutions": [
+          "Jiangnan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252899912",
+        "doi": "10.1016/j.measurement.2026.124352",
+        "title": "A novel testing method for impact performance of hydraulic rock drills based on acoustic signal",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124352",
+        "authors": [
+          "Weihang Xi",
+          "Songyuan Wang",
+          "Xiang Tian",
+          "Lulu Gao",
+          "Fei Ma"
+        ],
+        "institutions": [
+          "University of Science and Technology Beijing"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252907081",
+        "doi": "10.1016/j.measurement.2026.124357",
+        "title": "Semi-active electromagnetic wire rope isolators for measurement and condition monitoring equipment: Modeling, validation, and optimization",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124357",
+        "authors": [
+          "Shilong Yang",
+          "Wei Fan",
+          "Zhiheng Chen",
+          "Zhengqing Chen"
+        ],
+        "institutions": [
+          "Hunan University",
+          "East China Jiaotong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7252953843",
+        "doi": "10.1016/j.measurement.2026.124346",
+        "title": "Source assisted task readout recovery and ensemble compression for heterogeneous wearable measurement chains",
+        "published": "2026-12-18",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124346",
+        "authors": [
+          "Junhao Chen",
+          "Changlin Liu",
+          "Yingdong Chen",
+          "Wei Yu"
+        ],
+        "institutions": [
+          "Jiangnan University",
+          "China Ship Scientific Research Center"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7157036829",
+        "doi": "10.1016/j.engstruct.2026.124260",
+        "title": "Probabilistic hazard analysis framework with stochastic optimal control for deteriorating civil infrastructure systems",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124260",
+        "authors": [
+          "Sudhir P. Jodha",
+          "Konstantinos G. Papakonstantinou"
+        ],
+        "institutions": [
+          "Pennsylvania State University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7168250849",
+        "doi": "10.1016/j.engstruct.2026.124422",
+        "title": "A closed-form splitting-stress formulation for end-notched glulam beams using linear-elastic finite element analysis",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124422",
+        "authors": [
+          "Muneeb Ahmed Jadoon",
+          "Christopher Higgins"
+        ],
+        "institutions": [
+          "Oregon State University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7254779273",
+        "doi": "10.1016/j.engstruct.2026.124428",
+        "title": "Probabilistic seismic performance assessment of multistory steel frames with buckling-restrained braces subjected to mainshock-aftershock sequences",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124428",
+        "authors": [
+          "Pei Chi",
+          "Yining Yao",
+          "Oya Mercan",
+          "Aryan Rezaei Rad",
+          "Zhewen Yang",
+          "Ao Yan"
+        ],
+        "institutions": [
+          "University of Toronto",
+          "Yangzhou University"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7254786793",
+        "doi": "10.1016/j.engstruct.2026.124421",
+        "title": "Drying shrinkage distribution through the depth of thick concrete members with high volume to surface area ratio using distributed fibre optic sensors",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124421",
+        "authors": [
+          "Jacob S. Yager",
+          "Oh‐Sung Kwon"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7254801257",
+        "doi": "10.1016/j.engstruct.2026.124437",
+        "title": "Cyclic behavior and shear-capacity model of squat UHPC self-slitting shear walls incorporating ductile ECC strips",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124437",
+        "authors": [
+          "Chang Wu",
+          "Hongsheng Xie",
+          "Chenhua Jin",
+          "Guo-Lin Wang",
+          "Lai Ma",
+          "Yanli Su"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7156810459",
+        "doi": "10.1016/j.ultras.2026.108419",
+        "title": "Frequency-dependent nonlinear elasticity of glassy polymers from acoustoelastic and strain-soliton measurements",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108419",
+        "authors": [
+          "Andrey V. Belashov",
+          "Anna A. Zhikhoreva",
+          "Y. M. Beltukov",
+          "Irina V. Semenova"
+        ],
+        "institutions": [
+          "Ioffe Institute"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7254790802",
+        "doi": "10.1016/j.ultras.2026.108436",
+        "title": "Accurate determination of optical absorption coefficients of contrast agents using photoacoustic spectroscopy",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108436",
+        "authors": [
+          "Hasan Körük",
+          "Srinath Rajagopal",
+          "Donald G. Mackay",
+          "Matthew C. Jackson",
+          "Robert M. Edkins"
+        ],
+        "institutions": [],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
