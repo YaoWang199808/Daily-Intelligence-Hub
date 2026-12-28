@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-28",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7155365679",
+        "doi": "10.1016/j.autcon.2026.107454",
+        "title": "Corpus-specific evaluation of retrieval-augmented generation for modern methods of construction knowledge management in Irish housing",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107454",
+        "authors": [
+          "Gökhan Dede",
+          "Oliver Kinnane",
+          "Samar Raffoul"
+        ],
+        "institutions": [
+          "University College Dublin"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7254853896",
+        "doi": "10.1016/j.autcon.2026.107458",
+        "title": "Artificial intelligence driven cyber-physical systems for modular construction implementation",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107458",
+        "authors": [
+          "Ha Chin Yee",
+          "Khoo Terh Jing"
+        ],
+        "institutions": [
+          "Universiti Sains Malaysia"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Machine Learning"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7254830827",
+        "doi": "10.1016/j.ymssp.2026.115461",
+        "title": "Harmonic analysis of cup anemometer rotational speed for anomaly detection and wind direction estimation",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115461",
+        "authors": [
+          "Santiago Pindado",
+          "Enrique Vega",
+          "Daniel Alfonso-Corcuera"
+        ],
+        "institutions": [
+          "Universidad Politécnica de Madrid"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7254832582",
+        "doi": "10.1016/j.ymssp.2026.115459",
+        "title": "PI-Mamba: Physics-informed Mamba for tool wear monitoring with limited labels across cutting conditions",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115459",
+        "authors": [
+          "Kailin Hou",
+          "Zhiqiang Liang",
+          "Yuchao Du",
+          "Yue Ma",
+          "Shuai Zhang",
+          "Tianyu Yan",
+          "Tianfeng Zhou",
+          "Xibin Wang"
+        ],
+        "institutions": [
+          "Beijing Institute of Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7254835977",
+        "doi": "10.1016/j.ymssp.2026.115437",
+        "title": "Single-sensor high-resolution vibration identification using randomized metamaterial encoding",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115437",
+        "authors": [
+          "Yao Wu",
+          "Yupei Jian",
+          "Lihua Tang",
+          "Lei Zhang",
+          "Shaohua Wang",
+          "Yihao Li"
+        ],
+        "institutions": [
+          "Agency for Science, Technology and Research",
+          "University of Auckland",
+          "Institute of Materials Research and Engineering",
+          "Southwest Jiaotong University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Mechanical encoding based on metamaterials offers a promising approach to compact vibration identification using a single sensor. However, existing studies lack a quantitative framework for optimizing practical structures to distinguish closely spaced excitation locations and generally rely on fixed sensing layouts. This paper investigates a randomized locally resonant metamaterial beam as a modular passive mechanical encoder. The spectral element method is utilized with Timoshenko beam theory to analyze the transmission responses and investigate the effects of key resonator parameters. A genetic algorithm is developed to optimize the configuration design, which is validated theoretically and experimentally. The optimized beams are further assembled into Y-shaped and ’+’-shaped structures, achieving single-sensor identification accuracies of 90.57% and 95.32%, respectively. In this study, the proposed framework provides a compact, reconfigurable, and high-resolution solution for vibration sensing. Particular emphasis is placed on distinguishing closely spaced excitation locations along the same structural branch, where similar propagation paths make the encoded responses difficult to separate.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7254841835",
+        "doi": "10.1016/j.ymssp.2026.115428",
+        "title": "Sweep-synchronous complex-envelope dynamics and finite-sweep tracking control for vibroseis",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115428",
+        "authors": [
+          "Runfeng Yu",
+          "Meng Wang",
+          "Guofeng Liu",
+          "Changchun Zou",
+          "Hao Xiong",
+          "Tianyi Xiao",
+          "Chuyu Chen"
+        ],
+        "institutions": [],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7254779745",
+        "doi": "10.1016/j.measurement.2026.124393",
+        "title": "Benchmarking diagnostic consistency: A stratified analysis of advanced YOLO architectures on heterogeneous mammograms",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124393",
+        "authors": [
+          "Jyoti Chowdhary",
+          "Praveen Sankaran",
+          "Shailaj Kurup"
+        ],
+        "institutions": [
+          "National Institute of Technology Calicut"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7254781533",
+        "doi": "10.1016/j.measurement.2026.124386",
+        "title": "Thickness-level identification using multicycle feedback-loop pulsed eddy current testing",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124386",
+        "authors": [
+          "Phuong Huy Pham",
+          "Le Quang Trung",
+          "Nguyen Quang Huy",
+          "Trung Hieu Trieu",
+          "Naoya Kasai",
+          "Minhhuy Le"
+        ],
+        "institutions": [
+          "Phenikaa University",
+          "Yokohama National University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7254787787",
+        "doi": "10.1016/j.measurement.2026.124230",
+        "title": "An interpretable spatiotemporal framework for probabilistic prediction of road settlement evolution using multisource field monitoring data",
+        "published": "2026-12-26",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124230",
+        "authors": [
+          "Xunhao Ding",
+          "Peng Peng",
+          "Tao Ma",
+          "Junwei Dong",
+          "Pan Dai"
+        ],
+        "institutions": [
+          "Southeast University",
+          "Nanjing University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252583849",
+        "doi": "10.1016/j.measurement.2026.124308",
+        "title": "Electrophysiological phenotype of sunflower (Helianthus annuus L.) under PEG-induced drought stress",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124308",
+        "authors": [
+          "Ao-Wen Wang",
+          "Liu-Deng Zhang",
+          "Bing-zhou CHEN",
+          "Yu-Bin Lin",
+          "Yang Xiang",
+          "Chang Chen",
+          "Li-Feng Fan",
+          "Zhong-Yi Wang",
+          "Lan Huang"
+        ],
+        "institutions": [
+          "Ministry of Education of the People's Republic of China",
+          "China Agricultural University",
+          "Ministry of Agriculture and Rural Affairs"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252625582",
+        "doi": "10.1016/j.measurement.2026.124323",
+        "title": "Rapid prediction of fly ash loss on ignition using multitype microscopic image features and XGBoost",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124323",
+        "authors": [
+          "Yifan Cao",
+          "Dezhi Yang",
+          "Peihua Zhang",
+          "Lei Dong",
+          "Weiguang Ma",
+          "Suotang Jia",
+          "Lei Zhang"
+        ],
+        "institutions": [
+          "Shanxi University",
+          "State Key Laboratory of Quantum Optics and Quantum Optics Devices"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7252679098",
+        "doi": "10.1016/j.measurement.2026.124229",
+        "title": "Ultrasound sensors applied to upper limb prosthesis: Current state and limitations for clinical translation",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124229",
+        "authors": [
+          "Camille Reategui Silva",
+          "Avisha Kumar",
+          "Ana Clara P.R. da Costa",
+          "Júlia Nepomuceno Mello",
+          "Ailton L.D. Siqueira Jr.",
+          "Nitish V. Thakor",
+          "Alcimar Barbosa Soares"
+        ],
+        "institutions": [
+          "Instituto Federal do Rio Grande do Norte",
+          "Universidade Federal de Uberlândia",
+          "Johns Hopkins University",
+          "Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro"
+        ],
+        "journal": "Measurement",
+        "abstract": "Sonomyography, the measurement of muscle deformation by ultrasound, is an alternative method for upper-limb prosthesis control. This paper presents a critical review of articles published in English between 2005 and September 2026 (PubMed, Scopus, Web of Science, IEEE Xplore, and DOAJ), including 62 studies. The review aimed to understand the limitations to clinical translation under metrological criteria. Studies were grouped by acquisition mode (B-mode, A-mode, and hybrid with sEMG) and by part of the measurement chain, and described by measurand, reference system, measurement performance, and influence quantities, using the International Vocabulary of Metrology. Criteria were defined for each block: excitation voltage, insulation, temperature, and acoustic output (IEC 60601–1 and IEC 60601–2-37); transducer and coupling characterized in the condition of use; latency from tissue deformation to command within 100–125 ms; declared reference characteristics, calibration against the reference for each user, and uncertainty; intermediate precision across sessions with transducer replacement under influence quantities; and online tests with people with amputation using a physical prosthesis. No study reported evidence for all criteria. Online control of physical prostheses by people with transradial amputation was reached by two hybrid systems and one B-mode system. The excitation voltage was reported in 17 studies, no study described the insulation or evaluated the uncertainty, measured latencies were 150–279 ms, and 11 studies included people with upper-limb loss. Clinical translation therefore depends on the metrological characterization of the measurement chain under prosthesis use, for which a minimum validation protocol is proposed.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7252698736",
+        "doi": "10.1016/j.measurement.2026.124288",
+        "title": "A hardware–software coupled method for vibration mitigation in vehicle-mounted laser pavement texture measurement",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124288",
+        "authors": [
+          "Zequan Su",
+          "Bo Zhou",
+          "Xu Yang"
+        ],
+        "institutions": [
+          "Chang'an University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252700011",
+        "doi": "10.1016/j.measurement.2026.124333",
+        "title": "Degradation consistency feature-driven anti-bias temporal enhancement learning model for machinery incipient fault diagnosis",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124333",
+        "authors": [
+          "Xiao-Yuan Zhang",
+          "De-Jun Cheng"
+        ],
+        "institutions": [
+          "Jiangsu University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252700592",
+        "doi": "10.1016/j.measurement.2026.124271",
+        "title": "3D ultrasonic multi-mode imaging of weld defects with complex orientations: Low-channel volumetric reconstruction using row-column-addressed arrays under oblique incidence",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124271",
+        "authors": [
+          "Xinzhi Ma",
+          "Xu Gu",
+          "Bokun Fang",
+          "Haoran Jin"
+        ],
+        "institutions": [
+          "State Key Laboratory Fluid Power and Mechatronic Systems",
+          "Zhejiang University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7252723535",
+        "doi": "10.1016/j.measurement.2026.124317",
+        "title": "Nonlinear calibration transfer for reducing inter-device variability in MOS-based electronic noses",
+        "published": "2026-12-17",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124317",
+        "authors": [
+          "Yuliyan Dwi Prabowo",
+          "Iman Rahman",
+          "Rizky Aflaha",
+          "Rakha Saputra",
+          "Trisna Julian",
+          "Shidiq Nur Hidayat",
+          "Dian Kesumapramudya Nurputra",
+          "Hutomo Suryo Wasisto",
+          "Kuwat Trıyana"
+        ],
+        "institutions": [
+          "Universitas Gadjah Mada",
+          "National Taipei University of Technology",
+          "Nara Institute of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7254841757",
+        "doi": "10.1016/j.engstruct.2026.124417",
+        "title": "Design and analysis of a reconfigurable deployable mechanism for parabolic cylindrical space antennas",
+        "published": "2026-12-28",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124417",
+        "authors": [
+          "Chuang Shi",
+          "Ruipeng Li",
+          "Jing Zhang",
+          "Xinshuo Wang",
+          "Yaliang Dou",
+          "Hongwei Guo",
+          "Rongqiang Liu",
+          "Zongquan Deng"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7160395090",
+        "doi": "10.1016/j.engstruct.2026.124387",
+        "title": "Condition assessment of an open-web girder railway steel bridge with negative camber using strain-based Hamiltonian Monte Carlo simulation",
+        "published": "2026-12-27",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124387",
+        "authors": [
+          "Arpita Ghosh",
+          "Mehul Neman",
+          "Rajkumar Saha",
+          "Arunasis Chakraborty",
+          "Anjan Dutta"
+        ],
+        "institutions": [
+          "Indian Institute of Technology Guwahati"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7254854066",
+        "doi": "10.1016/j.ultras.2026.108438",
+        "title": "Acoustic radiation force and torque on an extended absorber due to structured acoustic beams: Angular-spectrum analysis of acoustic holograms",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108438",
+        "authors": [
+          "Oleg A. Sapozhnikov",
+          "Anastasiya V. Lapina",
+          "Andrey A. Samatov",
+          "Sergey A. Tsysar"
+        ],
+        "institutions": [
+          "Lomonosov Moscow State University"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
