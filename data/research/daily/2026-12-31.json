@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-31",
+  "journals": {
+    "Automation in Construction": [
+      {
+        "id": "https://openalex.org/W7255197880",
+        "doi": "10.1016/j.autcon.2026.107447",
+        "title": "Nonsingular fast terminal sliding mode control with time-delay estimation for boom cranes with distributed mass payloads",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107447",
+        "authors": [
+          "He Chen",
+          "Meidie Wu",
+          "Xiaoqiang Guo",
+          "Yougang Sun",
+          "Zaharuddin Mohamed"
+        ],
+        "institutions": [
+          "Hebei University of Technology",
+          "Tongji University",
+          "University of Technology Malaysia"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255206549",
+        "doi": "10.1016/j.autcon.2026.107452",
+        "title": "How to deconstruct (almost) anything: Review of experiments in robotic deconstruction",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107452",
+        "authors": [
+          "Zain Karsan",
+          "Catherine De Wolf",
+          "Benjamin Dillenburger"
+        ],
+        "institutions": [
+          "ETH Zurich",
+          "Institute of Construction and Infrastructure Management"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "The deconstruction of existing buildings is constrained by technical challenges that limit the recovery of reusable building components. This paper examines which capabilities from robotic construction and robotic disassembly are transferable to automating building deconstruction. A systematic review of 770 publications was conducted, followed by a bibliometric and content-based analysis. The findings indicate that robotic construction provide site-level navigation and environmental mapping capabilities while robotic disassembly contributes direct mechanical separation capabilities. The resulting cross-domain synthesis provides robotics and construction researchers a framework for identifying transferable solutions and unresolved implementation gaps. Future research directions should integrate physically informed component representation, continuous site and workpiece monitoring, and robust robotic deployment.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7255213031",
+        "doi": "10.1016/j.autcon.2026.107461",
+        "title": "Proactive collision avoidance for tower crane operations in dynamic environments through event-triggered replanning",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107461",
+        "authors": [
+          "Mingyue Luo",
+          "Wei Zhou",
+          "Weili Fang"
+        ],
+        "institutions": [
+          "Huazhong University of Science and Technology"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255217724",
+        "doi": "10.1016/j.autcon.2026.107443",
+        "title": "Cross-domain concrete crack segmentation using vision–foundation-model fusion and few-shot distractor learning",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107443",
+        "authors": [
+          "Yinghao Cui",
+          "Hyeongmo Park",
+          "Yeongjin Kim",
+          "Hyunho Kim",
+          "Minseong Gil",
+          "Seungbo Shim"
+        ],
+        "institutions": [
+          "Incheon National University",
+          "Korea Institute of Civil Engineering and Building Technology"
+        ],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255269363",
+        "doi": "10.1016/j.autcon.2026.107457",
+        "title": "Evidence-gated conditional fusion of work conditions and physiological responses for estimating construction workers' physical fatigue",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.autcon.2026.107457",
+        "authors": [
+          "Rui Wang",
+          "Likai Lei",
+          "Wen Chen",
+          "Shiyi He",
+          "Yaning Li",
+          "Yewei Ouyang"
+        ],
+        "institutions": [],
+        "journal": "Automation in Construction",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Mechanical Systems and Signal Processing": [
+      {
+        "id": "https://openalex.org/W7166573641",
+        "doi": "10.1016/j.ymssp.2026.115454",
+        "title": "On the use of acoustic emission multiplets for monitoring fatigue damage in adhesively bonded joints",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115454",
+        "authors": [
+          "Alessandra Panerai",
+          "Luca Ferrario",
+          "Luca Michele Martulli",
+          "A. Bernasconi",
+          "Michele Carboni"
+        ],
+        "institutions": [
+          "Politecnico di Milano"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "The increasing use of adhesively bonded joints in load-bearing structures has made monitoring of fatigue damage increasingly necessary. In this study, two steel Cracked Lap Shear specimens bonded with a structural epoxy adhesive are subjected to tensile-tensile fatigue loading and monitored by Acoustic Emission. It is shown for the first time that fatigue crack growth in the adhesive generates acoustic multiplets – repeating, highly self-similar waveforms produced by incremental crack growth, that have so far been reported only in metallic materials. Their occurrence in a polymeric material, under mixed-mode loading and within the complex geometry of an adhesive joint, extends the applicability of multiplet analysis beyond what has previously been reported in the literature and opens new possibilities for the monitoring of adhesively bonded structures. Because multiplet detection relies on waveform self-similarity rather than on predefined signal features, it offers a route to damage monitoring that could be, in principle, independent of material, geometry and sensor configuration. Multiplet activity is shown to be associated with crack initiation and propagation. A new multiplet-based time-of-arrival estimation technique is proposed to improve source localization. Finally, the influence of adhesive cracking on wave propagation is investigated through pencil-lead break tests, highlighting potential applications for active inspection of joints.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255198773",
+        "doi": "10.1016/j.ymssp.2026.115478",
+        "title": "Estimating bolt crack extension from acoustic emission with an uncertainty-gated energy residual network",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115478",
+        "authors": [
+          "Yunfei Tian",
+          "Chuanhai Chen",
+          "Zhifeng Liu",
+          "Zongwei Yao",
+          "Jinyan Guo",
+          "Qingyu Meng"
+        ],
+        "institutions": [
+          "Jilin University"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255201565",
+        "doi": "10.1016/j.ymssp.2026.115470",
+        "title": "TD-critic-guided adaptive hierarchical multimodal fusion for rotating-machinery fault diagnosis under load, fault-severity, and sensor-availability shifts",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115470",
+        "authors": [
+          "Amirreza Marzband",
+          "Javad Poshtan"
+        ],
+        "institutions": [
+          "Iran University of Science and Technology"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255229386",
+        "doi": "10.1016/j.ymssp.2026.115439",
+        "title": "Towards the Control-based Continuation of complex nonlinear structures using Model Predictive Control",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115439",
+        "authors": [
+          "Yichang Shen",
+          "Ludovic Renson"
+        ],
+        "institutions": [
+          "Sun Yat-sen University",
+          "Imperial College London"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255233397",
+        "doi": "10.1016/j.ymssp.2026.115455",
+        "title": "Hierarchical Bayesian decomposition of railway point machine monitoring signals for transferable fleet-level knowledge",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115455",
+        "authors": [
+          "Kodai Matsuoka"
+        ],
+        "institutions": [
+          "Railway Technical Research Institute"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Railway point machines are safety–critical assets whose switching-current signals are influenced by long-term drift, environmental variability, maintenance interventions, and machine-to-machine heterogeneity. These overlapping effects hinder the extraction of interpretable and transferable knowledge from operational monitoring data. This study proposes a hierarchical Bayesian framework that decomposes daily changes in maximum switching current into long-term trend, temperature, same-day rainfall, postrain, and recorded-event components. A Student- t likelihood is adopted to accommodate rare large deviations, while nonlinear saturation functions represent rainfall responses. The long-term trend and environmental coefficients are partially pooled according to machine attributes, whereas event effects are treated as machine-specific nuisance parameters. The framework was applied to ∼ 2.5 years of monitoring data from 26 in-service point machines. Same-day rainfall was associated with a temporary current decrease, whereas postrain conditions produced a delayed increase. The long-term trend was positively associated with machine age and initial current. Compared with no pooling and complete pooling, hierarchical partial pooling reduced uncertainty in the long-term trend coefficients and improved cumulative signal reconstruction, although daily prediction accuracy changed little. Strict leave-one-machine-out validation showed high within-fleet transferability for the long-term trend, limited transferability for temperature response, and intermediate transferability with consistent directional effects for rainfall-related responses. The results demonstrate that operational signals can be transformed into attribute-conditioned fleet knowledge by separating environmental variability, recorded interventions, and machine heterogeneity. The framework identifies which signal components can be shared across a fleet and which should remain machine-specific, providing an interpretable basis for population-based structural health monitoring and knowledge-informed maintenance.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255241379",
+        "doi": "10.1016/j.ymssp.2026.115434",
+        "title": "Embedded SmartRocks for long-term traffic and response monitoring of granular layers of road pavements",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115434",
+        "authors": [
+          "Roxana Magdalena Banabic",
+          "Francisco José Silva Pinheiro",
+          "Hélder Silva",
+          "Paulo Mateus Mendes",
+          "João Afonso",
+          "Maria Gonçalves Almeida",
+          "António Gomes Correia",
+          "Cosmin Gruia Chiorean",
+          "José Manuel Coelho das Neves",
+          "Ionuţ Dragoş Moldovan"
+        ],
+        "institutions": [
+          "Technical University of Cluj-Napoca",
+          "Universidade Lusófona",
+          "University of Minho",
+          "BUILT CoLAB",
+          "University of Lisbon",
+          "Instituto Superior Técnico"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "This paper presents a SmartRock-based monitoring framework for integrated traffic and response monitoring of unbound granular layers of pavements. The framework combines embedded inertial sensing and signal interpretation to extract vehicle-related information and monitor the evolving mechanical state of the layer. Unlike previous SmartRock studies, focused primarily on short-term laboratory or field investigations, the proposed framework combines traffic characterisation and long-term response monitoring within a unified framework. To facilitate reproducible research and comparative assessment of signal processing and machine learning approaches, a public SmartRock benchmark dataset is released along with the study. Six-degree-of-freedom SmartRock-type sensors were embedded in an experimental quarry road subjected to heavy traffic. The recorded signals enabled the identification of vehicle passages, vehicle speed, and axle configurations, the estimation of sensor orientation, and the monitoring of permanent sensor rotations over time. Event detection was evaluated against quarry traffic records, showing a high level of agreement between SmartRock detections and confirmed vehicle passages. The resulting event dataset was used for class-conditioned estimation of average weight per axle, using separate regression models for each axle-count category and targets normalised within each class. Grouped five-fold cross validation yielded MAPE values of 5.1%, 9.3%, and 5.9% for the selected 3-, 4-, and 5-axle models, respectively. Independent evaluation on a later and wetter period yielded corresponding MAPE values of 12.0%, 10.9%, and 6.1%. Long-term analysis of SmartRock permanent rotations revealed a response consistent with shakedown-type stabilisation under predominantly dry conditions, while clear departures from this trend were observed following periods of significant rainfall, coinciding with deterioration of the granular layer. The accompanying benchmark dataset comprises multi-month raw and processed inertial measurements, environmental records, site metadata, and a curated dataset of vehicle passages, providing a sound resource for future algorithm development and validation.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7255254967",
+        "doi": "10.1016/j.ymssp.2026.115460",
+        "title": "Interval uncertainty propagation in nonlinear dynamics: a normalized arc-length parameterization and proper orthogonal decomposition framework",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.ymssp.2026.115460",
+        "authors": [
+          "Hong Gao",
+          "Sifeng Bi",
+          "Yi Ren",
+          "Zili Wang",
+          "Alba Sofi"
+        ],
+        "institutions": [
+          "Beihang University",
+          "National Key Laboratory of Science and Technology on Reliability and Environmental Engineering",
+          "University of Reggio Calabria"
+        ],
+        "journal": "Mechanical Systems and Signal Processing",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Measurement": [
+      {
+        "id": "https://openalex.org/W7255187978",
+        "doi": "10.1016/j.measurement.2026.124540",
+        "title": "Equivalent six-degree-of-freedom geometric error modeling and compensation for contact-based precision profile measurement",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124540",
+        "authors": [
+          "Xianglin Liu",
+          "Mingyang Wu",
+          "Shilin Guo",
+          "Fengshuang Liang"
+        ],
+        "institutions": [
+          "Harbin University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7255229199",
+        "doi": "10.1016/j.measurement.2026.124484",
+        "title": "Design, uncertainty analysis, and experimental evaluation of an automated calibration device for six-dimensional force and moment sensors",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124484",
+        "authors": [
+          "Chuanbin Nie",
+          "Jie Zhou",
+          "Yi Shen",
+          "Yazhong Lu",
+          "Wen He"
+        ],
+        "institutions": [
+          "State Key Laboratory Fluid Power and Mechatronic Systems",
+          "Zhejiang University",
+          "Hangzhou Dianzi University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255033208",
+        "doi": "10.1016/j.measurement.2026.124457",
+        "title": "Research on porosity inversion of compacted rockfill layers in earth-rock dams based on GPR echo amplitude enhancement",
+        "published": "2026-12-29",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124457",
+        "authors": [
+          "Chi Gao",
+          "Peng Yan",
+          "Yinlong Jin",
+          "Feiyu Li",
+          "Zhejun Zhu",
+          "Linghao Kong",
+          "Xiasen Yang",
+          "Wenbo Lu"
+        ],
+        "institutions": [
+          "Wuhan University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255045982",
+        "doi": "10.1016/j.measurement.2026.124511",
+        "title": "A high-speed spectral-window measurement system with parallel line-array acquisition and mechanically tunable spectral access",
+        "published": "2026-12-29",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124511",
+        "authors": [
+          "Yingran Zhao",
+          "Yi Tian",
+          "Faye Zhang",
+          "Mingshun Jiang",
+          "Yingzhe Jia",
+          "Dengwang Zhou",
+          "Lei Zhang"
+        ],
+        "institutions": [
+          "Shandong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255056596",
+        "doi": "10.1016/j.measurement.2026.124454",
+        "title": "Numerical resolution controls capacitance-based clearance inference and sensor design near contact",
+        "published": "2026-12-29",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124454",
+        "authors": [
+          "Nengxing Guo",
+          "Ruifang Li",
+          "Shuyan Cai"
+        ],
+        "institutions": [
+          "Wuhan University",
+          "Southwest Jiaotong University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7255058376",
+        "doi": "10.1016/j.measurement.2026.124439",
+        "title": "A novel bridge weigh-in-motion algorithm considering the heteroscedasticity in measurement residuals",
+        "published": "2026-12-29",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124439",
+        "authors": [
+          "Longwei Zhang",
+          "Yunxi Zhu",
+          "Shuo Wang",
+          "Lu Deng",
+          "Yuan Shuaihua",
+          "Yifei Ren"
+        ],
+        "institutions": [
+          "Hunan University of Science and Technology",
+          "Hunan University",
+          "Ministry of Transport",
+          "Research Institute of Highway"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255082168",
+        "doi": "10.1016/j.measurement.2026.124545",
+        "title": "Geometric evaluation of concrete spalling using parallel laser line-guided image recognition and 3D reconstruction",
+        "published": "2026-12-29",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124545",
+        "authors": [
+          "Chaobin Li",
+          "Ray K. L. Su",
+          "Zhongxu Zhao",
+          "Gang Wang"
+        ],
+        "institutions": [
+          "University of Hong Kong"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7255087479",
+        "doi": "10.1016/j.measurement.2026.124444",
+        "title": "Flow estimation and local current state recognition using motor current in a centrifugal pump under variable frequency operation",
+        "published": "2026-12-29",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124444",
+        "authors": [
+          "Yuanyuan Zhao",
+          "Zhuohan Yang",
+          "Liang Chen",
+          "Yifan Zhi",
+          "Xiuli Wang",
+          "Wei Xu"
+        ],
+        "institutions": [
+          "Jiangsu University",
+          "University of Science and Technology of China"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7254870927",
+        "doi": "10.1016/j.measurement.2026.124493",
+        "title": "Diagnosis of flexspline tooth breakage in harmonic drive based on IAS and IAA",
+        "published": "2026-12-28",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124493",
+        "authors": [
+          "Haipeng Wang",
+          "Yu Guo",
+          "Yubo Lyu",
+          "Xin Chen",
+          "Zhile Wang"
+        ],
+        "institutions": [
+          "Kunming University of Science and Technology"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      },
+      {
+        "id": "https://openalex.org/W7254872266",
+        "doi": "10.1016/j.measurement.2026.124406",
+        "title": "A multi-joint adaptive optical fiber joint bending sensor with a bridge-type structure",
+        "published": "2026-12-28",
+        "url": "https://doi.org/10.1016/j.measurement.2026.124406",
+        "authors": [
+          "Mei-Ling Wang",
+          "Bo-Wen Fu",
+          "Yong-Huan Lü",
+          "Ming-Yang Chen",
+          "Xiao-Fang 孝芳 Xu 许",
+          "Ying Liang",
+          "Tianyi Gong"
+        ],
+        "institutions": [
+          "Jiangsu University",
+          "Suzhou City University"
+        ],
+        "journal": "Measurement",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Experimental"
+      }
+    ],
+    "Engineering Structures": [
+      {
+        "id": "https://openalex.org/W7171494075",
+        "doi": "10.1016/j.engstruct.2026.124445",
+        "title": "Research on semi-rigid behavior of aluminium alloy double gusset joints under bending load: Experimental, numerical, and theoretical analysis",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124445",
+        "authors": [
+          "Zheng Wu",
+          "XiuLi Wang",
+          "Renhong Wang",
+          "易尽然",
+          "Qiang Wu"
+        ],
+        "institutions": [
+          "Lanzhou University of Technology",
+          "China Railway Construction Corporation (China)"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Hybrid"
+      },
+      {
+        "id": "https://openalex.org/W7255202214",
+        "doi": "10.1016/j.engstruct.2026.124451",
+        "title": "Bandgap tuning and ANN-based inverse optimization of piezoelectric-shunted functionally graded porous metaplates",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124451",
+        "authors": [
+          "Feng‐Lian Li",
+          "Jun-Hui Yan",
+          "Zheng-Yang Li"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255204356",
+        "doi": "10.1016/j.engstruct.2026.124460",
+        "title": "Bending-torsional coupled vortex-induced vibration: Energy-input mechanism and a phase-coupled energy-equivalent model",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124460",
+        "authors": [
+          "Zhen Wang",
+          "Lei Wang",
+          "Xingyan Fan",
+          "Zhenhua Zhang",
+          "Zhitian Zhang",
+          "Hui Qiao Gao",
+          "Ruilin Zhang"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255210397",
+        "doi": "10.1016/j.engstruct.2026.124441",
+        "title": "From safety to sustainability: A review of reliability-based integration of embodied carbon in structural engineering design codes",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124441",
+        "authors": [
+          "Enyong Zhao",
+          "Qihan Wang",
+          "Di Wu",
+          "Yuan Feng",
+          "Xiao Chen",
+          "Dongyue Sun",
+          "Xiaojun Chen",
+          "Wei Gao"
+        ],
+        "institutions": [
+          "UNSW Sydney",
+          "University of Technology Sydney"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "In conventional structural engineering design, safety and performance, or strength and serviceability, have been the primary design objectives. Given the construction sector’s significant contribution to global greenhouse gas emissions, there is an urgent need to minimise the environmental impacts caused by the industry at the structural design decision-making stage of the project. This paper addresses a series of questions raised due to this concern, which include: 1) What is required before embodied carbon can be integrated into reliability-informed structural design codes? 2) What are the established methodologies and current knowledge gaps? 3) What are the pathways for integration? To answer these critical questions, recent developments in embodied carbon quantification, structural reliability theory, sustainability-aware structural design, and structural design code calibration are reviewed. A three-level classification scheme is proposed to organise the existing literature according to the depth of probabilistic treatment. Level 1 is the deterministic carbon-informed design. Level 2 is the partial probabilistic integration, and Level 3 is the full probabilistic coupling of both structural reliability and embodied carbon. The key findings are as follows. First, the evidence establishes that embodied carbon exhibits significant statistical variability across materials, data sources, and projects, which should be treated as a random variable rather than a deterministic input. Studies have addressed this concern, but it has not yet been reflected in the structural design code-development practice. Second, the fully coupled probabilistic approaches in Level 3 provide the most complete treatment of uncertainty, but current implementations remain limited to individual case studies and face computational challenges that restrict scalability to class-averaged code calibration. Third, a major gap remains between design optimisation research and carbon-informed code development. This gap is driven by the absence of standardised probabilistic carbon databases, the lack of calibrated carbon performance targets, unresolved multi-objective trade-offs among safety, carbon, and cost, and inconsistent treatment of embodied carbon data. Fourth, a carbon reliability target cannot be transferred from the structural targets, and the carbon verification has to be calibrated separately from the structural partial factors. A three-stage pathway for future code development is outlined, including mandatory carbon reporting, carbon compliance checks as additional design constraints, and fully calibrated partial factors and sustainability limit states.",
+        "citation_count": 0,
+        "method": "Review / Survey"
+      },
+      {
+        "id": "https://openalex.org/W7255211350",
+        "doi": "10.1016/j.engstruct.2026.124427",
+        "title": "Optimal segmentation and wall-thickness design of offshore wind turbine tower shells under multiple limit states",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124427",
+        "authors": [
+          "An Xu",
+          "Zengrui Zhang",
+          "Jiyang Fu",
+          "Jiurong Wu",
+          "Hua Rong"
+        ],
+        "institutions": [
+          "Guangzhou University",
+          "Shenzhen Technology University",
+          "Central Research Institute of Building and Construction (China)"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255212154",
+        "doi": "10.1016/j.engstruct.2026.124403",
+        "title": "A non-linear numerical model for bond transfer and ultimate capacity in reinforced concrete short lap splices",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124403",
+        "authors": [
+          "Nicolás Sandoval",
+          "Marta Baena",
+          "Cristina Barris"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      },
+      {
+        "id": "https://openalex.org/W7255245374",
+        "doi": "10.1016/j.engstruct.2026.124447",
+        "title": "Axial compression behavior of round-ended concrete-filled steel tube stub columns with local defects",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124447",
+        "authors": [
+          "Qian Li",
+          "Yuhang Wang",
+          "Hui Zhao",
+          "Yuan Zheng",
+          "Jianfeng Li",
+          "Yang Zhang",
+          "Zhihua Liu"
+        ],
+        "institutions": [],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      },
+      {
+        "id": "https://openalex.org/W7255267983",
+        "doi": "10.1016/j.engstruct.2026.124449",
+        "title": "A flexible-transmission inerter-based exciter for low-frequency vibration testing of long-span bridges: Dynamic modelling and parametric design",
+        "published": "2026-12-30",
+        "url": "https://doi.org/10.1016/j.engstruct.2026.124449",
+        "authors": [
+          "Xinyu Cai",
+          "Fuyou Xu",
+          "Yutong Zeng"
+        ],
+        "institutions": [
+          "Dalian University of Technology"
+        ],
+        "journal": "Engineering Structures",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Numerical Simulation"
+      }
+    ],
+    "Ultrasonics": [
+      {
+        "id": "https://openalex.org/W7255277189",
+        "doi": "10.1016/j.ultras.2026.108439",
+        "title": "Collapse and erosion characteristics of single-/double-/cluster-bubbles in ultrasonic cavitation",
+        "published": "2026-12-01",
+        "url": "https://doi.org/10.1016/j.ultras.2026.108439",
+        "authors": [
+          "Chenwei Dai",
+          "Ruiqi Wang",
+          "Xuetao Peng",
+          "Qing Miao",
+          "Zhen Yin",
+          "Ming Zhang",
+          "Jiajia Chen"
+        ],
+        "institutions": [
+          "Suzhou University of Science and Technology",
+          "China Tobacco",
+          "Nanjing Forestry University"
+        ],
+        "journal": "Ultrasonics",
+        "abstract": "Abstract not available.",
+        "citation_count": 0,
+        "method": "Other"
+      }
+    ],
+    "Tunnelling and Underground Space Technology": [],
+    "Rock Mechanics and Rock Engineering": []
+  }
+}
